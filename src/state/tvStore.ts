@@ -13,7 +13,7 @@ import { KEYS, load, randomCode, save } from './storage';
 
 type Client = { role: 'team' | 'host' | 'guest'; teamId: string | null; clientId: string; player?: string };
 
-export type TvExtras = { spotify: string; netStatus: string; hostOnline: boolean };
+export type TvExtras = { spotify: string; netStatus: string; netDetail?: string; hostOnline: boolean };
 
 function mergeConfig(saved: any): Config {
   const d = cloneConfig(DEFAULTS);
@@ -35,6 +35,7 @@ export class TvGame {
   hostKey: string;
   transport: HostTransport | null = null;
   clients = new Map<string, Client>();
+  connectedCount() { return this.clients.size; }
   extras: TvExtras = { spotify: 'off', netStatus: 'offline', hostOnline: false };
   lastError = '';
   private listeners = new Set<() => void>();
@@ -69,11 +70,12 @@ export class TvGame {
     let busy = 0;
     t.onStatus = (st, d) => {
       this.extras.netStatus = d === 'local' ? 'local' : st;
+      this.extras.netDetail = st === 'online' ? '' : d ?? this.extras.netDetail;
       // id комнаты занят (старая вкладка ещё «держит» его на сервере): в лобби проще взять новый код
       if (d === 'unavailable-id' && ++busy >= 3 && this.state.phase === 'lobby') { this.changeRoom(); return; }
       this.notify();
     };
-    t.onConnect = (id) => this.clients.set(id, { role: 'guest', teamId: null, clientId: '' });
+    t.onConnect = (id) => { this.clients.set(id, { role: 'guest', teamId: null, clientId: '' }); this.notify(); };
     t.onDisconnect = (id) => { this.clients.delete(id); this.syncOnline(); };
     t.onMessage = (id, m) => this.onClientMessage(id, m);
     this.transport = t;

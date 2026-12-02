@@ -15,12 +15,22 @@ import { Logo } from '../../ui/Decor';
 import { ranking } from '../../engine/core';
 import { MusicButtons } from '../tv/Player';
 
+/** Понятная причина, почему нет связи (для диагностики). */
+export function netReason(status: string, detail: string, room: string) {
+  if (status === 'online') return 'связь с экраном есть, но он не отвечает — перезагрузите страницу на экране';
+  if (detail === 'peer-unavailable') return `сервер не знает комнату ${room} — экран её не открыл или код другой`;
+  if (detail === 'connect-timeout') return 'экран найден, но прямое соединение не установилось (сеть блокирует WebRTC)';
+  if (detail) return `нет связи с сервером комнат (${detail})`;
+  return 'ждём ответа сервера комнат';
+}
+
 export function PhoneApp({ room }: { room: string }) {
   const c = useClient(useMemo(() => new ClientGame(room, 'team'), [room]));
   const v = c.view;
   if (!v) return <Shell><div className="phone-body"><Logo size={30} /><h2>Подключаемся к комнате {room}…</h2><div className="muted">{Date.now() - c.since > 15000
     ? 'Не получается достучаться до экрана. Проверьте, что экран показывает «Комната открыта», а код совпадает. Если телефон в рабочем Wi-Fi — переключитесь на мобильный интернет.'
-    : 'Если долго — проверьте код комнаты на экране.'}</div></div></Shell>;
+    : 'Если долго — проверьте код комнаты на экране.'}</div>
+    {Date.now() - c.since > 15000 && <div className="muted" style={{ fontSize: 13, marginTop: 8 }}>Причина: {netReason(c.status, c.detail, room)}</div>}</div></Shell>;
   const me = c.you.teamId;
   if (!me || !teamOf(v, me)) return <Shell err={c.error}><Join c={c} v={v} /></Shell>;
   return <Shell err={c.error} status={c.status}><InGame c={c} v={v} me={me} /></Shell>;
