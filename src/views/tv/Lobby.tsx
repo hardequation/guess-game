@@ -70,7 +70,7 @@ export function Lobby({ g, spotify, onSettings }: { g: TvGame; spotify: { s: Spo
                 ))}
               </div>
               <div style={{ fontSize: 15, color: g.extras.netStatus === 'online' ? '#23E5DB' : '#FF8A3D' }}>
-                {g.extras.netStatus === 'online' ? 'Комната открыта' : g.extras.netStatus === 'error' ? 'Нет связи с сервером комнат, пробуем ещё…' : 'Открываем комнату…'}
+                {g.extras.netStatus === 'online' ? `Комната открыта · устройств на связи: ${g.connectedCount()}` : g.extras.netStatus === 'error' ? `Нет связи с сервером комнат${g.extras.netDetail ? ` (${g.extras.netDetail})` : ''}, пробуем ещё…` : 'Открываем комнату…'}
               </div>
             </>
           ) : (

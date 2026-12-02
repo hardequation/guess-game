@@ -11,6 +11,8 @@ export class ClientGame {
   you: ClientInfo = { role: 'guest', teamId: null };
   tv: any = {};
   status = 'connecting';
+  /** последняя причина сбоя связи (тип ошибки PeerJS или наш таймаут) — для подсказки на экране */
+  detail = '';
   error = '';
   offset = 0; // tvNow - localNow
   private t: PeerClientTransport;
@@ -27,10 +29,16 @@ export class ClientGame {
     this.clientId = load(KEYS.clientId, '') || randomCode(10);
     save(KEYS.clientId, this.clientId);
     this.t = new PeerClientTransport(room);
-    this.t.onStatus = (st) => { this.status = st; this.notify(); };
+    this.t.onStatus = (st, d) => { this.status = st; if (d) this.detail = d; else if (st === 'online') this.detail = ''; this.notify(); };
     this.t.onOpen = () => this.hello();
     // пока ТВ не прислал состояние — повторяем приветствие (первое могло потеряться)
-    this.helloTimer = setInterval(() => { if (this.status === 'online' && !this.gotState) this.hello(); }, 2500);
+    // и раз в секунду перерисовываем экран ожидания (подсказка появляется через 15 с)
+    let n = 0;
+    this.helloTimer = setInterval(() => {
+      if (this.gotState) return;
+      if (this.status === 'online' && ++n % 3 === 0) this.hello();
+      this.notify();
+    }, 1000);
     this.since = Date.now();
     this.t.onMessage = (m) => {
       if (m.t === 'state') {
