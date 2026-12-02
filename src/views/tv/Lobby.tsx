@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { TvGame } from '../../state/tvStore';
 import { Beams, DanceFloor, DiscoBall, Logo } from '../../ui/Decor';
 import { QR } from '../../ui/QR';
@@ -6,7 +6,7 @@ import { PhoneIcon } from '../../ui/Icons';
 import { planDeck } from '../../engine/deck';
 import { PRESETS } from '../../config/presets';
 import { joinUrl, hostUrl } from './links';
-import { STATUS_TEXT, setSpotifyClientId, spotifyConfigured, spotifyLogin, spotifyLogout, spotifyRedirectUri, type SpotifyStatus } from '../../audio/spotify';
+import { STATUS_TEXT, setSpotifyClientId, spotifyConfigured, spotifyDeviceName, spotifyDevices, spotifyLogin, spotifyLogout, spotifyMode, spotifyRedirectUri, spotifyUseDevice, type SpotifyDevice, type SpotifyStatus } from '../../audio/spotify';
 import { BRAND } from '../../config/brand';
 
 export function deckSummary(g: TvGame) {
@@ -22,15 +22,53 @@ export function deckSummary(g: TvGame) {
 export function SpotifyBadge({ status, detail, compact = false }: { status: SpotifyStatus; detail?: string; compact?: boolean }) {
   const ok = status === 'ready';
   const [setup, setSetup] = useState(false);
+  const [pick, setPick] = useState(false);
+  const connect = spotifyMode() === 'connect';
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 16px', borderRadius: 12, border: `2px solid ${ok ? '#23E5DB' : '#34386A'}`, background: '#0F0F33' }}>
       <span style={{ width: 14, height: 14, borderRadius: '50%', background: ok ? '#23E5DB' : status === 'connecting' ? '#FFD23F' : '#7D80A8' }} />
-      <span style={{ fontWeight: 600, fontSize: 17 }} title={detail}>{STATUS_TEXT[status]}</span>
-      {!compact && status !== 'ready' && status !== 'connecting' && (
+      <span style={{ fontWeight: 600, fontSize: 17 }} title={detail}>{STATUS_TEXT[status]}{ok && connect ? ` · играет на «${spotifyDeviceName()}»` : ''}</span>
+      {(status === 'choose_device' || (ok && connect)) && (
+        <button type="button" className="btn xs teal" onClick={() => setPick(true)}>{ok ? 'Сменить' : 'Выбрать устройство'}</button>
+      )}
+      {pick && <DevicePicker reason={detail} onClose={() => setPick(false)} />}
+      {!compact && status !== 'ready' && status !== 'connecting' && status !== 'choose_device' && (
         <button type="button" className="btn xs teal" onClick={() => (spotifyConfigured() ? spotifyLogin() : setSetup(true))}>Войти в Spotify</button>
       )}
       {!compact && status === 'ready' && <button type="button" className="btn xs ghost" onClick={() => spotifyLogout()}>Выйти</button>}
       {setup && <SpotifySetup onClose={() => setSetup(false)} />}
+    </div>
+  );
+}
+
+/** Выбор устройства Spotify Connect: приложение Spotify на телевизоре, телефоне, колонке. */
+function DevicePicker({ reason, onClose }: { reason?: string; onClose: () => void }) {
+  const [list, setList] = useState<SpotifyDevice[] | null>(null);
+  const refresh = () => { setList(null); spotifyDevices().then(setList); };
+  useEffect(refresh, []);
+  return (
+    <div style={{ position: 'fixed', inset: 0, zIndex: 80, background: 'rgba(5,5,20,.85)', display: 'flex', alignItems: 'center', justifyContent: 'center' }} onClick={onClose}>
+      <div className="panel" style={{ width: 900, padding: '30px 38px', display: 'flex', flexDirection: 'column', gap: 16 }} onClick={(e) => e.stopPropagation()}>
+        <div className="head" style={{ fontSize: 34, color: '#23E5DB' }}>Где играть музыку?</div>
+        <div style={{ fontSize: 20, lineHeight: 1.45, color: '#C9CCE0' }}>
+          {reason ? `${reason}. ` : ''}Игра будет включать песни на выбранном устройстве Spotify сама — без страницы Spotify и без названий на экране.
+          Откройте приложение <b>Spotify на телевизоре</b> (или на телефоне, колонке) с тем же аккаунтом — оно появится в списке.
+        </div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {list === null && <div className="muted" style={{ fontSize: 20 }}>Ищем устройства…</div>}
+          {list?.length === 0 && <div style={{ fontSize: 20, color: '#FF8A3D' }}>Устройств не видно. Откройте Spotify на телевизоре или телефоне и нажмите «Обновить».</div>}
+          {list?.map((d) => (
+            <button key={d.id} type="button" className="slot-btn" style={{ fontSize: 22, minHeight: 60, textAlign: 'left', padding: '0 20px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}
+              onClick={() => { spotifyUseDevice(d); onClose(); }}>
+              <span>{d.name}</span><span className="muted" style={{ fontSize: 16 }}>{d.type}{d.active ? ' · сейчас играет' : ''}</span>
+            </button>
+          ))}
+        </div>
+        <div style={{ display: 'flex', gap: 14, justifyContent: 'flex-end' }}>
+          <button type="button" className="btn ghost" onClick={onClose}>Закрыть</button>
+          <button type="button" className="btn teal" onClick={refresh}>Обновить</button>
+        </div>
+      </div>
     </div>
   );
 }
