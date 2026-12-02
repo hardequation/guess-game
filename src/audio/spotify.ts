@@ -10,7 +10,13 @@ type Tokens = { access: string; refresh: string; exp: number };
 const TK = 'tm.spotify.tokens';
 const VK = 'tm.spotify.verifier';
 
-let status: SpotifyStatus = SPOTIFY.clientId ? 'disconnected' : 'off';
+const CID_KEY = 'tm.spotifyClientId';
+/** Client ID: из сборки (VITE_SPOTIFY_CLIENT_ID) или введённый в игре. */
+function clientId(): string {
+  if (SPOTIFY.clientId) return SPOTIFY.clientId;
+  try { return localStorage.getItem(CID_KEY) ?? ''; } catch { return ''; }
+}
+let status: SpotifyStatus = clientId() ? 'disconnected' : 'off';
 let statusDetail = '';
 let player: any = null;
 let deviceId: string | null = null;
@@ -31,7 +37,14 @@ export function onSpotifyStatus(fn: (s: SpotifyStatus, d: string) => void) {
 }
 export function onDeviceLost(fn: () => void) { lostHandler = fn; }
 export const spotifyStatus = () => status;
-export const spotifyConfigured = () => !!SPOTIFY.clientId;
+export const spotifyConfigured = () => !!clientId();
+/** Адрес, который нужно вписать в Redirect URIs приложения Spotify. */
+export const spotifyRedirectUri = () => redirectUri();
+/** Client ID, введённый прямо в игре (хранится в этом браузере). */
+export function setSpotifyClientId(id: string) {
+  try { localStorage.setItem(CID_KEY, id.trim()); } catch { /* приватный режим */ }
+  setStatus(clientId() ? 'disconnected' : 'off');
+}
 
 const redirectUri = () => SPOTIFY.redirectUri || `${location.origin}${location.pathname}`;
 
@@ -41,14 +54,14 @@ function b64url(buf: ArrayBuffer | Uint8Array) {
 }
 
 export async function spotifyLogin() {
-  if (!SPOTIFY.clientId) return;
+  if (!clientId()) return;
   const rnd = new Uint8Array(48);
   crypto.getRandomValues(rnd);
   const verifier = b64url(rnd);
   save(VK, verifier);
   const challenge = b64url(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
   const p = new URLSearchParams({
-    client_id: SPOTIFY.clientId, response_type: 'code', redirect_uri: redirectUri(),
+    client_id: clientId(), response_type: 'code', redirect_uri: redirectUri(),
     code_challenge_method: 'S256', code_challenge: challenge, scope: SPOTIFY.scopes.join(' '),
   });
   location.assign(`https://accounts.spotify.com/authorize?${p}`);
@@ -58,7 +71,7 @@ export function spotifyLogout() {
   remove(TK);
   try { player?.disconnect(); } catch { /* */ }
   player = null; deviceId = null;
-  setStatus(SPOTIFY.clientId ? 'disconnected' : 'off');
+  setStatus(clientId() ? 'disconnected' : 'off');
 }
 
 async function tokenRequest(body: Record<string, string>): Promise<Tokens | null> {
@@ -77,18 +90,18 @@ async function tokenRequest(body: Record<string, string>): Promise<Tokens | null
 export async function handleSpotifyRedirect() {
   const q = new URLSearchParams(location.search);
   const code = q.get('code');
-  if (!code || !SPOTIFY.clientId) return;
+  if (!code || !clientId()) return;
   const verifier = load(VK, '');
   history.replaceState(null, '', `${location.pathname}${location.hash || '#/tv'}`);
   if (!verifier) return;
-  await tokenRequest({ grant_type: 'authorization_code', code, redirect_uri: redirectUri(), client_id: SPOTIFY.clientId, code_verifier: verifier });
+  await tokenRequest({ grant_type: 'authorization_code', code, redirect_uri: redirectUri(), client_id: clientId(), code_verifier: verifier });
   remove(VK);
 }
 
 async function accessToken(): Promise<string | null> {
   let t = load<Tokens | null>(TK, null);
   if (!t) return null;
-  if (Date.now() > t.exp && t.refresh) t = await tokenRequest({ grant_type: 'refresh_token', refresh_token: t.refresh, client_id: SPOTIFY.clientId });
+  if (Date.now() > t.exp && t.refresh) t = await tokenRequest({ grant_type: 'refresh_token', refresh_token: t.refresh, client_id: clientId() });
   return t?.access ?? null;
 }
 
@@ -111,7 +124,7 @@ function isMobile() {
 
 /** Подключение сохраняется между партиями: если токен есть — подключаемся сами. */
 export async function spotifyInit() {
-  if (!SPOTIFY.clientId) return setStatus('off');
+  if (!clientId()) return setStatus('off');
   await handleSpotifyRedirect().catch(() => {});
   const tok = await accessToken().catch(() => null);
   if (!tok) return setStatus('disconnected');
@@ -189,7 +202,7 @@ export async function spotifyProgress(): Promise<{ pos: number; dur: number } | 
 }
 
 export const STATUS_TEXT: Record<SpotifyStatus, string> = {
-  off: 'Spotify не настроен (нет Client ID)',
+  off: 'Spotify не подключён',
   disconnected: 'Spotify не подключён',
   connecting: 'Подключаемся к Spotify…',
   ready: 'Spotify подключён',

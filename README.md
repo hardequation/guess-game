@@ -60,8 +60,8 @@ npm run import:check   # только сравнить, ничего не пис
 1. Нужен **Spotify Premium** у аккаунта ведущего.
 2. На https://developer.spotify.com/dashboard создайте приложение (Web Playback SDK + Web API). В **Redirect URIs** добавьте адрес игры, например `https://hardequation.github.io/guess-game/` (и `http://127.0.0.1:5173/` для разработки).
 3. В User Management приложения добавьте email аккаунта ведущего (Development Mode).
-4. Client ID укажите в переменной репозитория `SPOTIFY_CLIENT_ID` (Settings → Secrets and variables → Actions → **Variables**) — сборка подставит его сама. Для локального запуска — файл `.env.local` со строкой `VITE_SPOTIFY_CLIENT_ID=...`. Client ID не секрет (вход по PKCE), Client Secret игре не нужен.
-5. В лобби ТВ нажмите «Подключить Spotify».
+4. Client ID можно вставить прямо в игре (кнопка «Войти в Spotify» в лобби, сохраняется в браузере) или задать в переменной репозитория `SPOTIFY_CLIENT_ID` (Settings → Secrets and variables → Actions → **Variables**) — сборка подставит его сама. Для локального запуска — файл `.env.local` со строкой `VITE_SPOTIFY_CLIENT_ID=...`. Client ID не секрет (вход по PKCE), Client Secret игре не нужен.
+5. В лобби ТВ нажмите «Войти в Spotify».
 
 Во время игры **не открывайте приложение Spotify** на других устройствах того же аккаунта: оно перехватит воспроизведение. Игра нигде не показывает название и обложку трека.
 

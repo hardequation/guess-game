@@ -6,7 +6,7 @@ import { PhoneIcon } from '../../ui/Icons';
 import { planDeck } from '../../engine/deck';
 import { PRESETS } from '../../config/presets';
 import { joinUrl, hostUrl } from './links';
-import { STATUS_TEXT, spotifyConfigured, spotifyLogin, spotifyLogout, type SpotifyStatus } from '../../audio/spotify';
+import { STATUS_TEXT, setSpotifyClientId, spotifyConfigured, spotifyLogin, spotifyLogout, spotifyRedirectUri, type SpotifyStatus } from '../../audio/spotify';
 import { BRAND } from '../../config/brand';
 
 export function deckSummary(g: TvGame) {
@@ -21,14 +21,52 @@ export function deckSummary(g: TvGame) {
 
 export function SpotifyBadge({ status, detail, compact = false }: { status: SpotifyStatus; detail?: string; compact?: boolean }) {
   const ok = status === 'ready';
+  const [setup, setSetup] = useState(false);
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 16px', borderRadius: 12, border: `2px solid ${ok ? '#23E5DB' : '#34386A'}`, background: '#0F0F33' }}>
       <span style={{ width: 14, height: 14, borderRadius: '50%', background: ok ? '#23E5DB' : status === 'connecting' ? '#FFD23F' : '#7D80A8' }} />
       <span style={{ fontWeight: 600, fontSize: 17 }} title={detail}>{STATUS_TEXT[status]}</span>
-      {!compact && spotifyConfigured() && status !== 'ready' && status !== 'connecting' && (
-        <button type="button" className="btn xs teal" onClick={() => spotifyLogin()}>Подключить Spotify</button>
+      {!compact && status !== 'ready' && status !== 'connecting' && (
+        <button type="button" className="btn xs teal" onClick={() => (spotifyConfigured() ? spotifyLogin() : setSetup(true))}>Войти в Spotify</button>
       )}
       {!compact && status === 'ready' && <button type="button" className="btn xs ghost" onClick={() => spotifyLogout()}>Выйти</button>}
+      {setup && <SpotifySetup onClose={() => setSetup(false)} />}
+    </div>
+  );
+}
+
+/** Первый вход: Spotify пускает только через своё приложение разработчика, поэтому один раз
+ *  нужен его Client ID. Он сохраняется в этом браузере, дальше вход — одной кнопкой. */
+function SpotifySetup({ onClose }: { onClose: () => void }) {
+  const [id, setId] = useState('');
+  const [copied, setCopied] = useState(false);
+  const uri = spotifyRedirectUri();
+  const valid = /^[0-9a-f]{32}$/i.test(id.trim());
+  const copy = () => { navigator.clipboard?.writeText(uri).then(() => setCopied(true)).catch(() => {}); };
+  const step = { fontSize: 20, lineHeight: 1.45 } as const;
+  return (
+    <div style={{ position: 'fixed', inset: 0, zIndex: 80, background: 'rgba(5,5,20,.85)', display: 'flex', alignItems: 'center', justifyContent: 'center' }} onClick={onClose}>
+      <div className="panel" style={{ width: 980, padding: '30px 38px', display: 'flex', flexDirection: 'column', gap: 16 }} onClick={(e) => e.stopPropagation()}>
+        <div className="head" style={{ fontSize: 34, color: '#23E5DB' }}>Вход в Spotify</div>
+        <div style={{ ...step, color: '#C9CCE0' }}>Нужен Spotify Premium. Один раз (≈3 минуты) создайте своё приложение Spotify — так Spotify разрешает играм включать музыку:</div>
+        <ol style={{ ...step, margin: 0, paddingLeft: 28, display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <li>Откройте <b>developer.spotify.com/dashboard</b>, войдите и нажмите <b>Create app</b>. Имя и описание — любые.</li>
+          <li>В <b>Redirect URIs</b> вставьте этот адрес и нажмите Add:
+            <div style={{ display: 'flex', gap: 10, alignItems: 'center', marginTop: 6 }}>
+              <code style={{ background: '#0A0A26', border: '2px solid #34386A', borderRadius: 8, padding: '6px 12px', fontSize: 18, color: '#FFD23F' }}>{uri}</code>
+              <button type="button" className="btn xs ghost" onClick={copy}>{copied ? 'Скопировано' : 'Копировать'}</button>
+            </div>
+          </li>
+          <li>Отметьте <b>Web API</b> и <b>Web Playback SDK</b>, сохраните.</li>
+          <li>В приложении: <b>User Management</b> — добавьте email своего Spotify.</li>
+          <li>Скопируйте <b>Client ID</b> из Settings приложения и вставьте сюда:</li>
+        </ol>
+        <input className="input" autoFocus value={id} onChange={(e) => setId(e.target.value)} placeholder="Client ID (32 символа)" style={{ fontSize: 20 }} />
+        <div style={{ display: 'flex', gap: 14, justifyContent: 'flex-end' }}>
+          <button type="button" className="btn ghost" onClick={onClose}>Отмена</button>
+          <button type="button" className="btn teal" disabled={!valid} onClick={() => { setSpotifyClientId(id); spotifyLogin(); }}>Сохранить и войти</button>
+        </div>
+      </div>
     </div>
   );
 }
