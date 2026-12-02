@@ -145,6 +145,8 @@ export class PeerClientTransport implements ClientTransport {
     c.on('error', lost);
   }
 
+  get open() { return !!this.conn?.open; }
+
   send(msg: Msg) {
     if (this.conn?.open) this.conn.send(msg);
   }
