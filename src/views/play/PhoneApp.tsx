@@ -18,10 +18,10 @@ import { MusicButtons } from '../tv/Player';
 /** Понятная причина, почему нет связи (для диагностики). */
 export function netReason(status: string, detail: string, room: string) {
   if (status === 'online') return 'связь с экраном есть, но он не отвечает — перезагрузите страницу на экране';
-  if (detail === 'peer-unavailable') return `сервер не знает комнату ${room} — экран её не открыл или код другой`;
-  if (detail === 'connect-timeout') return 'экран найден, но прямое соединение не установилось (сеть блокирует WebRTC)';
-  if (detail) return `нет связи с сервером комнат (${detail})`;
-  return 'ждём ответа сервера комнат';
+  if (detail.includes('host-offline') || detail.includes('peer-unavailable')) return `экран с комнатой ${room} не в сети — откройте или перезагрузите игру на экране и проверьте код`;
+  if (detail.includes('connect-timeout')) return 'экран найден, но соединение не установилось — проверьте интернет';
+  if (detail) return `нет связи с серверами комнат (${detail})`;
+  return 'ищем экран…';
 }
 
 export function PhoneApp({ room }: { room: string }) {

@@ -1,7 +1,7 @@
 // Телефон команды и пульт ведущего: подключение к основному экрану, снимок состояния, отправка действий.
 import { useSyncExternalStore } from 'react';
 import type { PublicState } from '../engine/view';
-import { PeerClientTransport } from '../transport/peer';
+import { MultiClientTransport } from '../transport/multi';
 import { KEYS, load, randomCode, save } from './storage';
 
 export type ClientInfo = { role: 'team' | 'host' | 'guest'; teamId: string | null };
@@ -15,7 +15,7 @@ export class ClientGame {
   detail = '';
   error = '';
   offset = 0; // tvNow - localNow
-  private t: PeerClientTransport;
+  private t: MultiClientTransport;
   private listeners = new Set<() => void>();
   private version = 0;
   private errTimer: any;
@@ -28,7 +28,7 @@ export class ClientGame {
   constructor(public room: string, public role: 'team' | 'host', public key?: string) {
     this.clientId = load(KEYS.clientId, '') || randomCode(10);
     save(KEYS.clientId, this.clientId);
-    this.t = new PeerClientTransport(room);
+    this.t = new MultiClientTransport(room);
     this.t.onStatus = (st, d) => { this.status = st; if (d) this.detail = d; else if (st === 'online') this.detail = ''; this.notify(); };
     this.t.onOpen = () => this.hello();
     // пока ТВ не прислал состояние — повторяем приветствие (первое могло потеряться)

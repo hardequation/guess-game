@@ -7,7 +7,7 @@ import { cryptoSeed } from '../engine/rng';
 import type { Action, Content, GameState } from '../engine/types';
 import { viewFor } from '../engine/view';
 import { LocalTransport } from '../transport/local';
-import { PeerHostTransport } from '../transport/peer';
+import { MultiHostTransport } from '../transport/multi';
 import type { HostTransport, Msg } from '../transport/types';
 import { KEYS, load, randomCode, save } from './storage';
 
@@ -66,7 +66,7 @@ export class TvGame {
   // ---------- сеть ----------
   startNetwork() {
     this.transport?.stop();
-    const t: HostTransport = this.state.mode === 'single' ? new LocalTransport() : new PeerHostTransport(this.state.room);
+    const t: HostTransport = this.state.mode === 'single' ? new LocalTransport() : new MultiHostTransport(this.state.room);
     let busy = 0;
     t.onStatus = (st, d) => {
       this.extras.netStatus = d === 'local' ? 'local' : st;

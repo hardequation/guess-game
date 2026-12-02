@@ -13,6 +13,7 @@
     "import:check": "tsx scripts/import-content.ts --check"
   },
   "dependencies": {
+    "mqtt": "5.14.1",
     "peerjs": "^1.5.5",
     "qrcode": "^1.5.4",
     "react": "^19.3.1",
