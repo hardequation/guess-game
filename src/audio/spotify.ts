@@ -4,7 +4,7 @@ import { SPOTIFY } from '../config/spotify';
 import { load, remove, save } from '../state/storage';
 import { vol } from './ctx';
 
-export type SpotifyStatus = 'off' | 'disconnected' | 'connecting' | 'ready' | 'no_premium' | 'unsupported' | 'error';
+export type SpotifyStatus = 'off' | 'disconnected' | 'connecting' | 'ready' | 'choose_device' | 'no_premium' | 'unsupported' | 'error';
 
 type Tokens = { access: string; refresh: string; exp: number };
 const TK = 'tm.spotify.tokens';
@@ -24,6 +24,60 @@ let label = 'Timeless memories';
 const listeners = new Set<(s: SpotifyStatus, d: string) => void>();
 let lostHandler: (() => void) | null = null;
 let playing = false;
+
+// ---- Режим Spotify Connect ----
+// Браузеры телевизоров (и телефонов) не умеют играть Spotify внутри страницы. Тогда игра
+// управляет другим устройством Spotify — приложением на самом телевизоре, телефоне ведущего,
+// колонке — через Web API: «включи трек X на устройстве Y». Страница Spotify не открывается,
+// название трека игра по-прежнему не показывает.
+export type SpotifyDevice = { id: string; name: string; type: string; active: boolean };
+const DK = 'tm.spotify.device';
+let mode: 'sdk' | 'connect' = 'sdk';
+let remote: { id: string; name: string } | null = null;
+let clock = { start: 0, pausedAt: 0, dur: 0 };
+export const spotifyMode = () => mode;
+export const spotifyDeviceName = () => remote?.name ?? '';
+
+async function api(path: string, init: RequestInit = {}): Promise<Response | null> {
+  const tok = await accessToken();
+  if (!tok) return null;
+  return fetch(`https://api.spotify.com/v1${path}`, { ...init, headers: { Authorization: `Bearer ${tok}`, 'Content-Type': 'application/json', ...(init.headers ?? {}) } });
+}
+
+export async function spotifyDevices(): Promise<SpotifyDevice[]> {
+  const r = await api('/me/player/devices').catch(() => null);
+  if (!r?.ok) return [];
+  const j = await r.json();
+  return (j.devices ?? []).filter((d: any) => d.id && !d.is_restricted).map((d: any) => ({ id: d.id, name: d.name, type: d.type, active: d.is_active }));
+}
+
+export function spotifyUseDevice(d: { id: string; name: string }) {
+  remote = { id: d.id, name: d.name };
+  save(DK, remote);
+  mode = 'connect';
+  setStatus('ready');
+}
+
+/** Переходим на Connect: берём сохранённое устройство, если оно в сети, иначе просим выбрать. */
+async function startConnect(reason: string) {
+  mode = 'connect';
+  const saved = load<{ id: string; name: string } | null>(DK, null);
+  const list = await spotifyDevices();
+  const hit = saved && (list.find((d) => d.id === saved.id) ?? list.find((d) => d.name === saved.name));
+  if (hit) return spotifyUseDevice(hit);
+  setStatus('choose_device', reason);
+}
+
+/** id устройства может смениться после перезапуска приложения — ищем по имени. */
+async function remoteId(): Promise<string | null> {
+  if (!remote) return null;
+  const list = await spotifyDevices();
+  const hit = list.find((d) => d.id === remote!.id) ?? list.find((d) => d.name === remote!.name);
+  if (!hit) { setStatus('choose_device', `Устройство «${remote.name}» не в сети — откройте на нём Spotify`); return null; }
+  remote = { id: hit.id, name: hit.name };
+  save(DK, remote);
+  return hit.id;
+}
 
 function setStatus(s: SpotifyStatus, d = '') {
   status = s; statusDetail = d;
@@ -70,7 +124,8 @@ export async function spotifyLogin() {
 export function spotifyLogout() {
   remove(TK);
   try { player?.disconnect(); } catch { /* */ }
-  player = null; deviceId = null;
+  player = null; deviceId = null; remote = null; mode = 'sdk';
+  remove(DK);
   setStatus(clientId() ? 'disconnected' : 'off');
 }
 
@@ -128,12 +183,12 @@ export async function spotifyInit() {
   await handleSpotifyRedirect().catch(() => {});
   const tok = await accessToken().catch(() => null);
   if (!tok) return setStatus('disconnected');
-  if (isMobile()) return setStatus('unsupported', 'Spotify в браузере работает только на компьютере');
+  if (isMobile()) return startConnect('Этот браузер не играет Spotify сам — выберите устройство Spotify');
   setStatus('connecting');
   try {
     await loadSdk();
   } catch (e) {
-    return setStatus('error', String((e as Error).message));
+    return startConnect(String((e as Error).message));
   }
   const Sp = (window as any).Spotify;
   player = new Sp.Player({
@@ -147,13 +202,15 @@ export async function spotifyInit() {
     setStatus('error', 'Устройство Spotify пропало');
     if (playing) lostHandler?.();
   });
-  player.addListener('initialization_error', ({ message }: any) => setStatus('unsupported', message));
+  player.addListener('initialization_error', ({ message }: any) => { player = null; startConnect(message); });
   player.addListener('authentication_error', ({ message }: any) => { remove(TK); setStatus('disconnected', message); });
   player.addListener('account_error', ({ message }: any) => setStatus('no_premium', message));
+  // браузер без защиты контента (EME) не готов за 10 с — переходим на Connect
+  setTimeout(() => { if (mode === 'sdk' && !deviceId && status === 'connecting') { try { player?.disconnect(); } catch { /* */ } player = null; startConnect('Браузер не играет Spotify сам'); } }, 10000);
   player.addListener('playback_error', ({ message }: any) => setStatus('error', message));
   player.addListener('player_state_changed', () => neutralMedia());
   const ok = await player.connect();
-  if (!ok) setStatus('unsupported', 'Браузер не поддерживает Spotify Web Playback');
+  if (!ok) { player = null; startConnect('Браузер не играет Spotify сам'); }
 }
 
 /** Нейтральные метаданные, чтобы название не всплыло в системных медиа-контролах */
@@ -170,6 +227,17 @@ function neutralMedia() {
 }
 
 export async function spotifyPlay(trackId: string, positionMs = 0): Promise<boolean> {
+  if (mode === 'connect') {
+    const id = await remoteId();
+    if (!id) return false;
+    const r = await api(`/me/player/play?device_id=${encodeURIComponent(id)}`, { method: 'PUT', body: JSON.stringify({ uris: [`spotify:track:${trackId}`], position_ms: positionMs }) });
+    if (!r || (!r.ok && r.status !== 204)) { setStatus('error', `Spotify вернул ошибку ${r?.status ?? ''}`); return false; }
+    playing = true;
+    clock = { start: Date.now() - positionMs, pausedAt: 0, dur: 0 };
+    // длительность — один запрос; название трека из ответа не берём
+    setTimeout(async () => { const st = await api('/me/player').catch(() => null); if (st?.ok && st.status !== 204) { const j = await st.json(); clock.dur = j?.item?.duration_ms ?? 0; } }, 1500);
+    return true;
+  }
   const tok = await accessToken();
   if (!tok || !deviceId) return false;
   try { await player?.activateElement?.(); } catch { /* */ }
@@ -184,17 +252,51 @@ export async function spotifyPlay(trackId: string, positionMs = 0): Promise<bool
   return true;
 }
 
-export async function spotifyPause() { playing = false; try { await player?.pause(); } catch { /* */ } }
-export async function spotifyResume() { playing = true; try { await player?.resume(); } catch { /* */ } neutralMedia(); }
+export async function spotifyPause() {
+  playing = false;
+  if (mode === 'connect') { if (!clock.pausedAt) clock.pausedAt = Date.now(); await api('/me/player/pause', { method: 'PUT' }).catch(() => null); return; }
+  try { await player?.pause(); } catch { /* */ }
+}
+export async function spotifyResume() {
+  playing = true;
+  if (mode === 'connect') {
+    if (clock.pausedAt) { clock.start += Date.now() - clock.pausedAt; clock.pausedAt = 0; }
+    await api(`/me/player/play${remote ? `?device_id=${encodeURIComponent(remote.id)}` : ''}`, { method: 'PUT' }).catch(() => null);
+    return;
+  }
+  try { await player?.resume(); } catch { /* */ }
+  neutralMedia();
+}
 export async function spotifySkip(sec: number) {
+  if (mode === 'connect') {
+    const pos = Math.max(0, (clock.pausedAt || Date.now()) - clock.start + sec * 1000);
+    clock.start -= sec * 1000;
+    await api(`/me/player/seek?position_ms=${Math.round(pos)}`, { method: 'PUT' }).catch(() => null);
+    return;
+  }
   try {
     const st = await player?.getCurrentState();
     if (st) await player.seek(st.position + sec * 1000);
   } catch { /* */ }
 }
 export async function spotifyStop() { if (playing) await spotifyPause(); }
-export function spotifyVolume(v: number) { try { player?.setVolume(Math.max(0, Math.min(1, v))); } catch { /* */ } }
+let volTimer: any = null;
+export function spotifyVolume(v: number) {
+  const x = Math.max(0, Math.min(1, v));
+  if (mode === 'connect') {
+    // громкость меняют ползунком — шлём одно значение, когда ползунок остановился
+    clearTimeout(volTimer);
+    volTimer = setTimeout(() => api(`/me/player/volume?volume_percent=${Math.round(x * 100)}`, { method: 'PUT' }).catch(() => null), 400);
+    return;
+  }
+  try { player?.setVolume(x); } catch { /* */ }
+}
 export async function spotifyProgress(): Promise<{ pos: number; dur: number } | null> {
+  if (mode === 'connect') {
+    // считаем по часам, чтобы не дёргать Web API каждые полсекунды
+    if (!clock.start || !clock.dur) return null;
+    return { pos: (clock.pausedAt || Date.now()) - clock.start, dur: clock.dur };
+  }
   try {
     const st = await player?.getCurrentState();
     return st ? { pos: st.position, dur: st.duration } : null;
@@ -206,6 +308,7 @@ export const STATUS_TEXT: Record<SpotifyStatus, string> = {
   disconnected: 'Spotify не подключён',
   connecting: 'Подключаемся к Spotify…',
   ready: 'Spotify подключён',
+  choose_device: 'Выберите, где играть музыку',
   no_premium: 'Нужен Spotify Premium',
   unsupported: 'Этот браузер не поддерживает Spotify',
   error: 'Ошибка Spotify',
