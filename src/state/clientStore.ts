@@ -17,6 +17,10 @@ export class ClientGame {
   private listeners = new Set<() => void>();
   private version = 0;
   private errTimer: any;
+  private helloTimer: any;
+  private gotState = false;
+  /** когда начали подключаться — чтобы через 15 с показать подсказку */
+  since = 0;
   readonly clientId: string;
 
   constructor(public room: string, public role: 'team' | 'host', public key?: string) {
@@ -25,8 +29,12 @@ export class ClientGame {
     this.t = new PeerClientTransport(room);
     this.t.onStatus = (st) => { this.status = st; this.notify(); };
     this.t.onOpen = () => this.hello();
+    // пока ТВ не прислал состояние — повторяем приветствие (первое могло потеряться)
+    this.helloTimer = setInterval(() => { if (this.status === 'online' && !this.gotState) this.hello(); }, 2500);
+    this.since = Date.now();
     this.t.onMessage = (m) => {
       if (m.t === 'state') {
+        this.gotState = true;
         this.view = m.view;
         this.you = m.you;
         this.tv = m.tv ?? {};
@@ -52,6 +60,7 @@ export class ClientGame {
     this.notify();
   }
 
+  stop() { clearInterval(this.helloTimer); this.t.stop(); }
   send(msg: any) { this.t.send(msg); }
   act(action: any) { this.t.send({ t: 'action', action }); }
   now() { return Date.now() + this.offset; }

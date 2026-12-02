@@ -66,7 +66,13 @@ export class TvGame {
   startNetwork() {
     this.transport?.stop();
     const t: HostTransport = this.state.mode === 'single' ? new LocalTransport() : new PeerHostTransport(this.state.room);
-    t.onStatus = (st, d) => { this.extras.netStatus = d === 'local' ? 'local' : st; this.notify(); };
+    let busy = 0;
+    t.onStatus = (st, d) => {
+      this.extras.netStatus = d === 'local' ? 'local' : st;
+      // id комнаты занят (старая вкладка ещё «держит» его на сервере): в лобби проще взять новый код
+      if (d === 'unavailable-id' && ++busy >= 3 && this.state.phase === 'lobby') { this.changeRoom(); return; }
+      this.notify();
+    };
     t.onConnect = (id) => this.clients.set(id, { role: 'guest', teamId: null, clientId: '' });
     t.onDisconnect = (id) => { this.clients.delete(id); this.syncOnline(); };
     t.onMessage = (id, m) => this.onClientMessage(id, m);
@@ -104,8 +110,8 @@ export class TvGame {
   }
 
   private onClientMessage(id: string, m: Msg) {
-    const c = this.clients.get(id);
-    if (!c) return;
+    let c = this.clients.get(id);
+    if (!c) { c = { role: 'guest', teamId: null, clientId: '' }; this.clients.set(id, c); }
     const reply = (msg: Msg) => this.transport?.send(id, msg);
     try {
       switch (m.t) {
@@ -164,8 +170,8 @@ export class TvGame {
   }
 
   private sendState(id: string) {
-    const c = this.clients.get(id);
-    if (!c) return;
+    let c = this.clients.get(id);
+    if (!c) { c = { role: 'guest', teamId: null, clientId: '' }; this.clients.set(id, c); }
     const viewer = c.role === 'host' ? 'host' : c.teamId ?? 'guest';
     this.transport?.send(id, {
       t: 'state', view: viewFor(this.state, viewer), now: Date.now(),
@@ -221,6 +227,16 @@ export class TvGame {
     if (s.phase === 'lobby') save(KEYS.config, s.config);
     save(KEYS.game, s);
     this.broadcast();
+    this.notify();
+  }
+
+  /** Новый код комнаты без сброса лобби (QR на экране обновится). */
+  private changeRoom() {
+    const room = randomCode(4);
+    save(KEYS.room, room);
+    this.state = { ...this.state, room };
+    save(KEYS.game, this.state);
+    this.startNetwork();
     this.notify();
   }
 
