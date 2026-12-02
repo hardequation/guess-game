@@ -1,0 +1,5828 @@
+[
+ {
+  "id": "1",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Была опубликована спецификация Bluetooth 1.0",
+   "year": 1999
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «Давай поженимся!»",
+   "year": 2008
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Была опубликована спецификация Bluetooth 1.0 (1999). Через 9 г.: Вышел первый выпуск «Давай поженимся!» (2008)."
+ },
+ {
+  "id": "2",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Валерий Меладзе — «Красиво»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/track/2MyudvgW2G1c8zlpzPvpZl",
+   "qrType": "spotify_track",
+   "songId": "ru-142"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Было объявлено, что «Вояджер-1» достиг межзвёздного пространства",
+   "year": 2013
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Валерий Меладзе — «Красиво» (1999). Через 14 г.: Было объявлено, что «Вояджер-1» достиг межзвёздного пространства (2013)."
+ },
+ {
+  "id": "3",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Рокки»",
+   "year": 1976
+  },
+  "b": {
+   "kind": "event",
+   "text": "В советский прокат вышла «Бриллиантовая рука»",
+   "year": 1969
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: В советский прокат вышла «Бриллиантовая рука» (1969). Через 7 г.: Вышел первый фильм «Рокки» (1976)."
+ },
+ {
+  "id": "4",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "«Прекрасное далёко» (из фильма «Гостья из будущего»)",
+   "year": 1985,
+   "qrUrl": "https://open.spotify.com/search/%D0%9F%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5%20%D0%B4%D0%B0%D0%BB%D1%91%D0%BA%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-39"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На орбиту запустили первый спутник системы GPS (Block I)",
+   "year": 1978
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: На орбиту запустили первый спутник системы GPS (Block I) (1978). Через 7 г.: «Прекрасное далёко» (из фильма «Гостья из будущего») (1985)."
+ },
+ {
+  "id": "5",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск реалити-шоу «Дом-2»",
+   "year": 2004
+  },
+  "b": {
+   "kind": "event",
+   "text": "Открыли комету Хейла — Боппа",
+   "year": 1995
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Открыли комету Хейла — Боппа (1995). Через 9 г.: Вышел первый выпуск реалити-шоу «Дом-2» (2004)."
+ },
+ {
+  "id": "6",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ленинград — «В Питере — пить»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%20%D0%92%20%D0%9F%D0%B8%D1%82%D0%B5%D1%80%D0%B5%20%E2%80%94%20%D0%BF%D0%B8%D1%82%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-189"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый «Аватар» Джеймса Кэмерона",
+   "year": 2009
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый «Аватар» Джеймса Кэмерона (2009). Через 7 г.: Ленинград — «В Питере — пить» (2016)."
+ },
+ {
+  "id": "7",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Little Big — «Hypnodancer»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/search/Little%20Big%20Hypnodancer",
+   "qrType": "spotify_search",
+   "songId": "ru-250"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Интерстеллар»",
+   "year": 2014
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Интерстеллар» (2014). Через 6 г.: Little Big — «Hypnodancer» (2020)."
+ },
+ {
+  "id": "8",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ленинград — «Экстаз»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%20%D0%AD%D0%BA%D1%81%D1%82%D0%B0%D0%B7",
+   "qrType": "spotify_search",
+   "songId": "ru-239"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «ВАЛЛ-И»",
+   "year": 2008
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел мультфильм «ВАЛЛ-И» (2008). Через 9 г.: Ленинград — «Экстаз» (2017)."
+ },
+ {
+  "id": "9",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый мультфильм «Винни-Пух» Фёдора Хитрука",
+   "year": 1969
+  },
+  "b": {
+   "kind": "event",
+   "text": "Началась публикация комикса Peanuts (Снупи и Чарли Браун)",
+   "year": 1950
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Началась публикация комикса Peanuts (Снупи и Чарли Браун) (1950). Через 19 г.: Вышел первый мультфильм «Винни-Пух» Фёдора Хитрука (1969)."
+ },
+ {
+  "id": "10",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Баста — «Выпускной (Медлячок)»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D0%B0%D1%81%D1%82%D0%B0%20%D0%92%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%BE%D0%B9%20%28%D0%9C%D0%B5%D0%B4%D0%BB%D1%8F%D1%87%D0%BE%D0%BA%29",
+   "qrType": "spotify_search",
+   "songId": "ru-262"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла «Игра престолов» — первая книга цикла «Песнь льда и огня»",
+   "year": 1996
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышла «Игра престолов» — первая книга цикла «Песнь льда и огня» (1996). Через 20 г.: Баста — «Выпускной (Медлячок)» (2016)."
+ },
+ {
+  "id": "11",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Владимир Высоцкий — «Песня о друге»",
+   "year": 1967,
+   "qrUrl": "https://open.spotify.com/track/3wxJbcH1QuG8TBfn9PJYt2",
+   "qrType": "spotify_track",
+   "songId": "ru-10"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Уотсон и Крик опубликовали модель двойной спирали ДНК",
+   "year": 1953
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Уотсон и Крик опубликовали модель двойной спирали ДНК (1953). Через 14 г.: Владимир Высоцкий — «Песня о друге» (1967)."
+ },
+ {
+  "id": "12",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "t.A.T.u. — «Простые движения»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/search/t.A.T.u.%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D1%8B%D0%B5%20%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-257"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Зачарованные»",
+   "year": 1998
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: На телевидении стартовал сериал «Зачарованные» (1998). Через 4 г.: t.A.T.u. — «Простые движения» (2002)."
+ },
+ {
+  "id": "13",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ДДТ — «Что такое осень»",
+   "year": 1992,
+   "qrUrl": "https://open.spotify.com/track/0I8SX3V04hXzFZy3MJMzJ9",
+   "qrType": "spotify_track",
+   "songId": "ru-73"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая часть «Назад в будущее»",
+   "year": 1985
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая часть «Назад в будущее» (1985). Через 7 г.: ДДТ — «Что такое осень» (1992)."
+ },
+ {
+  "id": "14",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Земфира — «Хочешь?»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/search/%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D0%B0%20%D0%A5%D0%BE%D1%87%D0%B5%D1%88%D1%8C%3F",
+   "qrType": "spotify_search",
+   "songId": "ru-136"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый коммерческий смартфон на Android (HTC Dream)",
+   "year": 2008
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Земфира — «Хочешь?» (2000). Через 8 г.: Вышел первый коммерческий смартфон на Android (HTC Dream) (2008)."
+ },
+ {
+  "id": "15",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "«Песенка Красной Шапочки» (из фильма «Про Красную Шапочку»)",
+   "year": 1977,
+   "qrUrl": "https://open.spotify.com/track/0eyX4vvNEI7DkmB4mEwdaa",
+   "qrType": "spotify_track",
+   "songId": "ru-22"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В бельгийском журнале Spirou впервые появились Смурфики",
+   "year": 1958
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: В бельгийском журнале Spirou впервые появились Смурфики (1958). Через 19 г.: «Песенка Красной Шапочки» (из фильма «Про Красную Шапочку») (1977)."
+ },
+ {
+  "id": "16",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Дима Билан — «Я ночной хулиган»",
+   "year": 2003,
+   "qrUrl": "https://open.spotify.com/track/6ufeZ4CpSKXtmQyUpkJpmh",
+   "qrType": "spotify_track",
+   "songId": "ru-155"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Друзья»",
+   "year": 1994
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: На телевидении стартовал сериал «Друзья» (1994). Через 9 г.: Дима Билан — «Я ночной хулиган» (2003)."
+ },
+ {
+  "id": "17",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Михаил Круг — «Владимирский централ»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%9A%D1%80%D1%83%D0%B3%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB",
+   "qrType": "spotify_search",
+   "songId": "ru-115"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Майкл Джордан сделал свой знаменитый победный бросок «The Shot»",
+   "year": 1989
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Майкл Джордан сделал свой знаменитый победный бросок «The Shot» (1989). Через 9 г.: Михаил Круг — «Владимирский централ» (1998)."
+ },
+ {
+  "id": "18",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Было объявлено о завершении проекта «Геном человека»",
+   "year": 2003
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Интерны»",
+   "year": 2010
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Было объявлено о завершении проекта «Геном человека» (2003). Через 7 г.: На телевидении стартовал сериал «Интерны» (2010)."
+ },
+ {
+  "id": "19",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Жил-был пёс»",
+   "year": 1982
+  },
+  "b": {
+   "kind": "event",
+   "text": "Было найдено знаменитое ископаемое «Люси»",
+   "year": 1974
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Было найдено знаменитое ископаемое «Люси» (1974). Через 8 г.: Вышел мультфильм «Жил-был пёс» (1982)."
+ },
+ {
+  "id": "20",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Дима Билан — «Невозможное возможно»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/track/1j5Cqb6DiVS8YP2cL0NMkJ",
+   "qrType": "spotify_track",
+   "songId": "ru-230"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел дебютный сингл Spice Girls Wannabe",
+   "year": 1996
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел дебютный сингл Spice Girls Wannabe (1996). Через 10 г.: Дима Билан — «Невозможное возможно» (2006)."
+ },
+ {
+  "id": "21",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Artik & Asti — «Неделимые»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/Artik%20%26%20Asti%20%D0%9D%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D0%BC%D1%8B%D0%B5",
+   "qrType": "spotify_search",
+   "songId": "ru-246"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла мобильная игра Cut the Rope",
+   "year": 2010
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла мобильная игра Cut the Rope (2010). Через 7 г.: Artik & Asti — «Неделимые» (2017)."
+ },
+ {
+  "id": "22",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Зонд «Пионер-10» отправился к Юпитеру",
+   "year": 1972
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении впервые показали «Гостью из будущего»",
+   "year": 1985
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Зонд «Пионер-10» отправился к Юпитеру (1972). Через 13 г.: На телевидении впервые показали «Гостью из будущего» (1985)."
+ },
+ {
+  "id": "23",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "МакSим — «Знаешь ли ты»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D0%BAS%D0%B8%D0%BC%20%D0%97%D0%BD%D0%B0%D0%B5%D1%88%D1%8C%20%D0%BB%D0%B8%20%D1%82%D1%8B",
+   "qrType": "spotify_search",
+   "songId": "ru-165"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Опубликовали первый снимок чёрной дыры",
+   "year": 2019
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: МакSим — «Знаешь ли ты» (2006). Через 13 г.: Опубликовали первый снимок чёрной дыры (2019)."
+ },
+ {
+  "id": "24",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ВИА Гра — «Цветок и нож»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/track/5tVdUmSwGVX5BHdlxQ4uPg",
+   "qrType": "spotify_track",
+   "songId": "ru-269"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В США запустили первые коммерческие цифровые спутниковые ТВ-сервисы DirecTV",
+   "year": 1994
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В США запустили первые коммерческие цифровые спутниковые ТВ-сервисы DirecTV (1994). Через 12 г.: ВИА Гра — «Цветок и нож» (2006)."
+ },
+ {
+  "id": "25",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел фильм «9 рота»",
+   "year": 2005
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Большой Лебовски»",
+   "year": 1998
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Большой Лебовски» (1998). Через 7 г.: Вышел фильм «9 рота» (2005)."
+ },
+ {
+  "id": "26",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Кухня»",
+   "year": 2012
+  },
+  "b": {
+   "kind": "event",
+   "text": "Впервые на зимней Олимпиаде выступили игроки NHL",
+   "year": 1998
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Впервые на зимней Олимпиаде выступили игроки NHL (1998). Через 14 г.: На телевидении стартовал сериал «Кухня» (2012)."
+ },
+ {
+  "id": "27",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Люся Чеботина — «Солнце Монако»",
+   "year": 2021,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D1%8E%D1%81%D1%8F%20%D0%A7%D0%B5%D0%B1%D0%BE%D1%82%D0%B8%D0%BD%D0%B0%20%D0%A1%D0%BE%D0%BB%D0%BD%D1%86%D0%B5%20%D0%9C%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-216"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Станция New Horizons пролетела мимо Плутона",
+   "year": 2015
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Станция New Horizons пролетела мимо Плутона (2015). Через 6 г.: Люся Чеботина — «Солнце Монако» (2021)."
+ },
+ {
+  "id": "28",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Иванушки International — «Где-то»",
+   "year": 1996,
+   "qrUrl": "https://open.spotify.com/search/%D0%98%D0%B2%D0%B0%D0%BD%D1%83%D1%88%D0%BA%D0%B8%20International%20%D0%93%D0%B4%D0%B5-%D1%82%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-235"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Лабиринт» с Дэвидом Боуи",
+   "year": 1986
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Лабиринт» с Дэвидом Боуи (1986). Через 10 г.: Иванушки International — «Где-то» (1996)."
+ },
+ {
+  "id": "29",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Дальнобойщики»",
+   "year": 2001
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая игра FIFA International Soccer",
+   "year": 1993
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая игра FIFA International Soccer (1993). Через 8 г.: На телевидении стартовал сериал «Дальнобойщики» (2001)."
+ },
+ {
+  "id": "30",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Олег Анофриев — «Есть только миг»",
+   "year": 1973,
+   "qrUrl": "https://open.spotify.com/track/1N0b533BM46FhudvhVGo3Z",
+   "qrType": "spotify_track",
+   "songId": "ru-15"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Nintendo выпустила Game Boy",
+   "year": 1989
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Олег Анофриев — «Есть только миг» (1973). Через 16 г.: Nintendo выпустила Game Boy (1989)."
+ },
+ {
+  "id": "31",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Трое из Простоквашино»",
+   "year": 1978
+  },
+  "b": {
+   "kind": "event",
+   "text": "Люди впервые высадились на Луну",
+   "year": 1969
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Люди впервые высадились на Луну (1969). Через 9 г.: Вышел мультфильм «Трое из Простоквашино» (1978)."
+ },
+ {
+  "id": "32",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Марк Бернес — «С чего начинается Родина»",
+   "year": 1968,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D1%80%D0%BA%20%D0%91%D0%B5%D1%80%D0%BD%D0%B5%D1%81%20%D0%A1%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-241"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Компания Mattel представила куклу Barbie",
+   "year": 1959
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Компания Mattel представила куклу Barbie (1959). Через 9 г.: Марк Бернес — «С чего начинается Родина» (1968)."
+ },
+ {
+  "id": "33",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Руки Вверх! — «Студент»",
+   "year": 1997,
+   "qrUrl": "https://open.spotify.com/track/5dAIFoH27Ekt5xpM4II975",
+   "qrType": "spotify_track",
+   "songId": "ru-110"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел диснеевский мультфильм «Русалочка»",
+   "year": 1989
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел диснеевский мультфильм «Русалочка» (1989). Через 8 г.: Руки Вверх! — «Студент» (1997)."
+ },
+ {
+  "id": "34",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На телевидении впервые показали «Иронию судьбы, или С лёгким паром!»",
+   "year": 1976
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Лондоне заработал банкомат Barclays",
+   "year": 1967
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В Лондоне заработал банкомат Barclays (1967). Через 9 г.: На телевидении впервые показали «Иронию судьбы, или С лёгким паром!» (1976)."
+ },
+ {
+  "id": "35",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Валерий Леонтьев — «Каждый хочет любить»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/track/1CIJQlxUtaza4eSAGrlZhk",
+   "qrType": "spotify_track",
+   "songId": "ru-271"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман Стивена Кинга «Оно»",
+   "year": 1986
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман Стивена Кинга «Оно» (1986). Через 13 г.: Валерий Леонтьев — «Каждый хочет любить» (1999)."
+ },
+ {
+  "id": "36",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Филипп Киркоров — «Цвет настроения синий»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/search/%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BF%20%D0%9A%D0%B8%D1%80%D0%BA%D0%BE%D1%80%D0%BE%D0%B2%20%D0%A6%D0%B2%D0%B5%D1%82%20%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%81%D0%B8%D0%BD%D0%B8%D0%B9",
+   "qrType": "spotify_search",
+   "songId": "ru-197"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая серия «Игры престолов»",
+   "year": 2011
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая серия «Игры престолов» (2011). Через 7 г.: Филипп Киркоров — «Цвет настроения синий» (2018)."
+ },
+ {
+  "id": "37",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Little Big — «Skibidi»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/search/Little%20Big%20Skibidi",
+   "qrType": "spotify_search",
+   "songId": "ru-200"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В США поступил в продажу робот-пылесос Roomba",
+   "year": 2002
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В США поступил в продажу робот-пылесос Roomba (2002). Через 16 г.: Little Big — «Skibidi» (2018)."
+ },
+ {
+  "id": "38",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ВИА Гра — «Не оставляй меня, любимый»",
+   "year": 2003,
+   "qrUrl": "https://open.spotify.com/track/0r2pABIWrPa8TGnlb6FBLn",
+   "qrType": "spotify_track",
+   "songId": "ru-153"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В CERN объявили об открытии частицы, соответствующей бозону Хиггса",
+   "year": 2012
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: ВИА Гра — «Не оставляй меня, любимый» (2003). Через 9 г.: В CERN объявили об открытии частицы, соответствующей бозону Хиггса (2012)."
+ },
+ {
+  "id": "39",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Little Big — «Give Me Your Money»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/3UkPUZcqN1x41vTX6AQ8rA",
+   "qrType": "spotify_track",
+   "songId": "ru-249"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая игра Call of Duty",
+   "year": 2003
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая игра Call of Duty (2003). Через 12 г.: Little Big — «Give Me Your Money» (2015)."
+ },
+ {
+  "id": "40",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Дима Билан — «Never Let You Go»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/search/%D0%94%D0%B8%D0%BC%D0%B0%20%D0%91%D0%B8%D0%BB%D0%B0%D0%BD%20Never%20Let%20You%20Go",
+   "qrType": "spotify_search",
+   "songId": "ru-164"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Была зарегистрирована компания Google",
+   "year": 1998
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Была зарегистрирована компания Google (1998). Через 8 г.: Дима Билан — «Never Let You Go» (2006)."
+ },
+ {
+  "id": "41",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Начал вещать российский MTV",
+   "year": 1998
+  },
+  "b": {
+   "kind": "event",
+   "text": "На экраны вышел фильм «Красотка»",
+   "year": 1990
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: На экраны вышел фильм «Красотка» (1990). Через 8 г.: Начал вещать российский MTV (1998)."
+ },
+ {
+  "id": "42",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ВИА Гра — «Попытка №5»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%98%D0%90%20%D0%93%D1%80%D0%B0%20%D0%9F%D0%BE%D0%BF%D1%8B%D1%82%D0%BA%D0%B0%20%E2%84%965",
+   "qrType": "spotify_search",
+   "songId": "ru-144"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Открылся App Store",
+   "year": 2008
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: ВИА Гра — «Попытка №5» (2000). Через 8 г.: Открылся App Store (2008)."
+ },
+ {
+  "id": "43",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Элджей и Feduk — «Розовое вино»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/%D0%AD%D0%BB%D0%B4%D0%B6%D0%B5%D0%B9%20%D0%B8%20Feduk%20%D0%A0%D0%BE%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%B2%D0%B8%D0%BD%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-195"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая серия американского сериала «Офис»",
+   "year": 2005
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая серия американского сериала «Офис» (2005). Через 12 г.: Элджей и Feduk — «Розовое вино» (2017)."
+ },
+ {
+  "id": "44",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Любэ — «Батька Махно»",
+   "year": 1991,
+   "qrUrl": "https://open.spotify.com/track/2T2uS6CTWRODtSu1aPStg8",
+   "qrType": "spotify_track",
+   "songId": "ru-221"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продажу поступили первые коммерческие музыкальные CD и CD-плеер Sony CDP-101",
+   "year": 1982
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В продажу поступили первые коммерческие музыкальные CD и CD-плеер Sony CDP-101 (1982). Через 9 г.: Любэ — «Батька Махно» (1991)."
+ },
+ {
+  "id": "45",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ирина Аллегрова — «Странник мой»",
+   "year": 1992,
+   "qrUrl": "https://open.spotify.com/track/7kWGSp4B02Xn4cL8NEBYpO",
+   "qrType": "spotify_track",
+   "songId": "ru-75"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Начал вещать американский телеканал MTV",
+   "year": 1981
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Начал вещать американский телеканал MTV (1981). Через 11 г.: Ирина Аллегрова — «Странник мой» (1992)."
+ },
+ {
+  "id": "46",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Время и Стекло — «Имя 505»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D1%80%D0%B5%D0%BC%D1%8F%20%D0%B8%20%D0%A1%D1%82%D0%B5%D0%BA%D0%BB%D0%BE%20%D0%98%D0%BC%D1%8F%20505",
+   "qrType": "spotify_search",
+   "songId": "ru-185"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Марсоходы Spirit и Opportunity начали работу на Марсе",
+   "year": 2004
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Марсоходы Spirit и Opportunity начали работу на Марсе (2004). Через 11 г.: Время и Стекло — «Имя 505» (2015)."
+ },
+ {
+  "id": "47",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый фильм об Индиане Джонсе",
+   "year": 1981
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Иван Васильевич меняет профессию»",
+   "year": 1973
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Иван Васильевич меняет профессию» (1973). Через 8 г.: Вышел первый фильм об Индиане Джонсе (1981)."
+ },
+ {
+  "id": "48",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Валерий Меладзе и ВИА Гра — «Притяжения больше нет»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9%20%D0%9C%D0%B5%D0%BB%D0%B0%D0%B4%D0%B7%D0%B5%20%D0%B8%20%D0%92%D0%98%D0%90%20%D0%93%D1%80%D0%B0%20%D0%9F%D1%80%D0%B8%D1%82%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%20%D0%BD%D0%B5%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-149"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Майк Тайсон объединил три основных чемпионских титула в тяжёлом весе (WBA, WBC и IBF)",
+   "year": 1987
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Майк Тайсон объединил три основных чемпионских титула в тяжёлом весе (WBA, WBC и IBF) (1987). Через 15 г.: Валерий Меладзе и ВИА Гра — «Притяжения больше нет» (2002)."
+ },
+ {
+  "id": "49",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Сплин — «Моё сердце»",
+   "year": 2001,
+   "qrUrl": "https://open.spotify.com/track/5M3OJokRysqWyo1ewy8Yox",
+   "qrType": "spotify_track",
+   "songId": "ru-163"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Король Лев»",
+   "year": 1994
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел мультфильм «Король Лев» (1994). Через 7 г.: Сплин — «Моё сердце» (2001)."
+ },
+ {
+  "id": "50",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Король и Шут — «Кукла колдуна»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/track/2DYzsMQpO7xOw7b3JwyIWP",
+   "qrType": "spotify_track",
+   "songId": "ru-120"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Линус Торвальдс опубликовал первую версию ядра Linux",
+   "year": 1991
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Линус Торвальдс опубликовал первую версию ядра Linux (1991). Через 8 г.: Король и Шут — «Кукла колдуна» (1999)."
+ },
+ {
+  "id": "51",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Юрий Антонов — «Крыша дома твоего»",
+   "year": 1983,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%AE%D1%80%D0%B8%D0%B9%20%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%20%D0%9A%D1%80%D1%8B%D1%88%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%82%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE",
+   "qrType": "yandex_search",
+   "songId": "ru-31"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Была основана компания Apple",
+   "year": 1976
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Была основана компания Apple (1976). Через 7 г.: Юрий Антонов — «Крыша дома твоего» (1983)."
+ },
+ {
+  "id": "52",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Моргенштерн — «Cristal & МОЁТ»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/track/4KfmruShP5zOi9hYjM76e6",
+   "qrType": "spotify_track",
+   "songId": "ru-212"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Футбольная сборная Греции выиграла чемпионат Европы",
+   "year": 2004
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Футбольная сборная Греции выиграла чемпионат Европы (2004). Через 16 г.: Моргенштерн — «Cristal & МОЁТ» (2020)."
+ },
+ {
+  "id": "53",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Юрий Шатунов — «Седая ночь»",
+   "year": 1988,
+   "qrUrl": "https://open.spotify.com/search/%D0%AE%D1%80%D0%B8%D0%B9%20%D0%A8%D0%B0%D1%82%D1%83%D0%BD%D0%BE%D0%B2%20%D0%A1%D0%B5%D0%B4%D0%B0%D1%8F%20%D0%BD%D0%BE%D1%87%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-57"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Объявили об открытии 51 Pegasi b — первой планеты у звезды солнечного типа",
+   "year": 1995
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Юрий Шатунов — «Седая ночь» (1988). Через 7 г.: Объявили об открытии 51 Pegasi b — первой планеты у звезды солнечного типа (1995)."
+ },
+ {
+  "id": "54",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Винтаж — «Одиночество любви»",
+   "year": 2008,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%B8%D0%BD%D1%82%D0%B0%D0%B6%20%D0%9E%D0%B4%D0%B8%D0%BD%D0%BE%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-273"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Сборная ФРГ выиграла чемпионат мира по футболу в Италии",
+   "year": 1990
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Сборная ФРГ выиграла чемпионат мира по футболу в Италии (1990). Через 18 г.: Винтаж — «Одиночество любви» (2008)."
+ },
+ {
+  "id": "55",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Земфира — «СПИД»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/track/7KLzfPHk2DX4AjYBO9XsdF",
+   "qrType": "spotify_track",
+   "songId": "ru-131"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Международный астрономический союз перевёл Плутон в категорию карликовых планет",
+   "year": 2006
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Земфира — «СПИД» (1999). Через 7 г.: Международный астрономический союз перевёл Плутон в категорию карликовых планет (2006)."
+ },
+ {
+  "id": "56",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Чайф — «Аргентина — Ямайка 5:0»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/search/%D0%A7%D0%B0%D0%B9%D1%84%20%D0%90%D1%80%D0%B3%D0%B5%D0%BD%D1%82%D0%B8%D0%BD%D0%B0%20%E2%80%94%20%D0%AF%D0%BC%D0%B0%D0%B9%D0%BA%D0%B0%205%3A0",
+   "qrType": "spotify_search",
+   "songId": "ru-87"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На зимней Олимпиаде сборная США по хоккею победила сборную СССР («Чудо на льду»)",
+   "year": 1980
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: На зимней Олимпиаде сборная США по хоккею победила сборную СССР («Чудо на льду») (1980). Через 18 г.: Чайф — «Аргентина — Ямайка 5:0» (1998)."
+ },
+ {
+  "id": "57",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Полина Гагарина — «A Million Voices»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/search/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%20A%20Million%20Voices",
+   "qrType": "spotify_search",
+   "songId": "ru-187"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На Олимпиаде в Сиднее дебютировал триатлон",
+   "year": 2000
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: На Олимпиаде в Сиднее дебютировал триатлон (2000). Через 15 г.: Полина Гагарина — «A Million Voices» (2015)."
+ },
+ {
+  "id": "58",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Сергей Лазарев — «You Are the Only One»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/track/7ANprWfKB8UoNggroXtfUv",
+   "qrType": "spotify_track",
+   "songId": "ru-191"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Властелин колец»",
+   "year": 2001
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый фильм «Властелин колец» (2001). Через 15 г.: Сергей Лазарев — «You Are the Only One» (2016)."
+ },
+ {
+  "id": "59",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел фильм «Служебный роман»",
+   "year": 1977
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии вышла первая The Legend of Zelda",
+   "year": 1986
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Служебный роман» (1977). Через 9 г.: В Японии вышла первая The Legend of Zelda (1986)."
+ },
+ {
+  "id": "60",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Little Big — «I'm OK»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/6bkzn3e9gtiP0xJTJnQ2eM",
+   "qrType": "spotify_track",
+   "songId": "ru-251"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Китайский луноход «Юйту» начал работу на Луне",
+   "year": 2013
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Китайский луноход «Юйту» начал работу на Луне (2013). Через 6 г.: Little Big — «I'm OK» (2019)."
+ },
+ {
+  "id": "61",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Аквариум — «Город золотой»",
+   "year": 1987,
+   "qrUrl": "https://open.spotify.com/track/3TMLktb3caOcwjj814vU2q",
+   "qrType": "spotify_track",
+   "songId": "ru-47"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продажу поступил IBM Simon — телефон с сенсорным экраном и функциями КПК",
+   "year": 1994
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Аквариум — «Город золотой» (1987). Через 7 г.: В продажу поступил IBM Simon — телефон с сенсорным экраном и функциями КПК (1994)."
+ },
+ {
+  "id": "62",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Звери — «Районы-кварталы»",
+   "year": 2004,
+   "qrUrl": "https://open.spotify.com/search/%D0%97%D0%B2%D0%B5%D1%80%D0%B8%20%D0%A0%D0%B0%D0%B9%D0%BE%D0%BD%D1%8B-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%D1%8B",
+   "qrType": "spotify_search",
+   "songId": "ru-158"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая книга о Гарри Поттере",
+   "year": 1997
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая книга о Гарри Поттере (1997). Через 7 г.: Звери — «Районы-кварталы» (2004)."
+ },
+ {
+  "id": "63",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На экраны вышли диснеевские «101 далматинец»",
+   "year": 1961
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Ёжик в тумане»",
+   "year": 1975
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: На экраны вышли диснеевские «101 далматинец» (1961). Через 14 г.: Вышел мультфильм «Ёжик в тумане» (1975)."
+ },
+ {
+  "id": "64",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Моргенштерн и Элджей — «Кадиллак»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%BE%D1%80%D0%B3%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D1%80%D0%BD%20%D0%B8%20%D0%AD%D0%BB%D0%B4%D0%B6%D0%B5%D0%B9%20%D0%9A%D0%B0%D0%B4%D0%B8%D0%BB%D0%BB%D0%B0%D0%BA",
+   "qrType": "spotify_search",
+   "songId": "ru-211"
+  },
+  "b": {
+   "kind": "event",
+   "text": "SpaceShipOne совершил первый пилотируемый суборбитальный космический полёт частного аппарата",
+   "year": 2004
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: SpaceShipOne совершил первый пилотируемый суборбитальный космический полёт частного аппарата (2004). Через 16 г.: Моргенштерн и Элджей — «Кадиллак» (2020)."
+ },
+ {
+  "id": "65",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышла первая Half-Life",
+   "year": 1998
+  },
+  "b": {
+   "kind": "event",
+   "text": "На российском телевидении стартовал Comedy Club",
+   "year": 2005
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая Half-Life (1998). Через 7 г.: На российском телевидении стартовал Comedy Club (2005)."
+ },
+ {
+  "id": "66",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Земфира — «Ариведерчи»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/track/0Dkrpy1igf5ufo4hHgTkcz",
+   "qrType": "spotify_track",
+   "songId": "ru-130"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Бразилии впервые издали «Алхимика» Пауло Коэльо",
+   "year": 1988
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: В Бразилии впервые издали «Алхимика» Пауло Коэльо (1988). Через 11 г.: Земфира — «Ариведерчи» (1999)."
+ },
+ {
+  "id": "67",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Любэ — «Конь»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D1%8E%D0%B1%D1%8D%20%D0%9A%D0%BE%D0%BD%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-85"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «Городка»",
+   "year": 1993
+  },
+  "theme": "ТВ",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск «Городка» (1993). Через 1 г.: Любэ — «Конь» (1994)."
+ },
+ {
+  "id": "68",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "t.A.T.u. — «Нас не догонят»",
+   "year": 2001,
+   "qrUrl": "https://open.spotify.com/search/t.A.T.u.%20%D0%9D%D0%B0%D1%81%20%D0%BD%D0%B5%20%D0%B4%D0%BE%D0%B3%D0%BE%D0%BD%D1%8F%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-143"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Родилась клонированная овечка Долли",
+   "year": 1996
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Родилась клонированная овечка Долли (1996). Через 5 г.: t.A.T.u. — «Нас не догонят» (2001)."
+ },
+ {
+  "id": "69",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Винтаж — «Микки»",
+   "year": 2010,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%B8%D0%BD%D1%82%D0%B0%D0%B6%20%D0%9C%D0%B8%D0%BA%D0%BA%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-274"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман Чака Паланика «Бойцовский клуб»",
+   "year": 1996
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман Чака Паланика «Бойцовский клуб» (1996). Через 14 г.: Винтаж — «Микки» (2010)."
+ },
+ {
+  "id": "70",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Artik & Asti — «Я твоя»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/Artik%20%26%20Asti%20%D0%AF%20%D1%82%D0%B2%D0%BE%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-196"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Запустили WhatsApp",
+   "year": 2009
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Запустили WhatsApp (2009). Через 7 г.: Artik & Asti — «Я твоя» (2016)."
+ },
+ {
+  "id": "71",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Игорь Николаев — «Выпьем за любовь»",
+   "year": 1995,
+   "qrUrl": "https://open.spotify.com/track/6ogfAC0SIykRrm9rTpPY1O",
+   "qrType": "spotify_track",
+   "songId": "ru-112"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Был запущен сервис Skype",
+   "year": 2003
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Игорь Николаев — «Выпьем за любовь» (1995). Через 8 г.: Был запущен сервис Skype (2003)."
+ },
+ {
+  "id": "72",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «Сам себе режиссёр»",
+   "year": 1992
+  },
+  "b": {
+   "kind": "event",
+   "text": "Была запущена Wikipedia",
+   "year": 2001
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск «Сам себе режиссёр» (1992). Через 9 г.: Была запущена Wikipedia (2001)."
+ },
+ {
+  "id": "73",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Леонид Агутин — «Хоп-хей, ла-ла-лей»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/track/7DzM5VGKEh8TwU9Rv4P7UQ",
+   "qrType": "spotify_track",
+   "songId": "ru-81"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии вышла Super Mario Bros.",
+   "year": 1985
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: В Японии вышла Super Mario Bros. (1985). Через 9 г.: Леонид Агутин — «Хоп-хей, ла-ла-лей» (1994)."
+ },
+ {
+  "id": "74",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ирина Аллегрова — «Привет, Андрей»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/track/62UVULFPrEqZlsnrD8LKD8",
+   "qrType": "spotify_track",
+   "songId": "ru-220"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В прокат вышел фильм «Инопланетянин» Стивена Спилберга",
+   "year": 1982
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: В прокат вышел фильм «Инопланетянин» Стивена Спилберга (1982). Через 12 г.: Ирина Аллегрова — «Привет, Андрей» (1994)."
+ },
+ {
+  "id": "75",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ирина Аллегрова — «Императрица»",
+   "year": 1997,
+   "qrUrl": "https://open.spotify.com/track/0TfiiqaC8LXNA5dQVpTLM9",
+   "qrType": "spotify_track",
+   "songId": "ru-82"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Был запущен видеосервис YouTube",
+   "year": 2005
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Ирина Аллегрова — «Императрица» (1997). Через 8 г.: Был запущен видеосервис YouTube (2005)."
+ },
+ {
+  "id": "76",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Михаил Муромов — «Яблоки на снегу»",
+   "year": 1986,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%9C%D1%83%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%20%D0%AF%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D1%81%D0%BD%D0%B5%D0%B3%D1%83",
+   "qrType": "spotify_search",
+   "songId": "ru-42"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Intel выпустила микропроцессор 4004",
+   "year": 1971
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Intel выпустила микропроцессор 4004 (1971). Через 15 г.: Михаил Муромов — «Яблоки на снегу» (1986)."
+ },
+ {
+  "id": "77",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Дима Билан — «Мулатка»",
+   "year": 2004,
+   "qrUrl": "https://open.spotify.com/track/7cBie0zk6GKd6hMVXXAiVE",
+   "qrType": "spotify_track",
+   "songId": "ru-231"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Пятый элемент»",
+   "year": 1997
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Пятый элемент» (1997). Через 7 г.: Дима Билан — «Мулатка» (2004)."
+ },
+ {
+  "id": "78",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кипелов и Маврин — «Я свободен»",
+   "year": 1997,
+   "qrUrl": "https://open.spotify.com/search/%D0%9A%D0%B8%D0%BF%D0%B5%D0%BB%D0%BE%D0%B2%20%D0%B8%20%D0%9C%D0%B0%D0%B2%D1%80%D0%B8%D0%BD%20%D0%AF%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B5%D0%BD",
+   "qrType": "spotify_search",
+   "songId": "ru-105"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Диего Марадона стал чемпионом мира по футболу со сборной Аргентины",
+   "year": 1986
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Диего Марадона стал чемпионом мира по футболу со сборной Аргентины (1986). Через 11 г.: Кипелов и Маврин — «Я свободен» (1997)."
+ },
+ {
+  "id": "79",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел фильм «Особенности национальной охоты»",
+   "year": 1995
+  },
+  "b": {
+   "kind": "event",
+   "text": "Михаэль Шумахер завоевал седьмой чемпионский титул Формулы-1",
+   "year": 2004
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Особенности национальной охоты» (1995). Через 9 г.: Михаэль Шумахер завоевал седьмой чемпионский титул Формулы-1 (2004)."
+ },
+ {
+  "id": "80",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "София Ротару и Яак Йоала — «Лаванда»",
+   "year": 1985,
+   "qrUrl": "https://open.spotify.com/search/%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%20%D0%A0%D0%BE%D1%82%D0%B0%D1%80%D1%83%20%D0%B8%20%D0%AF%D0%B0%D0%BA%20%D0%99%D0%BE%D0%B0%D0%BB%D0%B0%20%D0%9B%D0%B0%D0%B2%D0%B0%D0%BD%D0%B4%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-38"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Инженер Kodak создал прототип цифрового фотоаппарата",
+   "year": 1975
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Инженер Kodak создал прототип цифрового фотоаппарата (1975). Через 10 г.: София Ротару и Яак Йоала — «Лаванда» (1985)."
+ },
+ {
+  "id": "81",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый фильм официальной бондианы «Доктор Ноу»",
+   "year": 1962
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Крокодил Гена»",
+   "year": 1969
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый фильм официальной бондианы «Доктор Ноу» (1962). Через 7 г.: Вышел мультфильм «Крокодил Гена» (1969)."
+ },
+ {
+  "id": "82",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Баста — «Моя игра»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D0%B0%D1%81%D1%82%D0%B0%20%D0%9C%D0%BE%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-169"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел альбом Nirvana Nevermind",
+   "year": 1991
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел альбом Nirvana Nevermind (1991). Через 7 г.: Баста — «Моя игра» (1998)."
+ },
+ {
+  "id": "83",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Little Big — «Uno»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/search/Little%20Big%20Uno",
+   "qrType": "spotify_search",
+   "songId": "ru-210"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Марсоход Curiosity совершил посадку на Марсе",
+   "year": 2012
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Марсоход Curiosity совершил посадку на Марсе (2012). Через 8 г.: Little Big — «Uno» (2020)."
+ },
+ {
+  "id": "84",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мумий Тролль — «Владивосток 2000»",
+   "year": 1997,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D1%83%D0%BC%D0%B8%D0%B9%20%D0%A2%D1%80%D0%BE%D0%BB%D0%BB%D1%8C%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%202000",
+   "qrType": "spotify_search",
+   "songId": "ru-106"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии поступил в продажу тамагочи",
+   "year": 1996
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: В Японии поступил в продажу тамагочи (1996). Через 1 г.: Мумий Тролль — «Владивосток 2000» (1997)."
+ },
+ {
+  "id": "85",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ВИА Гра — «Бриллианты»",
+   "year": 2005,
+   "qrUrl": "https://open.spotify.com/track/73lFHbBHoFzrLmFtauUopj",
+   "qrType": "spotify_track",
+   "songId": "ru-267"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Мулан»",
+   "year": 1998
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел мультфильм «Мулан» (1998). Через 7 г.: ВИА Гра — «Бриллианты» (2005)."
+ },
+ {
+  "id": "86",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Серебро — «Song #1»",
+   "year": 2007,
+   "qrUrl": "https://open.spotify.com/search/%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%20Song%20%231",
+   "qrType": "spotify_search",
+   "songId": "ru-170"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Михаэль Шумахер впервые стал чемпионом мира Формулы-1",
+   "year": 1994
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Михаэль Шумахер впервые стал чемпионом мира Формулы-1 (1994). Через 13 г.: Серебро — «Song #1» (2007)."
+ },
+ {
+  "id": "87",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Наутилус Помпилиус — «Крылья»",
+   "year": 1995,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%9D%D0%B0%D1%83%D1%82%D0%B8%D0%BB%D1%83%D1%81%20%D0%9F%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D0%B8%D1%83%D1%81%20%D0%9A%D1%80%D1%8B%D0%BB%D1%8C%D1%8F",
+   "qrType": "yandex_search",
+   "songId": "ru-93"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На американском телевидении стартовал сериал «Симпсоны»",
+   "year": 1989
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: На американском телевидении стартовал сериал «Симпсоны» (1989). Через 6 г.: Наутилус Помпилиус — «Крылья» (1995)."
+ },
+ {
+  "id": "88",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Открылся первый McDonald’s в Москве",
+   "year": 1990
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел альбом Майкла Джексона Thriller",
+   "year": 1982
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел альбом Майкла Джексона Thriller (1982). Через 8 г.: Открылся первый McDonald’s в Москве (1990)."
+ },
+ {
+  "id": "89",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Марк Бернес — «Шаланды, полные кефали»",
+   "year": 1943,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D1%80%D0%BA%20%D0%91%D0%B5%D1%80%D0%BD%D0%B5%D1%81%20%D0%A8%D0%B0%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%2C%20%D0%BF%D0%BE%D0%BB%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%B5%D1%84%D0%B0%D0%BB%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-240"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появилась игрушка-пружинка Slinky",
+   "year": 1945
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Марк Бернес — «Шаланды, полные кефали» (1943). Через 2 г.: Появилась игрушка-пружинка Slinky (1945)."
+ },
+ {
+  "id": "90",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Иванушки International — «Колечко»",
+   "year": 1996,
+   "qrUrl": "https://open.spotify.com/search/%D0%98%D0%B2%D0%B0%D0%BD%D1%83%D1%88%D0%BA%D0%B8%20International%20%D0%9A%D0%BE%D0%BB%D0%B5%D1%87%D0%BA%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-234"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Катарина Витт впервые выиграла олимпийское золото в фигурном катании",
+   "year": 1984
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Катарина Витт впервые выиграла олимпийское золото в фигурном катании (1984). Через 12 г.: Иванушки International — «Колечко» (1996)."
+ },
+ {
+  "id": "91",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Полина Гагарина — «Кукушка»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/search/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%20%D0%9A%D1%83%D0%BA%D1%83%D1%88%D0%BA%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-186"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Опубликовали документ, описывающий систему Bitcoin",
+   "year": 2008
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Опубликовали документ, описывающий систему Bitcoin (2008). Через 7 г.: Полина Гагарина — «Кукушка» (2015)."
+ },
+ {
+  "id": "92",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Иванушки International — «Кукла»",
+   "year": 1997,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%98%D0%B2%D0%B0%D0%BD%D1%83%D1%88%D0%BA%D0%B8%20International%20%D0%9A%D1%83%D0%BA%D0%BB%D0%B0",
+   "qrType": "yandex_search",
+   "songId": "ru-96"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Марк Цукерберг запустил Facebook",
+   "year": 2004
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Иванушки International — «Кукла» (1997). Через 7 г.: Марк Цукерберг запустил Facebook (2004)."
+ },
+ {
+  "id": "93",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Artik & Asti — «Под гипнозом»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/0A6LFxKbCps3m3vrs4Np5V",
+   "qrType": "spotify_track",
+   "songId": "ru-247"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра Angry Birds для Android",
+   "year": 2010
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла игра Angry Birds для Android (2010). Через 9 г.: Artik & Asti — «Под гипнозом» (2019)."
+ },
+ {
+  "id": "94",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Валерия — «Часики»",
+   "year": 2003,
+   "qrUrl": "https://open.spotify.com/track/5I2FAb2pPHxQ3AcBNrZjSQ",
+   "qrType": "spotify_track",
+   "songId": "ru-140"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии вышли первые игры Pokémon Red и Green",
+   "year": 1996
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: В Японии вышли первые игры Pokémon Red и Green (1996). Через 7 г.: Валерия — «Часики» (2003)."
+ },
+ {
+  "id": "95",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Рафаэль Надаль выиграл US Open и завершил карьерный Большой шлем",
+   "year": 2010
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый номер российского журнала Vogue",
+   "year": 1998
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый номер российского журнала Vogue (1998). Через 12 г.: Рафаэль Надаль выиграл US Open и завершил карьерный Большой шлем (2010)."
+ },
+ {
+  "id": "96",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Ray Tomlinson отправил первое электронное письмо между компьютерами по сети ARPANET",
+   "year": 1971
+  },
+  "b": {
+   "kind": "event",
+   "text": "Первый выпуск «Спокойной ночи, малыши!»",
+   "year": 1964
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Первый выпуск «Спокойной ночи, малыши!» (1964). Через 7 г.: Ray Tomlinson отправил первое электронное письмо между компьютерами по сети ARPANET (1971)."
+ },
+ {
+  "id": "97",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Би-2 — «Медленная звезда»",
+   "year": 2005,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D0%B8-2%20%D0%9C%D0%B5%D0%B4%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-225"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Компьютер Deep Blue выиграл матч у Гарри Каспарова",
+   "year": 1997
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Компьютер Deep Blue выиграл матч у Гарри Каспарова (1997). Через 8 г.: Би-2 — «Медленная звезда» (2005)."
+ },
+ {
+  "id": "98",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Впервые сборная Ямайки по бобслею участвовала в зимней Олимпиаде",
+   "year": 1988
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Брат»",
+   "year": 1997
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Впервые сборная Ямайки по бобслею участвовала в зимней Олимпиаде (1988). Через 9 г.: Вышел фильм «Брат» (1997)."
+ },
+ {
+  "id": "99",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Hi-Fi — «Беспризорник»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/search/Hi-Fi%20%D0%91%D0%B5%D1%81%D0%BF%D1%80%D0%B8%D0%B7%D0%BE%D1%80%D0%BD%D0%B8%D0%BA",
+   "qrType": "spotify_search",
+   "songId": "ru-222"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Было отправлено первое SMS-сообщение",
+   "year": 1992
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Было отправлено первое SMS-сообщение (1992). Через 7 г.: Hi-Fi — «Беспризорник» (1999)."
+ },
+ {
+  "id": "100",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Аида Ведищева — «Песенка о медведях»",
+   "year": 1967,
+   "qrUrl": "https://open.spotify.com/track/4L361KDnpDOSuu9LPaYXG9",
+   "qrType": "spotify_track",
+   "songId": "ru-9"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В прокат вышли первые «Звёздные войны»",
+   "year": 1977
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Аида Ведищева — «Песенка о медведях» (1967). Через 10 г.: В прокат вышли первые «Звёздные войны» (1977)."
+ },
+ {
+  "id": "101",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Звери — «Всё, что тебя касается»",
+   "year": 2003,
+   "qrUrl": "https://open.spotify.com/search/%D0%97%D0%B2%D0%B5%D1%80%D0%B8%20%D0%92%D1%81%D1%91%2C%20%D1%87%D1%82%D0%BE%20%D1%82%D0%B5%D0%B1%D1%8F%20%D0%BA%D0%B0%D1%81%D0%B0%D0%B5%D1%82%D1%81%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-152"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Начал работу интернет-аукцион AuctionWeb, будущий eBay",
+   "year": 1995
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Начал работу интернет-аукцион AuctionWeb, будущий eBay (1995). Через 8 г.: Звери — «Всё, что тебя касается» (2003)."
+ },
+ {
+  "id": "102",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Филипп Киркоров — «Жестокая любовь»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/track/5tDu901YTok9aY203HV2Kw",
+   "qrType": "spotify_track",
+   "songId": "ru-244"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Гадкий я»",
+   "year": 2010
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Филипп Киркоров — «Жестокая любовь» (2002). Через 8 г.: Вышел мультфильм «Гадкий я» (2010)."
+ },
+ {
+  "id": "103",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Американский аппарат Viking 1 совершил мягкую посадку на Марсе и начал работу",
+   "year": 1976
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Зима в Простоквашино»",
+   "year": 1984
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Американский аппарат Viking 1 совершил мягкую посадку на Марсе и начал работу (1976). Через 8 г.: Вышел мультфильм «Зима в Простоквашино» (1984)."
+ },
+ {
+  "id": "104",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кино — «Пачка сигарет»",
+   "year": 1989,
+   "qrUrl": "https://open.spotify.com/track/7nzMU6ive8Zpv6Puqid46W",
+   "qrType": "spotify_track",
+   "songId": "ru-65"
+  },
+  "b": {
+   "kind": "event",
+   "text": "«Конкорд» начал регулярные пассажирские рейсы",
+   "year": 1976
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: «Конкорд» начал регулярные пассажирские рейсы (1976). Через 13 г.: Кино — «Пачка сигарет» (1989)."
+ },
+ {
+  "id": "105",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышла первая игра Sonic the Hedgehog",
+   "year": 1991
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Любовь и голуби»",
+   "year": 1984
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Любовь и голуби» (1984). Через 7 г.: Вышла первая игра Sonic the Hedgehog (1991)."
+ },
+ {
+  "id": "106",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ласковый май — «Белые розы»",
+   "year": 1988,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D0%B0%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%B9%20%D0%91%D0%B5%D0%BB%D1%8B%D0%B5%20%D1%80%D0%BE%D0%B7%D1%8B",
+   "qrType": "spotify_search",
+   "songId": "ru-56"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В кинотеатрах появился фильм «Чужой»",
+   "year": 1979
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: В кинотеатрах появился фильм «Чужой» (1979). Через 9 г.: Ласковый май — «Белые розы» (1988)."
+ },
+ {
+  "id": "107",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Монеточка — «Каждый раз»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/track/4IjiY0sShCYUEEoOSEwsgY",
+   "qrType": "spotify_track",
+   "songId": "ru-202"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Серена Уильямс впервые выиграла одиночный турнир Большого шлема (US Open)",
+   "year": 1999
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Серена Уильямс впервые выиграла одиночный турнир Большого шлема (US Open) (1999). Через 19 г.: Монеточка — «Каждый раз» (2018)."
+ },
+ {
+  "id": "108",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ДДТ — «Родина»",
+   "year": 1992,
+   "qrUrl": "https://open.spotify.com/search/%D0%94%D0%94%D0%A2%20%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-279"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Охотники за привидениями»",
+   "year": 1984
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Охотники за привидениями» (1984). Через 8 г.: ДДТ — «Родина» (1992)."
+ },
+ {
+  "id": "109",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ВИА Гра — «Стоп! Стоп! Стоп!»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%98%D0%90%20%D0%93%D1%80%D0%B0%20%D0%A1%D1%82%D0%BE%D0%BF%21%20%D0%A1%D1%82%D0%BE%D0%BF%21%20%D0%A1%D1%82%D0%BE%D0%BF%21",
+   "qrType": "spotify_search",
+   "songId": "ru-268"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Майкл Джордан впервые стал чемпионом NBA",
+   "year": 1991
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Майкл Джордан впервые стал чемпионом NBA (1991). Через 11 г.: ВИА Гра — «Стоп! Стоп! Стоп!» (2002)."
+ },
+ {
+  "id": "110",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Муслим Магомаев — «Королева красоты»",
+   "year": 1965,
+   "qrUrl": "https://open.spotify.com/track/7Cld9Y8G4mh6fg5kZSlxac",
+   "qrType": "spotify_track",
+   "songId": "ru-6"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая опубликованная книга «Хроник Нарнии» — «Лев, колдунья и платяной шкаф»",
+   "year": 1950
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая опубликованная книга «Хроник Нарнии» — «Лев, колдунья и платяной шкаф» (1950). Через 15 г.: Муслим Магомаев — «Королева красоты» (1965)."
+ },
+ {
+  "id": "111",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Любэ — «Атас»",
+   "year": 1989,
+   "qrUrl": "https://open.spotify.com/track/2MDTcjZ5ASGrZxNlb4D7Fk",
+   "qrType": "spotify_track",
+   "songId": "ru-72"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Эрнё Рубик создал кубик, впоследствии ставший кубиком Рубика",
+   "year": 1974
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Эрнё Рубик создал кубик, впоследствии ставший кубиком Рубика (1974). Через 15 г.: Любэ — «Атас» (1989)."
+ },
+ {
+  "id": "112",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кино — «Восьмиклассница»",
+   "year": 1982,
+   "qrUrl": "https://open.spotify.com/track/3mZFp5i6tfeH2OmGyImdoO",
+   "qrType": "spotify_track",
+   "songId": "ru-33"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продажу поступила домашняя приставка Magnavox Odyssey",
+   "year": 1972
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: В продажу поступила домашняя приставка Magnavox Odyssey (1972). Через 10 г.: Кино — «Восьмиклассница» (1982)."
+ },
+ {
+  "id": "113",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "В Японии стартовал аниме-сериал One Piece",
+   "year": 1999
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Ирония судьбы. Продолжение»",
+   "year": 2007
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: В Японии стартовал аниме-сериал One Piece (1999). Через 8 г.: Вышел фильм «Ирония судьбы. Продолжение» (2007)."
+ },
+ {
+  "id": "114",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "t.A.T.u. — «30 минут»",
+   "year": 2001,
+   "qrUrl": "https://open.spotify.com/search/t.A.T.u.%2030%20%D0%BC%D0%B8%D0%BD%D1%83%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-255"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Компания Sun публично представила язык Java",
+   "year": 1995
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Компания Sun публично представила язык Java (1995). Через 6 г.: t.A.T.u. — «30 минут» (2001)."
+ },
+ {
+  "id": "115",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел фильм «Операция „Ы“ и другие приключения Шурика»",
+   "year": 1965
+  },
+  "b": {
+   "kind": "event",
+   "text": "Мухаммед Али провёл последний профессиональный боксёрский поединок",
+   "year": 1981
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Операция „Ы“ и другие приключения Шурика» (1965). Через 16 г.: Мухаммед Али провёл последний профессиональный боксёрский поединок (1981)."
+ },
+ {
+  "id": "116",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Би-2 — «Полковнику никто не пишет»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/track/7a2tITrS5LZtlefeZscRFf",
+   "qrType": "spotify_track",
+   "songId": "ru-138"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Apple выпустила первый карманный компьютер Newton",
+   "year": 1993
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Apple выпустила первый карманный компьютер Newton (1993). Через 7 г.: Би-2 — «Полковнику никто не пишет» (2000)."
+ },
+ {
+  "id": "117",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ДДТ — «Это всё»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/search/%D0%94%D0%94%D0%A2%20%D0%AD%D1%82%D0%BE%20%D0%B2%D1%81%D1%91",
+   "qrType": "spotify_search",
+   "songId": "ru-278"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «Угадай мелодию»",
+   "year": 1995
+  },
+  "theme": "ТВ",
+  "section": "base",
+  "hostComment": "Сначала: ДДТ — «Это всё» (1994). Через 1 г.: Вышел первый выпуск «Угадай мелодию» (1995)."
+ },
+ {
+  "id": "118",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Hi-Fi — «Глупые люди»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/search/Hi-Fi%20%D0%93%D0%BB%D1%83%D0%BF%D1%8B%D0%B5%20%D0%BB%D1%8E%D0%B4%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-223"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра Mortal Kombat для аркадных автоматов",
+   "year": 1992
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла игра Mortal Kombat для аркадных автоматов (1992). Через 8 г.: Hi-Fi — «Глупые люди» (2000)."
+ },
+ {
+  "id": "119",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Земляне — «Трава у дома»",
+   "year": 1983,
+   "qrUrl": "https://open.spotify.com/search/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F%D0%BD%D0%B5%20%D0%A2%D1%80%D0%B0%D0%B2%D0%B0%20%D1%83%20%D0%B4%D0%BE%D0%BC%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-34"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На орбиту вывели космический телескоп «Хаббл»",
+   "year": 1990
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Земляне — «Трава у дома» (1983). Через 7 г.: На орбиту вывели космический телескоп «Хаббл» (1990)."
+ },
+ {
+  "id": "120",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "В Японии начались продажи первой PlayStation",
+   "year": 1994
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал первый сезон российского «Последнего героя»",
+   "year": 2001
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: В Японии начались продажи первой PlayStation (1994). Через 7 г.: Стартовал первый сезон российского «Последнего героя» (2001)."
+ },
+ {
+  "id": "121",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Агата Кристи — «Опиум для никого»",
+   "year": 1995,
+   "qrUrl": "https://open.spotify.com/track/6RugsMQXRQXzXCqLjNWJzi",
+   "qrType": "spotify_track",
+   "songId": "ru-258"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Грязные танцы»",
+   "year": 1987
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Грязные танцы» (1987). Через 8 г.: Агата Кристи — «Опиум для никого» (1995)."
+ },
+ {
+  "id": "122",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На экраны вышла первая серия «Ну, погоди!»",
+   "year": 1969
+  },
+  "b": {
+   "kind": "event",
+   "text": "Компания LEGO запатентовала современную конструкцию соединения своих кирпичиков",
+   "year": 1958
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Компания LEGO запатентовала современную конструкцию соединения своих кирпичиков (1958). Через 11 г.: На экраны вышла первая серия «Ну, погоди!» (1969)."
+ },
+ {
+  "id": "123",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Леонид Агутин — «Босоногий мальчик»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/track/0UFIxb6pndu4kcz7QZS6rJ",
+   "qrType": "spotify_track",
+   "songId": "ru-86"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Штеффи Граф выиграла все четыре турнира Большого шлема и олимпийское золото за один год",
+   "year": 1988
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Штеффи Граф выиграла все четыре турнира Большого шлема и олимпийское золото за один год (1988). Через 6 г.: Леонид Агутин — «Босоногий мальчик» (1994)."
+ },
+ {
+  "id": "124",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск КВН",
+   "year": 1961
+  },
+  "b": {
+   "kind": "event",
+   "text": "Советский «Луноход-1» начал работу на Луне",
+   "year": 1970
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск КВН (1961). Через 9 г.: Советский «Луноход-1» начал работу на Луне (1970)."
+ },
+ {
+  "id": "125",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Наутилус Помпилиус — «Скованные одной цепью»",
+   "year": 1986,
+   "qrUrl": "https://open.spotify.com/search/%D0%9D%D0%B0%D1%83%D1%82%D0%B8%D0%BB%D1%83%D1%81%20%D0%9F%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D0%B8%D1%83%D1%81%20%D0%A1%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9%20%D1%86%D0%B5%D0%BF%D1%8C%D1%8E",
+   "qrType": "spotify_search",
+   "songId": "ru-44"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла «История игрушек» — полнометражный компьютерный мультфильм",
+   "year": 1995
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Наутилус Помпилиус — «Скованные одной цепью» (1986). Через 9 г.: Вышла «История игрушек» — полнометражный компьютерный мультфильм (1995)."
+ },
+ {
+  "id": "126",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск программы «Взгляд»",
+   "year": 1987
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Хэллоуин» Джона Карпентера",
+   "year": 1978
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый фильм «Хэллоуин» Джона Карпентера (1978). Через 9 г.: Вышел первый выпуск программы «Взгляд» (1987)."
+ },
+ {
+  "id": "127",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Алла Пугачёва — «Миллион алых роз»",
+   "year": 1982,
+   "qrUrl": "https://open.spotify.com/search/%D0%90%D0%BB%D0%BB%D0%B0%20%D0%9F%D1%83%D0%B3%D0%B0%D1%87%D1%91%D0%B2%D0%B0%20%D0%9C%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD%20%D0%B0%D0%BB%D1%8B%D1%85%20%D1%80%D0%BE%D0%B7",
+   "qrType": "spotify_search",
+   "songId": "ru-30"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Мартин Купер совершил первый публичный звонок с портативного мобильного телефона",
+   "year": 1973
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Мартин Купер совершил первый публичный звонок с портативного мобильного телефона (1973). Через 9 г.: Алла Пугачёва — «Миллион алых роз» (1982)."
+ },
+ {
+  "id": "128",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "RASA — «Пчеловод»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/search/RASA%20%D0%9F%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%B4",
+   "qrType": "spotify_search",
+   "songId": "ru-205"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Nintendo выпустила Wii",
+   "year": 2006
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Nintendo выпустила Wii (2006). Через 13 г.: RASA — «Пчеловод» (2019)."
+ },
+ {
+  "id": "129",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Zivert — «Анестезия»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/Zivert%20%D0%90%D0%BD%D0%B5%D1%81%D1%82%D0%B5%D0%B7%D0%B8%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-253"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая игра World of Warcraft",
+   "year": 2004
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая игра World of Warcraft (2004). Через 13 г.: Zivert — «Анестезия» (2017)."
+ },
+ {
+  "id": "130",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Моя прекрасная няня»",
+   "year": 2004
+  },
+  "b": {
+   "kind": "event",
+   "text": "Сборная Франции впервые выиграла чемпионат мира по футболу",
+   "year": 1998
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Сборная Франции впервые выиграла чемпионат мира по футболу (1998). Через 6 г.: На телевидении стартовал сериал «Моя прекрасная няня» (2004)."
+ },
+ {
+  "id": "131",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Тима Белорусских — «Мокрые кроссы»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/search/%D0%A2%D0%B8%D0%BC%D0%B0%20%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D1%85%20%D0%9C%D0%BE%D0%BA%D1%80%D1%8B%D0%B5%20%D0%BA%D1%80%D0%BE%D1%81%D1%81%D1%8B",
+   "qrType": "spotify_search",
+   "songId": "ru-198"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Сборная Бразилии в пятый раз выиграла чемпионат мира по футболу",
+   "year": 2002
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Сборная Бразилии в пятый раз выиграла чемпионат мира по футболу (2002). Через 16 г.: Тима Белорусских — «Мокрые кроссы» (2018)."
+ },
+ {
+  "id": "132",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На Олимпиаде в Атланте впервые провели соревнования по пляжному волейболу",
+   "year": 1996
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал мультсериал «Маша и Медведь»",
+   "year": 2009
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: На Олимпиаде в Атланте впервые провели соревнования по пляжному волейболу (1996). Через 13 г.: На телевидении стартовал мультсериал «Маша и Медведь» (2009)."
+ },
+ {
+  "id": "133",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск киножурнала «Ералаш»",
+   "year": 1974
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появился первый веб-браузер и редактор WorldWideWeb",
+   "year": 1990
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск киножурнала «Ералаш» (1974). Через 16 г.: Появился первый веб-браузер и редактор WorldWideWeb (1990)."
+ },
+ {
+  "id": "134",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Станция «Луна-3» впервые сфотографировала обратную сторону Луны",
+   "year": 1959
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла «Кавказская пленница»",
+   "year": 1967
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Станция «Луна-3» впервые сфотографировала обратную сторону Луны (1959). Через 8 г.: Вышла «Кавказская пленница» (1967)."
+ },
+ {
+  "id": "135",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "t.A.T.u. — «Я сошла с ума»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/search/t.A.T.u.%20%D0%AF%20%D1%81%D0%BE%D1%88%D0%BB%D0%B0%20%D1%81%20%D1%83%D0%BC%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-135"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии был разработан QR-код",
+   "year": 1994
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В Японии был разработан QR-код (1994). Через 6 г.: t.A.T.u. — «Я сошла с ума» (2000)."
+ },
+ {
+  "id": "136",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск российской «Фабрики звёзд»",
+   "year": 2002
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла книга «Норвежский лес» Харуки Мураками",
+   "year": 1987
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышла книга «Норвежский лес» Харуки Мураками (1987). Через 15 г.: Вышел первый выпуск российской «Фабрики звёзд» (2002)."
+ },
+ {
+  "id": "137",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Zivert — «Beverly Hills»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/search/Zivert%20Beverly%20Hills",
+   "qrType": "spotify_search",
+   "songId": "ru-252"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая версия Mac OS X",
+   "year": 2001
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая версия Mac OS X (2001). Через 18 г.: Zivert — «Beverly Hills» (2019)."
+ },
+ {
+  "id": "138",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел мультфильм «В поисках Немо»",
+   "year": 2003
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая серия «Фиксиков»",
+   "year": 2010
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел мультфильм «В поисках Немо» (2003). Через 7 г.: Вышла первая серия «Фиксиков» (2010)."
+ },
+ {
+  "id": "139",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Любэ — «Комбат»",
+   "year": 1996,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D1%8E%D0%B1%D1%8D%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B0%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-97"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Сборная Испании впервые выиграла чемпионат мира по футболу",
+   "year": 2010
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Любэ — «Комбат» (1996). Через 14 г.: Сборная Испании впервые выиграла чемпионат мира по футболу (2010)."
+ },
+ {
+  "id": "140",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ирина Аллегрова — «Угонщица»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/track/2uGOKYAZnUGMyASCy5jrSI",
+   "qrType": "spotify_track",
+   "songId": "ru-88"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Родился первый ребёнок, зачатый с помощью ЭКО, Луиза Браун",
+   "year": 1978
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Родился первый ребёнок, зачатый с помощью ЭКО, Луиза Браун (1978). Через 16 г.: Ирина Аллегрова — «Угонщица» (1994)."
+ },
+ {
+  "id": "141",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Робокоп»",
+   "year": 1987
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «Что? Где? Когда?»",
+   "year": 1975
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск «Что? Где? Когда?» (1975). Через 12 г.: Вышел первый фильм «Робокоп» (1987)."
+ },
+ {
+  "id": "142",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "t.A.T.u. — «Show Me Love»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/search/t.A.T.u.%20Show%20Me%20Love",
+   "qrType": "spotify_search",
+   "songId": "ru-256"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал мультсериал «Южный парк»",
+   "year": 1997
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: На телевидении стартовал мультсериал «Южный парк» (1997). Через 5 г.: t.A.T.u. — «Show Me Love» (2002)."
+ },
+ {
+  "id": "143",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кино — «Спокойная ночь»",
+   "year": 1988,
+   "qrUrl": "https://open.spotify.com/track/6ZhQxrCQIaZMLr6xkAvDlU",
+   "qrType": "spotify_track",
+   "songId": "ru-46"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На орбиту вывели американскую станцию Skylab",
+   "year": 1973
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: На орбиту вывели американскую станцию Skylab (1973). Через 15 г.: Кино — «Спокойная ночь» (1988)."
+ },
+ {
+  "id": "144",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел фильм «Ночной дозор»",
+   "year": 2004
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая игра Tomb Raider",
+   "year": 1996
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая игра Tomb Raider (1996). Через 8 г.: Вышел фильм «Ночной дозор» (2004)."
+ },
+ {
+  "id": "145",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Клава Кока — «Покинула чат»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/track/7aeVjMwmfh2srL7TDmCS3F",
+   "qrType": "spotify_track",
+   "songId": "ru-215"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман «Северное сияние» Филипа Пулмана, первая книга «Тёмных начал»",
+   "year": 1995
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман «Северное сияние» Филипа Пулмана, первая книга «Тёмных начал» (1995). Через 25 г.: Клава Кока — «Покинула чат» (2020)."
+ },
+ {
+  "id": "146",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Король и Шут — «Прыгну со скалы»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/search/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%A8%D1%83%D1%82%20%D0%9F%D1%80%D1%8B%D0%B3%D0%BD%D1%83%20%D1%81%D0%BE%20%D1%81%D0%BA%D0%B0%D0%BB%D1%8B",
+   "qrType": "spotify_search",
+   "songId": "ru-284"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Сборная России впервые выиграла чемпионат мира по хоккею",
+   "year": 1993
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Сборная России впервые выиграла чемпионат мира по хоккею (1993). Через 6 г.: Король и Шут — «Прыгну со скалы» (1999)."
+ },
+ {
+  "id": "147",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Винтаж — «Знак Водолея»",
+   "year": 2013,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%B8%D0%BD%D1%82%D0%B0%D0%B6%20%D0%97%D0%BD%D0%B0%D0%BA%20%D0%92%D0%BE%D0%B4%D0%BE%D0%BB%D0%B5%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-275"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На летней Олимпиаде в Сиднее впервые провели соревнования по тхэквондо как медальному виду спорта",
+   "year": 2000
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: На летней Олимпиаде в Сиднее впервые провели соревнования по тхэквондо как медальному виду спорта (2000). Через 13 г.: Винтаж — «Знак Водолея» (2013)."
+ },
+ {
+  "id": "148",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Браво — «Дорога в облака»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D1%80%D0%B0%D0%B2%D0%BE%20%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0%20%D0%B2%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-266"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Зонд «Джотто» сделал снимки ядра кометы Галлея с близкого расстояния",
+   "year": 1986
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Зонд «Джотто» сделал снимки ядра кометы Галлея с близкого расстояния (1986). Через 8 г.: Браво — «Дорога в облака» (1994)."
+ },
+ {
+  "id": "149",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мираж — «Музыка нас связала»",
+   "year": 1987,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B8%D1%80%D0%B0%D0%B6%20%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%20%D0%BD%D0%B0%D1%81%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BB%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-50"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел дебютный альбом Led Zeppelin",
+   "year": 1969
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел дебютный альбом Led Zeppelin (1969). Через 18 г.: Мираж — «Музыка нас связала» (1987)."
+ },
+ {
+  "id": "150",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "В олимпийскую программу впервые включили синхронное плавание",
+   "year": 1984
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый выпуск передачи «В мире животных»",
+   "year": 1968
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск передачи «В мире животных» (1968). Через 16 г.: В олимпийскую программу впервые включили синхронное плавание (1984)."
+ },
+ {
+  "id": "151",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Алла Пугачёва — «Позови меня с собой»",
+   "year": 1997,
+   "qrUrl": "https://open.spotify.com/track/45F1AIvIq5IWwM3XxyyA2x",
+   "qrType": "spotify_track",
+   "songId": "ru-35"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появилась первая веб-камера в интернете — она следила за кофейником",
+   "year": 1993
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Появилась первая веб-камера в интернете — она следила за кофейником (1993). Через 4 г.: Алла Пугачёва — «Позови меня с собой» (1997)."
+ },
+ {
+  "id": "152",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Звери — «Дожди-пистолеты»",
+   "year": 2003,
+   "qrUrl": "https://open.spotify.com/track/5Sz64lvzoWUwLXtUlndePi",
+   "qrType": "spotify_track",
+   "songId": "ru-159"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продажу поступил первый iPad",
+   "year": 2010
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Звери — «Дожди-пистолеты» (2003). Через 7 г.: В продажу поступил первый iPad (2010)."
+ },
+ {
+  "id": "153",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Марк Спитц завоевал семь золотых медалей на одной Олимпиаде",
+   "year": 1972
+  },
+  "b": {
+   "kind": "event",
+   "text": "В широкий прокат вышел фильм «Москва слезам не верит»",
+   "year": 1980
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Марк Спитц завоевал семь золотых медалей на одной Олимпиаде (1972). Через 8 г.: В широкий прокат вышел фильм «Москва слезам не верит» (1980)."
+ },
+ {
+  "id": "154",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел двухсерийный мультфильм «Остров сокровищ»",
+   "year": 1988
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продажу поступила домашняя приставка Atari 2600",
+   "year": 1977
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В продажу поступила домашняя приставка Atari 2600 (1977). Через 11 г.: Вышел двухсерийный мультфильм «Остров сокровищ» (1988)."
+ },
+ {
+  "id": "155",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Папины дочки»",
+   "year": 2007
+  },
+  "b": {
+   "kind": "event",
+   "text": "В США вышли первые книги серии «Ужастики» (Goosebumps) Р. Л. Стайна",
+   "year": 1992
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: В США вышли первые книги серии «Ужастики» (Goosebumps) Р. Л. Стайна (1992). Через 15 г.: На телевидении стартовал сериал «Папины дочки» (2007)."
+ },
+ {
+  "id": "156",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кино — «Группа крови»",
+   "year": 1988,
+   "qrUrl": "https://open.spotify.com/search/%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%B0%20%D0%BA%D1%80%D0%BE%D0%B2%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-55"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии появился набор из 176 эмодзи для сервиса i-mode",
+   "year": 1999
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Кино — «Группа крови» (1988). Через 11 г.: В Японии появился набор из 176 эмодзи для сервиса i-mode (1999)."
+ },
+ {
+  "id": "157",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Любэ — «Давай за…»",
+   "year": 2002,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%9B%D1%8E%D0%B1%D1%8D%20%D0%94%D0%B0%D0%B2%D0%B0%D0%B9%20%D0%B7%D0%B0%E2%80%A6",
+   "qrType": "yandex_search",
+   "songId": "ru-151"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман Майкла Крайтона «Парк юрского периода»",
+   "year": 1990
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман Майкла Крайтона «Парк юрского периода» (1990). Через 12 г.: Любэ — «Давай за…» (2002)."
+ },
+ {
+  "id": "158",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел фильм «Брат 2»",
+   "year": 2000
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «День сурка»",
+   "year": 1993
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «День сурка» (1993). Через 7 г.: Вышел фильм «Брат 2» (2000)."
+ },
+ {
+  "id": "159",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Марк Бернес — «Тёмная ночь»",
+   "year": 1943,
+   "qrUrl": "https://open.spotify.com/track/7fss5WF5vuXRHvMsYRQXQH",
+   "qrType": "spotify_track",
+   "songId": "ru-2"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый фильм о Годзилле",
+   "year": 1954
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Марк Бернес — «Тёмная ночь» (1943). Через 11 г.: Вышел первый фильм о Годзилле (1954)."
+ },
+ {
+  "id": "160",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «Поля чудес»",
+   "year": 1990
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продажу поступил компьютер Apple II",
+   "year": 1977
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В продажу поступил компьютер Apple II (1977). Через 13 г.: Вышел первый выпуск «Поля чудес» (1990)."
+ },
+ {
+  "id": "161",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ласковый май — «Старый лес»",
+   "year": 1988,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D0%B0%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%B9%20%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9%20%D0%BB%D0%B5%D1%81",
+   "qrType": "spotify_search",
+   "songId": "ru-288"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Кин-дза-дза!»",
+   "year": 1986
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Кин-дза-дза!» (1986). Через 2 г.: Ласковый май — «Старый лес» (1988)."
+ },
+ {
+  "id": "162",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Наутилус Помпилиус — «Гудбай, Америка»",
+   "year": 1985,
+   "qrUrl": "https://open.spotify.com/track/2NPnLwDPB5L3EWNWSQ6WcU",
+   "qrType": "spotify_track",
+   "songId": "ru-40"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На экраны вышел диснеевский «Аладдин»",
+   "year": 1992
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Наутилус Помпилиус — «Гудбай, Америка» (1985). Через 7 г.: На экраны вышел диснеевский «Аладдин» (1992)."
+ },
+ {
+  "id": "163",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел «Титаник» Джеймса Кэмерона",
+   "year": 1997
+  },
+  "b": {
+   "kind": "event",
+   "text": "В широкий прокат вышел фильм «Асса»",
+   "year": 1988
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: В широкий прокат вышел фильм «Асса» (1988). Через 9 г.: Вышел «Титаник» Джеймса Кэмерона (1997)."
+ },
+ {
+  "id": "164",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышла первая серия «Барбоскиных»",
+   "year": 2011
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый мультфильм «Суперсемейка»",
+   "year": 2004
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый мультфильм «Суперсемейка» (2004). Через 7 г.: Вышла первая серия «Барбоскиных» (2011)."
+ },
+ {
+  "id": "165",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "В Японии открылась высокоскоростная железная дорога Токайдо-синкансэн",
+   "year": 1964
+  },
+  "b": {
+   "kind": "event",
+   "text": "Олимпийский Мишка появился на церемонии закрытия Игр в Москве",
+   "year": 1980
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: В Японии открылась высокоскоростная железная дорога Токайдо-синкансэн (1964). Через 16 г.: Олимпийский Мишка появился на церемонии закрытия Игр в Москве (1980)."
+ },
+ {
+  "id": "166",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Алла Пугачёва — «Всё могут короли»",
+   "year": 1977,
+   "qrUrl": "https://open.spotify.com/track/4kxRieTdS9Zi08vuScRrtk",
+   "qrType": "spotify_track",
+   "songId": "ru-24"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Состоялась первая передача сообщения по сети ARPANET",
+   "year": 1969
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Состоялась первая передача сообщения по сети ARPANET (1969). Через 8 г.: Алла Пугачёва — «Всё могут короли» (1977)."
+ },
+ {
+  "id": "167",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел первый выпуск «В гостях у сказки»",
+   "year": 1976
+  },
+  "b": {
+   "kind": "event",
+   "text": "Начались продажи первого мобильного телефона",
+   "year": 1983
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Вышел первый выпуск «В гостях у сказки» (1976). Через 7 г.: Начались продажи первого мобильного телефона (1983)."
+ },
+ {
+  "id": "168",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Тайна третьей планеты»",
+   "year": 1981
+  },
+  "b": {
+   "kind": "event",
+   "text": "На американском телевидении стартовал оригинальный Star Trek",
+   "year": 1966
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: На американском телевидении стартовал оригинальный Star Trek (1966). Через 15 г.: Вышел мультфильм «Тайна третьей планеты» (1981)."
+ },
+ {
+  "id": "169",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Самоцветы — «Мой адрес — Советский Союз»",
+   "year": 1973,
+   "qrUrl": "https://open.spotify.com/track/7pw7b7mxvl6C5GVQz4brX8",
+   "qrType": "spotify_track",
+   "songId": "ru-14"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый «Терминатор»",
+   "year": 1984
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Самоцветы — «Мой адрес — Советский Союз» (1973). Через 11 г.: Вышел первый «Терминатор» (1984)."
+ },
+ {
+  "id": "170",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ленинград — «WWW»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%20WWW",
+   "qrType": "spotify_search",
+   "songId": "ru-238"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра Doom",
+   "year": 1993
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: Вышла игра Doom (1993). Через 9 г.: Ленинград — «WWW» (2002)."
+ },
+ {
+  "id": "171",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Жуки — «Батарейка»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/search/%D0%96%D1%83%D0%BA%D0%B8%20%D0%91%D0%B0%D1%82%D0%B0%D1%80%D0%B5%D0%B9%D0%BA%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-116"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появился Twitter",
+   "year": 2006
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Жуки — «Батарейка» (1998). Через 8 г.: Появился Twitter (2006)."
+ },
+ {
+  "id": "172",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На Олимпиаде в Лос-Анджелесе впервые провели женский марафон",
+   "year": 1984
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Джентльмены удачи»",
+   "year": 1971
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Вышел фильм «Джентльмены удачи» (1971). Через 13 г.: На Олимпиаде в Лос-Анджелесе впервые провели женский марафон (1984)."
+ },
+ {
+  "id": "173",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Фристайл — «Ах, какая женщина»",
+   "year": 1995,
+   "qrUrl": "https://open.spotify.com/search/%D0%A4%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%B9%D0%BB%20%D0%90%D1%85%2C%20%D0%BA%D0%B0%D0%BA%D0%B0%D1%8F%20%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-89"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стив Джобс представил первый iPhone",
+   "year": 2007
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Фристайл — «Ах, какая женщина» (1995). Через 12 г.: Стив Джобс представил первый iPhone (2007)."
+ },
+ {
+  "id": "174",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Иванушки International — «Тучи»",
+   "year": 1996,
+   "qrUrl": "https://open.spotify.com/search/%D0%98%D0%B2%D0%B0%D0%BD%D1%83%D1%88%D0%BA%D0%B8%20International%20%D0%A2%D1%83%D1%87%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-95"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Был зарегистрирован первый домен .com — symbolics.com",
+   "year": 1985
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Был зарегистрирован первый домен .com — symbolics.com (1985). Через 11 г.: Иванушки International — «Тучи» (1996)."
+ },
+ {
+  "id": "175",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ласковый май — «Розовый вечер»",
+   "year": 1989,
+   "qrUrl": "https://open.spotify.com/track/6NtAhatA9Zz5USJ2HeRjEY",
+   "qrType": "spotify_track",
+   "songId": "ru-58"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии появился аркадный Pac-Man",
+   "year": 1980
+  },
+  "theme": "Игры",
+  "section": "base",
+  "hostComment": "Сначала: В Японии появился аркадный Pac-Man (1980). Через 9 г.: Ласковый май — «Розовый вечер» (1989)."
+ },
+ {
+  "id": "176",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Звери — «Напитки покрепче»",
+   "year": 2004,
+   "qrUrl": "https://open.spotify.com/track/2WUfQU6zZZDjIigrzJZri7",
+   "qrType": "spotify_track",
+   "songId": "ru-233"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появилась игровая приставка PlayStation 4",
+   "year": 2013
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Звери — «Напитки покрепче» (2004). Через 9 г.: Появилась игровая приставка PlayStation 4 (2013)."
+ },
+ {
+  "id": "177",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Марк Бернес — «Журавли»",
+   "year": 1969,
+   "qrUrl": "https://open.spotify.com/track/5EXDAnvlB8LB9vVs4eNDKL",
+   "qrType": "spotify_track",
+   "songId": "ru-12"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Пеле дебютировал за сборную Бразилии",
+   "year": 1957
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Пеле дебютировал за сборную Бразилии (1957). Через 12 г.: Марк Бернес — «Журавли» (1969)."
+ },
+ {
+  "id": "178",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Грибы — «Между нами тает лёд»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/track/0cItyj95uqYjvYGchMLzIh",
+   "qrType": "spotify_track",
+   "songId": "ru-190"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Зонд «Гюйгенс» совершил посадку на Титане, спутнике Сатурна",
+   "year": 2005
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Зонд «Гюйгенс» совершил посадку на Титане, спутнике Сатурна (2005). Через 12 г.: Грибы — «Между нами тает лёд» (2017)."
+ },
+ {
+  "id": "179",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На Олимпиаде в Барселоне выступила американская баскетбольная Dream Team",
+   "year": 1992
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Ёлки»",
+   "year": 2010
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: На Олимпиаде в Барселоне выступила американская баскетбольная Dream Team (1992). Через 18 г.: Вышел первый фильм «Ёлки» (2010)."
+ },
+ {
+  "id": "180",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Лев Лещенко — «День Победы»",
+   "year": 1975,
+   "qrUrl": "https://open.spotify.com/track/7j2D8o4mk3RMyXA1C7JIKn",
+   "qrType": "spotify_track",
+   "songId": "ru-20"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Тим Бернерс-Ли предложил проект Всемирной паутины (WWW)",
+   "year": 1989
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Лев Лещенко — «День Победы» (1975). Через 14 г.: Тим Бернерс-Ли предложил проект Всемирной паутины (WWW) (1989)."
+ },
+ {
+  "id": "181",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Игорь Скляр — «Комарово»",
+   "year": 1986,
+   "qrUrl": "https://open.spotify.com/search/%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%A1%D0%BA%D0%BB%D1%8F%D1%80%20%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-43"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Sony выпустила первый кассетный Walkman",
+   "year": 1979
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Sony выпустила первый кассетный Walkman (1979). Через 7 г.: Игорь Скляр — «Комарово» (1986)."
+ },
+ {
+  "id": "182",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Artik & Asti — «Номер 1»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/Artik%20%26%20Asti%20%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%201",
+   "qrType": "spotify_search",
+   "songId": "ru-248"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На Марсе начал работу первый успешный марсоход Sojourner",
+   "year": 1997
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: На Марсе начал работу первый успешный марсоход Sojourner (1997). Через 20 г.: Artik & Asti — «Номер 1» (2017)."
+ },
+ {
+  "id": "183",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Zivert — «Life»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/track/7wuImZKolFIecoQZicRgTr",
+   "qrType": "spotify_track",
+   "songId": "ru-201"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая версия браузера Firefox",
+   "year": 2004
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Вышла первая версия браузера Firefox (2004). Через 14 г.: Zivert — «Life» (2018)."
+ },
+ {
+  "id": "184",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Алла Пугачёва — «Арлекино»",
+   "year": 1975,
+   "qrUrl": "https://open.spotify.com/track/4vFkoPet5Zjnj4zRdIPmoh",
+   "qrType": "spotify_track",
+   "songId": "ru-19"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Теодор Мейман запустил первый работающий лазер",
+   "year": 1960
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Теодор Мейман запустил первый работающий лазер (1960). Через 15 г.: Алла Пугачёва — «Арлекино» (1975)."
+ },
+ {
+  "id": "185",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кино — «Хочу перемен»",
+   "year": 1987,
+   "qrUrl": "https://open.spotify.com/track/1f7YBz1mbr8EnFSiOoCEd2",
+   "qrType": "spotify_track",
+   "songId": "ru-45"
+  },
+  "b": {
+   "kind": "event",
+   "text": "IBM представила свой первый персональный компьютер IBM PC",
+   "year": 1981
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: IBM представила свой первый персональный компьютер IBM PC (1981). Через 6 г.: Кино — «Хочу перемен» (1987)."
+ },
+ {
+  "id": "186",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Алсу — «Зимний сон»",
+   "year": 1999,
+   "qrUrl": "https://open.spotify.com/track/3LjF8DB0e3CJs1RPcV3WDJ",
+   "qrType": "spotify_track",
+   "songId": "ru-128"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман Маргарет Этвуд «Рассказ служанки»",
+   "year": 1985
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман Маргарет Этвуд «Рассказ служанки» (1985). Через 14 г.: Алсу — «Зимний сон» (1999)."
+ },
+ {
+  "id": "187",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Андрей Миронов — «Остров невезения»",
+   "year": 1969,
+   "qrUrl": "https://open.spotify.com/track/3DkrUQvl6ZvIgzorG7thu0",
+   "qrType": "spotify_track",
+   "songId": "ru-11"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Открылся первый Disneyland в Калифорнии",
+   "year": 1955
+  },
+  "theme": "Культура",
+  "section": "base",
+  "hostComment": "Сначала: Открылся первый Disneyland в Калифорнии (1955). Через 14 г.: Андрей Миронов — «Остров невезения» (1969)."
+ },
+ {
+  "id": "188",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Дима Билан — «Believe»",
+   "year": 2008,
+   "qrUrl": "https://open.spotify.com/search/%D0%94%D0%B8%D0%BC%D0%B0%20%D0%91%D0%B8%D0%BB%D0%B0%D0%BD%20Believe",
+   "qrType": "spotify_search",
+   "songId": "ru-174"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Было объявлено о первом прямом обнаружении гравитационных волн",
+   "year": 2016
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Дима Билан — «Believe» (2008). Через 8 г.: Было объявлено о первом прямом обнаружении гравитационных волн (2016)."
+ },
+ {
+  "id": "189",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел офисный лазерный принтер HP LaserJet",
+   "year": 1984
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Бригада»",
+   "year": 2002
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Вышел офисный лазерный принтер HP LaserJet (1984). Через 18 г.: На телевидении стартовал сериал «Бригада» (2002)."
+ },
+ {
+  "id": "190",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Начал работу сервис Napster",
+   "year": 1999
+  },
+  "b": {
+   "kind": "event",
+   "text": "Была запущена соцсеть «ВКонтакте»",
+   "year": 2006
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Начал работу сервис Napster (1999). Через 7 г.: Была запущена соцсеть «ВКонтакте» (2006)."
+ },
+ {
+  "id": "191",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Artik & Asti — «Девочка, танцуй»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/search/Artik%20%26%20Asti%20%D0%94%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B0%2C%20%D1%82%D0%B0%D0%BD%D1%86%D1%83%D0%B9",
+   "qrType": "spotify_search",
+   "songId": "ru-214"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Amazon представила первый умный динамик Echo",
+   "year": 2014
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Amazon представила первый умный динамик Echo (2014). Через 6 г.: Artik & Asti — «Девочка, танцуй» (2020)."
+ },
+ {
+  "id": "192",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Би-2 — «Варвара»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/track/3XoFQdFLGM1vBsFeP621DA",
+   "qrType": "spotify_track",
+   "songId": "ru-139"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Космический телескоп «Кеплер» отправился искать экзопланеты",
+   "year": 2009
+  },
+  "theme": "Наука",
+  "section": "base",
+  "hostComment": "Сначала: Би-2 — «Варвара» (2000). Через 9 г.: Космический телескоп «Кеплер» отправился искать экзопланеты (2009)."
+ },
+ {
+  "id": "193",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ленинград — «Экспонат»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%20%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D0%BD%D0%B0%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-188"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман «Жизнь Пи» Янна Мартела",
+   "year": 2001
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман «Жизнь Пи» Янна Мартела (2001). Через 15 г.: Ленинград — «Экспонат» (2016)."
+ },
+ {
+  "id": "194",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Zivert — «Credo»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/3VA4cabIwCl0iSleIvelzR",
+   "qrType": "spotify_track",
+   "songId": "ru-206"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Google выпустила браузер Chrome",
+   "year": 2008
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Google выпустила браузер Chrome (2008). Через 11 г.: Zivert — «Credo» (2019)."
+ },
+ {
+  "id": "195",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Apple представила первый iPod",
+   "year": 2001
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый выпуск российского шоу «Голос»",
+   "year": 2012
+  },
+  "theme": "Технологии",
+  "section": "base",
+  "hostComment": "Сначала: Apple представила первый iPod (2001). Через 11 г.: Вышел первый выпуск российского шоу «Голос» (2012)."
+ },
+ {
+  "id": "196",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Молодёжка»",
+   "year": 2013
+  },
+  "b": {
+   "kind": "event",
+   "text": "Лионель Месси дебютировал за основную команду «Барселоны» в официальном матче",
+   "year": 2004
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Лионель Месси дебютировал за основную команду «Барселоны» в официальном матче (2004). Через 9 г.: На телевидении стартовал сериал «Молодёжка» (2013)."
+ },
+ {
+  "id": "197",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Филипп Киркоров — «Ой, мама, шика дам»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/track/4zMFAI8S4DExvw4Ri6Ul6f",
+   "qrType": "spotify_track",
+   "songId": "ru-121"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел роман Стивена Кинга «Кладбище домашних животных»",
+   "year": 1983
+  },
+  "theme": "Литература",
+  "section": "base",
+  "hostComment": "Сначала: Вышел роман Стивена Кинга «Кладбище домашних животных» (1983). Через 15 г.: Филипп Киркоров — «Ой, мама, шика дам» (1998)."
+ },
+ {
+  "id": "198",
+  "format": "event_event",
+  "a": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Шрек»",
+   "year": 2001
+  },
+  "b": {
+   "kind": "event",
+   "text": "На телевидении стартовал сериал «Физрук»",
+   "year": 2014
+  },
+  "theme": "Кино",
+  "section": "base",
+  "hostComment": "Сначала: Вышел мультфильм «Шрек» (2001). Через 13 г.: На телевидении стартовал сериал «Физрук» (2014)."
+ },
+ {
+  "id": "199",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Кино — «Звезда по имени Солнце»",
+   "year": 1989,
+   "qrUrl": "https://open.spotify.com/track/4Yp4T0IyoShEchYulWX54d",
+   "qrType": "spotify_track",
+   "songId": "ru-64"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовали обе космические станции «Вояджер»",
+   "year": 1977
+  },
+  "theme": "Космос",
+  "section": "base",
+  "hostComment": "Сначала: Стартовали обе космические станции «Вояджер» (1977). Через 12 г.: Кино — «Звезда по имени Солнце» (1989)."
+ },
+ {
+  "id": "200",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Элджей — «Sayonara детка»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/3CrRRaF49ViSmtRIq7Gbyc",
+   "qrType": "spotify_track",
+   "songId": "ru-207"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Криштиану Роналду дебютировал за основную сборную Португалии",
+   "year": 2003
+  },
+  "theme": "Спорт",
+  "section": "base",
+  "hostComment": "Сначала: Криштиану Роналду дебютировал за основную сборную Португалии (2003). Через 16 г.: Элджей — «Sayonara детка» (2019)."
+ },
+ {
+  "id": "201",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "МакSим — «Нежность»",
+   "year": 2005,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D0%BAS%D0%B8%D0%BC%20%D0%9D%D0%B5%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-296"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Перестали выпускать видеомагнитофоны",
+   "year": 2016
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: МакSим — «Нежность» (2005). Через 11 г.: Перестали выпускать видеомагнитофоны (2016)."
+ },
+ {
+  "id": "202",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "DJ Smash — «Moscow Never Sleeps»",
+   "year": 2007,
+   "qrUrl": "https://open.spotify.com/track/3GsjE3qwWJufTpkFT080Yr",
+   "qrType": "spotify_track",
+   "songId": "ru-361"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии вышел Kyocera VP-210 — первый телефон со встроенной камерой",
+   "year": 1999
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: В Японии вышел Kyocera VP-210 — первый телефон со встроенной камерой (1999). Через 8 г.: DJ Smash — «Moscow Never Sleeps» (2007)."
+ },
+ {
+  "id": "203",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Макс Корж — «Небо поможет нам»",
+   "year": 2012,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D0%BA%D1%81%20%D0%9A%D0%BE%D1%80%D0%B6%20%D0%9D%D0%B5%D0%B1%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BC",
+   "qrType": "spotify_search",
+   "songId": "ru-299"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Леонардо Ди Каприо получил свой первый «Оскар»",
+   "year": 2016
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Макс Корж — «Небо поможет нам» (2012). Через 4 г.: Леонардо Ди Каприо получил свой первый «Оскар» (2016)."
+ },
+ {
+  "id": "204",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "T-Fest и Скриптонит — «Ламбада»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/track/7FuvJwX4VDPE0bAIq9tfbP",
+   "qrType": "spotify_track",
+   "songId": "ru-470"
+  },
+  "b": {
+   "kind": "event",
+   "text": "The Beatles выпустили песню Now and Then",
+   "year": 2023
+  },
+  "theme": "Музыка",
+  "section": "extra",
+  "hostComment": "Сначала: T-Fest и Скриптонит — «Ламбада» (2017). Через 6 г.: The Beatles выпустили песню Now and Then (2023)."
+ },
+ {
+  "id": "205",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Блестящие — «Чао, бамбина!»",
+   "year": 2000,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D0%BB%D0%B5%D1%81%D1%82%D1%8F%D1%89%D0%B8%D0%B5%20%D0%A7%D0%B0%D0%BE%2C%20%D0%B1%D0%B0%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%21",
+   "qrType": "spotify_search",
+   "songId": "ru-432"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая общедоступная версия Minecraft",
+   "year": 2009
+  },
+  "theme": "Игры",
+  "section": "extra",
+  "hostComment": "Сначала: Блестящие — «Чао, бамбина!» (2000). Через 9 г.: Вышла первая общедоступная версия Minecraft (2009)."
+ },
+ {
+  "id": "206",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Нюша — «Больно»",
+   "year": 2010,
+   "qrUrl": "https://open.spotify.com/track/2vdt2d2siW2kIfFfCpEVsN",
+   "qrType": "spotify_track",
+   "songId": "ru-319"
+  },
+  "b": {
+   "kind": "event",
+   "text": "ABBA выпустила первый студийный альбом после почти сорокалетнего перерыва",
+   "year": 2021
+  },
+  "theme": "Музыка",
+  "section": "extra",
+  "hostComment": "Сначала: Нюша — «Больно» (2010). Через 11 г.: ABBA выпустила первый студийный альбом после почти сорокалетнего перерыва (2021)."
+ },
+ {
+  "id": "207",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Нюша — «Наедине»",
+   "year": 2013,
+   "qrUrl": "https://open.spotify.com/track/2LLzFYeqw7SreXlS2V9GV5",
+   "qrType": "spotify_track",
+   "songId": "ru-317"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В самолётах на регулярных рейсах появился Wi-Fi",
+   "year": 2004
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: В самолётах на регулярных рейсах появился Wi-Fi (2004). Через 9 г.: Нюша — «Наедине» (2013)."
+ },
+ {
+  "id": "208",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "DJ Smash — «Волна»",
+   "year": 2008,
+   "qrUrl": "https://open.spotify.com/search/DJ%20Smash%20%D0%92%D0%BE%D0%BB%D0%BD%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-607"
+  },
+  "b": {
+   "kind": "event",
+   "text": "«Шрек» получил первый в истории «Оскар» за полнометражный мультфильм",
+   "year": 2002
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: «Шрек» получил первый в истории «Оскар» за полнометражный мультфильм (2002). Через 6 г.: DJ Smash — «Волна» (2008)."
+ },
+ {
+  "id": "209",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Егор Крид — «Невеста»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/3RwQQ0PrqqFjgMYolcGrHw",
+   "qrType": "spotify_track",
+   "songId": "ru-369"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Microsoft прекратила поддержку Internet Explorer 11 для большинства обычных версий Windows 10",
+   "year": 2022
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Егор Крид — «Невеста» (2015). Через 7 г.: Microsoft прекратила поддержку Internet Explorer 11 для большинства обычных версий Windows 10 (2022)."
+ },
+ {
+  "id": "210",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Леонид Агутин — «Летний дождь»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/track/2Rilg0mBuuvqOpP7rBEHUk",
+   "qrType": "spotify_track",
+   "songId": "ru-290"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла «Матрица»",
+   "year": 1999
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Леонид Агутин — «Летний дождь» (1998). Через 1 г.: Вышла «Матрица» (1999)."
+ },
+ {
+  "id": "211",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "МакSим — «Ветром стать»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D0%BAS%D0%B8%D0%BC%20%D0%92%D0%B5%D1%82%D1%80%D0%BE%D0%BC%20%D1%81%D1%82%D0%B0%D1%82%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-298"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал сериал «Универ»",
+   "year": 2008
+  },
+  "theme": "ТВ",
+  "section": "extra",
+  "hostComment": "Сначала: МакSим — «Ветром стать» (2006). Через 2 г.: Стартовал сериал «Универ» (2008)."
+ },
+ {
+  "id": "212",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мираж — «Новый герой»",
+   "year": 1988,
+   "qrUrl": "https://open.spotify.com/track/4a2rZnaTBLYSRU9NJFNYwt",
+   "qrType": "spotify_track",
+   "songId": "ru-305"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Алексей Пажитнов создал «Тетрис»",
+   "year": 1984
+  },
+  "theme": "Игры",
+  "section": "extra",
+  "hostComment": "Сначала: Алексей Пажитнов создал «Тетрис» (1984). Через 4 г.: Мираж — «Новый герой» (1988)."
+ },
+ {
+  "id": "213",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "A’Studio — «Улетаю»",
+   "year": 2005,
+   "qrUrl": "https://open.spotify.com/track/4loU7c9dZjDESKCDvsE5Cl",
+   "qrType": "spotify_track",
+   "songId": "ru-545"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Sony завершила продажу дискет в Японии",
+   "year": 2011
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: A’Studio — «Улетаю» (2005). Через 6 г.: Sony завершила продажу дискет в Японии (2011)."
+ },
+ {
+  "id": "214",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мираж — «Звёзды нас ждут»",
+   "year": 1987,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B8%D1%80%D0%B0%D0%B6%20%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B%20%D0%BD%D0%B0%D1%81%20%D0%B6%D0%B4%D1%83%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-306"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Покровские ворота»",
+   "year": 1982
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Вышел фильм «Покровские ворота» (1982). Через 5 г.: Мираж — «Звёзды нас ждут» (1987)."
+ },
+ {
+  "id": "215",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мумий Тролль — «Девочка»",
+   "year": 1997,
+   "qrUrl": "https://open.spotify.com/track/3V6hWfpcv7HxeU2VdUp8MN",
+   "qrType": "spotify_track",
+   "songId": "ru-308"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла Windows 95",
+   "year": 1995
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Вышла Windows 95 (1995). Через 2 г.: Мумий Тролль — «Девочка» (1997)."
+ },
+ {
+  "id": "216",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Муслим Магомаев — «Лучший город Земли»",
+   "year": 1964,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D1%83%D1%81%D0%BB%D0%B8%D0%BC%20%D0%9C%D0%B0%D0%B3%D0%BE%D0%BC%D0%B0%D0%B5%D0%B2%20%D0%9B%D1%83%D1%87%D1%88%D0%B8%D0%B9%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%20%D0%97%D0%B5%D0%BC%D0%BB%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-313"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Юрий Гагарин полетел в космос",
+   "year": 1961
+  },
+  "theme": "Космос",
+  "section": "extra",
+  "hostComment": "Сначала: Юрий Гагарин полетел в космос (1961). Через 3 г.: Муслим Магомаев — «Лучший город Земли» (1964)."
+ },
+ {
+  "id": "217",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Серебро — «Сладко»",
+   "year": 2009,
+   "qrUrl": "https://open.spotify.com/track/5aZkvUqG4WAWnPDm4aHA40",
+   "qrType": "spotify_track",
+   "songId": "ru-327"
+  },
+  "b": {
+   "kind": "event",
+   "text": "«Зенит» выиграл Кубок УЕФА",
+   "year": 2008
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: «Зенит» выиграл Кубок УЕФА (2008). Через 1 г.: Серебро — «Сладко» (2009)."
+ },
+ {
+  "id": "218",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Тима Белорусских — «Витаминка»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/5vFHluxAjSXsMeaipCjoYx",
+   "qrType": "spotify_track",
+   "songId": "ru-335"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Движение вверх»",
+   "year": 2017
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Вышел фильм «Движение вверх» (2017). Через 2 г.: Тима Белорусских — «Витаминка» (2019)."
+ },
+ {
+  "id": "219",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Тима Белорусских — «Найду тебя»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/75ROhsSKryglR4X0jNAdam",
+   "qrType": "spotify_track",
+   "songId": "ru-336"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Чемпионат мира по футболу прошёл в России",
+   "year": 2018
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: Чемпионат мира по футболу прошёл в России (2018). Через 1 г.: Тима Белорусских — «Найду тебя» (2019)."
+ },
+ {
+  "id": "220",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Звери — «Просто такая сильная любовь»",
+   "year": 2003,
+   "qrUrl": "https://open.spotify.com/search/%D0%97%D0%B2%D0%B5%D1%80%D0%B8%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-349"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появилась соцсеть «Одноклассники»",
+   "year": 2006
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Звери — «Просто такая сильная любовь» (2003). Через 3 г.: Появилась соцсеть «Одноклассники» (2006)."
+ },
+ {
+  "id": "221",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Тимати и Григорий Лепс — «Лондон»",
+   "year": 2012,
+   "qrUrl": "https://open.spotify.com/track/6zYDBhINh5pfqrcMF55n0L",
+   "qrType": "spotify_track",
+   "songId": "ru-365"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Сочи прошла зимняя Олимпиада",
+   "year": 2014
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: Тимати и Григорий Лепс — «Лондон» (2012). Через 2 г.: В Сочи прошла зимняя Олимпиада (2014)."
+ },
+ {
+  "id": "222",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Время и Стекло — «Навернопотомучто»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/track/2IZz32Wyzgk242Kepjq4N3",
+   "qrType": "spotify_track",
+   "songId": "ru-371"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Запустили Telegram",
+   "year": 2013
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Запустили Telegram (2013). Через 3 г.: Время и Стекло — «Навернопотомучто» (2016)."
+ },
+ {
+  "id": "223",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Иван Дорн — «Стыцамен»",
+   "year": 2011,
+   "qrUrl": "https://open.spotify.com/track/2sPaESYkD3x6IqZdGHH3lo",
+   "qrType": "spotify_track",
+   "songId": "ru-364"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Airbus A380 совершил первый полёт",
+   "year": 2005
+  },
+  "theme": "Авиация",
+  "section": "extra",
+  "hostComment": "Сначала: Airbus A380 совершил первый полёт (2005). Через 6 г.: Иван Дорн — «Стыцамен» (2011)."
+ },
+ {
+  "id": "224",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Instasamka — «Shake»",
+   "year": 2022,
+   "qrUrl": "https://open.spotify.com/track/6ljlpspxptHxDmYfR3NW2O",
+   "qrType": "spotify_track",
+   "songId": "ru-388"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел сериал «Игра в кальмара»",
+   "year": 2021
+  },
+  "theme": "ТВ",
+  "section": "extra",
+  "hostComment": "Сначала: Вышел сериал «Игра в кальмара» (2021). Через 1 г.: Instasamka — «Shake» (2022)."
+ },
+ {
+  "id": "225",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Полина Гагарина — «Драмы больше нет»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/track/3nP1MPWE0IOb6q6mavhhjf",
+   "qrType": "spotify_track",
+   "songId": "ru-325"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Частный корабль Crew Dragon впервые доставил астронавтов на МКС",
+   "year": 2020
+  },
+  "theme": "Наука",
+  "section": "extra",
+  "hostComment": "Сначала: Полина Гагарина — «Драмы больше нет» (2017). Через 3 г.: Частный корабль Crew Dragon впервые доставил астронавтов на МКС (2020)."
+ },
+ {
+  "id": "226",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Блестящие — «За четыре моря»",
+   "year": 2002,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D0%BB%D0%B5%D1%81%D1%82%D1%8F%D1%89%D0%B8%D0%B5%20%D0%97%D0%B0%20%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5%20%D0%BC%D0%BE%D1%80%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-434"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Чак Халл изобрёл стереолитографию — первую технологию 3D-печати",
+   "year": 1983
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Чак Халл изобрёл стереолитографию — первую технологию 3D-печати (1983). Через 19 г.: Блестящие — «За четыре моря» (2002)."
+ },
+ {
+  "id": "227",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "NILETTO — «Любимка»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/6oyanCsdydYelKiPy3Z7se",
+   "qrType": "spotify_track",
+   "songId": "ru-379"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Беспилотный автомобиль Стэнфордского университета выиграл DARPA Grand Challenge",
+   "year": 2005
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Беспилотный автомобиль Стэнфордского университета выиграл DARPA Grand Challenge (2005). Через 14 г.: NILETTO — «Любимка» (2019)."
+ },
+ {
+  "id": "228",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Григорий Лепс — «Рюмка водки на столе»",
+   "year": 2002,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9%20%D0%9B%D0%B5%D0%BF%D1%81%20%D0%A0%D1%8E%D0%BC%D0%BA%D0%B0%20%D0%B2%D0%BE%D0%B4%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D1%81%D1%82%D0%BE%D0%BB%D0%B5",
+   "qrType": "yandex_search",
+   "songId": "ru-347"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появился первый портативный MP3-плеер",
+   "year": 1998
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Появился первый портативный MP3-плеер (1998). Через 4 г.: Григорий Лепс — «Рюмка водки на столе» (2002)."
+ },
+ {
+  "id": "229",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Instasamka — «Отключаю телефон»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/track/321HUufXFRCTODpbWURmY3",
+   "qrType": "spotify_track",
+   "songId": "ru-395"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Холоп»",
+   "year": 2019
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Вышел фильм «Холоп» (2019). Через 4 г.: Instasamka — «Отключаю телефон» (2023)."
+ },
+ {
+  "id": "230",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Елена Ваенга — «Шопен»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/track/2qjELuDvEzkGbIsoIYRSjg",
+   "qrType": "spotify_track",
+   "songId": "ru-585"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На рынке появилось устройство под брендом BlackBerry",
+   "year": 1999
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: На рынке появилось устройство под брендом BlackBerry (1999). Через 7 г.: Елена Ваенга — «Шопен» (2006)."
+ },
+ {
+  "id": "231",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Лолита — «Ориентация Север»",
+   "year": 2007,
+   "qrUrl": "https://open.spotify.com/track/3ENsNlGo6irpH8Qc4ySCqe",
+   "qrType": "spotify_track",
+   "songId": "ru-603"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Кёрлинг вернулся в программу Олимпиады как официальный медальный вид спорта",
+   "year": 1998
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: Кёрлинг вернулся в программу Олимпиады как официальный медальный вид спорта (1998). Через 9 г.: Лолита — «Ориентация Север» (2007)."
+ },
+ {
+  "id": "232",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Miyagi & Эндшпиль — «По полям»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/track/1IwqFS3eYTPGyOZqB9C38p",
+   "qrType": "spotify_track",
+   "songId": "ru-397"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра Cyberpunk 2077",
+   "year": 2020
+  },
+  "theme": "Игры",
+  "section": "extra",
+  "hostComment": "Сначала: Вышла игра Cyberpunk 2077 (2020). Через 3 г.: Miyagi & Эндшпиль — «По полям» (2023)."
+ },
+ {
+  "id": "233",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Вера Брежнева — «Любовь спасёт мир»",
+   "year": 2010,
+   "qrUrl": "https://open.spotify.com/track/4pJL0MLlth4FYK0KVKYTsk",
+   "qrType": "spotify_track",
+   "songId": "ru-602"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Великобритании заработал сервис распознавания музыки Shazam",
+   "year": 2002
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: В Великобритании заработал сервис распознавания музыки Shazam (2002). Через 8 г.: Вера Брежнева — «Любовь спасёт мир» (2010)."
+ },
+ {
+  "id": "234",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Серебро — «Скажи, не молчи»",
+   "year": 2008,
+   "qrUrl": "https://open.spotify.com/search/%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%20%D0%A1%D0%BA%D0%B0%D0%B6%D0%B8%2C%20%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%BB%D1%87%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-420"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Магнус Карлсен впервые стал чемпионом мира по классическим шахматам",
+   "year": 2013
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: Серебро — «Скажи, не молчи» (2008). Через 5 г.: Магнус Карлсен впервые стал чемпионом мира по классическим шахматам (2013)."
+ },
+ {
+  "id": "235",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Нюша — «Цунами»",
+   "year": 2014,
+   "qrUrl": "https://open.spotify.com/track/6xuwKadSIO2pKBmsmrHEpT",
+   "qrType": "spotify_track",
+   "songId": "ru-318"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Была проведена первая в мире частичная пересадка лица",
+   "year": 2005
+  },
+  "theme": "Наука",
+  "section": "extra",
+  "hostComment": "Сначала: Была проведена первая в мире частичная пересадка лица (2005). Через 9 г.: Нюша — «Цунами» (2014)."
+ },
+ {
+  "id": "236",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Макс Корж — «Мотылёк»",
+   "year": 2013,
+   "qrUrl": "https://open.spotify.com/track/3tGcfXzjfMMKW4nZbfdD5H",
+   "qrType": "spotify_track",
+   "songId": "ru-301"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Apple открыла iTunes Music Store",
+   "year": 2003
+  },
+  "theme": "Музыка",
+  "section": "extra",
+  "hostComment": "Сначала: Apple открыла iTunes Music Store (2003). Через 10 г.: Макс Корж — «Мотылёк» (2013)."
+ },
+ {
+  "id": "237",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Клава Кока и DJ Smash — «Пятница»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/track/7C09Xcp4aFw52UM1jNyuRV",
+   "qrType": "spotify_track",
+   "songId": "ru-400"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Мстители: Финал»",
+   "year": 2019
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Вышел фильм «Мстители: Финал» (2019). Через 4 г.: Клава Кока и DJ Smash — «Пятница» (2023)."
+ },
+ {
+  "id": "238",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Скриптонит — «Это любовь»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/1P9oRiZJWnxe2pZmYUZ5eC",
+   "qrType": "spotify_track",
+   "songId": "ru-467"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Компьютер впервые спел песню",
+   "year": 1961
+  },
+  "theme": "Наука",
+  "section": "extra",
+  "hostComment": "Сначала: Компьютер впервые спел песню (1961). Через 54 г.: Скриптонит — «Это любовь» (2015)."
+ },
+ {
+  "id": "239",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ляпис Трубецкой — «Воины света»",
+   "year": 2014,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D1%8F%D0%BF%D0%B8%D1%81%20%D0%A2%D1%80%D1%83%D0%B1%D0%B5%D1%86%D0%BA%D0%BE%D0%B9%20%D0%92%D0%BE%D0%B8%D0%BD%D1%8B%20%D1%81%D0%B2%D0%B5%D1%82%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-294"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В финальной части чемпионата мира по футболу впервые применили VAR",
+   "year": 2018
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: Ляпис Трубецкой — «Воины света» (2014). Через 4 г.: В финальной части чемпионата мира по футболу впервые применили VAR (2018)."
+ },
+ {
+  "id": "240",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Филипп Киркоров — «Сердце в 1000 свечей»",
+   "year": 2007,
+   "qrUrl": "https://open.spotify.com/track/1mASUYXa1UxFWhWhB2thNT",
+   "qrType": "spotify_track",
+   "songId": "ru-417"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал сериал «Счастливы вместе»",
+   "year": 2006
+  },
+  "theme": "ТВ",
+  "section": "extra",
+  "hostComment": "Сначала: Стартовал сериал «Счастливы вместе» (2006). Через 1 г.: Филипп Киркоров — «Сердце в 1000 свечей» (2007)."
+ },
+ {
+  "id": "241",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Полина Гагарина — «Нет»",
+   "year": 2013,
+   "qrUrl": "https://open.spotify.com/track/4dsDj1hdScjHiXlfplVHKr",
+   "qrType": "spotify_track",
+   "songId": "ru-324"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На Олимпиаде впервые после более чем столетнего перерыва провели соревнования по гольфу",
+   "year": 2016
+  },
+  "theme": "Спорт",
+  "section": "extra",
+  "hostComment": "Сначала: Полина Гагарина — «Нет» (2013). Через 3 г.: На Олимпиаде впервые после более чем столетнего перерыва провели соревнования по гольфу (2016)."
+ },
+ {
+  "id": "242",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Серебро — «Не время»",
+   "year": 2010,
+   "qrUrl": "https://open.spotify.com/search/%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%20%D0%9D%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-421"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал сериал «Воронины»",
+   "year": 2009
+  },
+  "theme": "ТВ",
+  "section": "extra",
+  "hostComment": "Сначала: Стартовал сериал «Воронины» (2009). Через 1 г.: Серебро — «Не время» (2010)."
+ },
+ {
+  "id": "243",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Юлианна Караулова — «Ты не такой»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/1AvTAZ9jo0Ywk7yoetqkEw",
+   "qrType": "spotify_track",
+   "songId": "ru-549"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Google запустила Street View",
+   "year": 2007
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Google запустила Street View (2007). Через 8 г.: Юлианна Караулова — «Ты не такой» (2015)."
+ },
+ {
+  "id": "244",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ани Лорак — «Забирай»",
+   "year": 2013,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%90%D0%BD%D0%B8%20%D0%9B%D0%BE%D1%80%D0%B0%D0%BA%20%D0%97%D0%B0%D0%B1%D0%B8%D1%80%D0%B0%D0%B9",
+   "qrType": "yandex_search",
+   "songId": "ru-550"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Джеки Чан получил почётный «Оскар» за вклад в кинематограф",
+   "year": 2016
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Ани Лорак — «Забирай» (2013). Через 3 г.: Джеки Чан получил почётный «Оскар» за вклад в кинематограф (2016)."
+ },
+ {
+  "id": "245",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Серебро — «Перепутала»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/4Kbk0hidFxdtOa7fX4IuE8",
+   "qrType": "spotify_track",
+   "songId": "ru-424"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Легенда №17»",
+   "year": 2013
+  },
+  "theme": "Кино",
+  "section": "extra",
+  "hostComment": "Сначала: Вышел фильм «Легенда №17» (2013). Через 2 г.: Серебро — «Перепутала» (2015)."
+ },
+ {
+  "id": "246",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мари Краймбрери — «Amore»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D1%80%D0%B8%20%D0%9A%D1%80%D0%B0%D0%B9%D0%BC%D0%B1%D1%80%D0%B5%D1%80%D0%B8%20Amore",
+   "qrType": "spotify_search",
+   "songId": "ru-634"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В Японии начались продажи гибридного автомобиля Toyota Prius",
+   "year": 1997
+  },
+  "theme": "Транспорт",
+  "section": "extra",
+  "hostComment": "Сначала: В Японии начались продажи гибридного автомобиля Toyota Prius (1997). Через 21 г.: Мари Краймбрери — «Amore» (2018)."
+ },
+ {
+  "id": "247",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Елена Темникова — «Импульсы»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/track/7fvB9Iw40yspYeJsYNdBUf",
+   "qrType": "spotify_track",
+   "songId": "ru-427"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Весь интернет облился водой в Ice Bucket Challenge",
+   "year": 2014
+  },
+  "theme": "Мемы",
+  "section": "extra",
+  "hostComment": "Сначала: Весь интернет облился водой в Ice Bucket Challenge (2014). Через 2 г.: Елена Темникова — «Импульсы» (2016)."
+ },
+ {
+  "id": "248",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ANNA ASTI — «По барам»",
+   "year": 2022,
+   "qrUrl": "https://open.spotify.com/track/76cof4N1cDLSgiEYleJtRU",
+   "qrType": "spotify_track",
+   "songId": "ru-391"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Впервые показали компьютерную мышь",
+   "year": 1968
+  },
+  "theme": "Технологии",
+  "section": "extra",
+  "hostComment": "Сначала: Впервые показали компьютерную мышь (1968). Через 54 г.: ANNA ASTI — «По барам» (2022)."
+ },
+ {
+  "id": "249",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ANNA ASTI — «Царица»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/track/3lihRqGfICVkJtkpUoRwfL",
+   "qrType": "spotify_track",
+   "songId": "ru-392"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая компьютерная игра The Sims",
+   "year": 2000
+  },
+  "theme": "Игры",
+  "section": "extra",
+  "hostComment": "Сначала: Вышла первая компьютерная игра The Sims (2000). Через 23 г.: ANNA ASTI — «Царица» (2023)."
+ },
+ {
+  "id": "250",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "JONY — «Комета»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/4kbYbXKuHoVameRXatwbqo",
+   "qrType": "spotify_track",
+   "songId": "ru-440"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Tesla начала серийное производство электромобиля Roadster",
+   "year": 2008
+  },
+  "theme": "Транспорт",
+  "section": "extra",
+  "hostComment": "Сначала: Tesla начала серийное производство электромобиля Roadster (2008). Через 11 г.: JONY — «Комета» (2019)."
+ },
+ {
+  "id": "251",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "МакSим — «Отпускаю»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D0%BAS%D0%B8%D0%BC%20%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D1%8E",
+   "qrType": "spotify_search",
+   "songId": "ru-297"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В продаже появилась роботизированная собака Sony AIBO",
+   "year": 1999
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: В продаже появилась роботизированная собака Sony AIBO (1999). Через 7 г.: МакSим — «Отпускаю» (2006)."
+ },
+ {
+  "id": "252",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Елена Темникова — «Тепло»",
+   "year": 2016,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%95%D0%BB%D0%B5%D0%BD%D0%B0%20%D0%A2%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%A2%D0%B5%D0%BF%D0%BB%D0%BE",
+   "qrType": "yandex_search",
+   "songId": "ru-428"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла Fortnite Battle Royale",
+   "year": 2017
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Елена Темникова — «Тепло» (2016). Через 1 г.: Вышла Fortnite Battle Royale (2017)."
+ },
+ {
+  "id": "253",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Oxxxymiron — «Город под подошвой»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/5EhUWvS01AgP6lhWjcAv48",
+   "qrType": "spotify_track",
+   "songId": "ru-474"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Прошёл первый в истории турнир по видеоиграм",
+   "year": 1972
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Прошёл первый в истории турнир по видеоиграм (1972). Через 43 г.: Oxxxymiron — «Город под подошвой» (2015)."
+ },
+ {
+  "id": "254",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Время и Стекло — «Песня 404»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/6Hv9NNxL2vnd5VzAcMJRnT",
+   "qrType": "spotify_track",
+   "songId": "ru-370"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Брейк-данс впервые вошёл в программу взрослых Олимпийских игр",
+   "year": 2024
+  },
+  "theme": "Спорт",
+  "section": "final",
+  "hostComment": "Сначала: Время и Стекло — «Песня 404» (2015). Через 9 г.: Брейк-данс впервые вошёл в программу взрослых Олимпийских игр (2024)."
+ },
+ {
+  "id": "255",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Елена Темникова — «Давай улетим»",
+   "year": 2017,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%95%D0%BB%D0%B5%D0%BD%D0%B0%20%D0%A2%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B0%D0%B9%20%D1%83%D0%BB%D0%B5%D1%82%D0%B8%D0%BC",
+   "qrType": "yandex_search",
+   "songId": "ru-430"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра Pokémon GO",
+   "year": 2016
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Вышла игра Pokémon GO (2016). Через 1 г.: Елена Темникова — «Давай улетим» (2017)."
+ },
+ {
+  "id": "256",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Блестящие — «Где же ты, где»",
+   "year": 1998,
+   "qrUrl": "https://open.spotify.com/search/%D0%91%D0%BB%D0%B5%D1%81%D1%82%D1%8F%D1%89%D0%B8%D0%B5%20%D0%93%D0%B4%D0%B5%20%D0%B6%D0%B5%20%D1%82%D1%8B%2C%20%D0%B3%D0%B4%D0%B5",
+   "qrType": "spotify_search",
+   "songId": "ru-431"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появился «Яндекс»",
+   "year": 1997
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Появился «Яндекс» (1997). Через 1 г.: Блестящие — «Где же ты, где» (1998)."
+ },
+ {
+  "id": "257",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "HammAli & Navai и JONY — «Без тебя я не я»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/4wvg48vqrf8YGL9g4CG42G",
+   "qrType": "spotify_track",
+   "songId": "ru-439"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Аватар: Путь воды»",
+   "year": 2022
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: HammAli & Navai и JONY — «Без тебя я не я» (2019). Через 3 г.: Вышел фильм «Аватар: Путь воды» (2022)."
+ },
+ {
+  "id": "258",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ваня Дмитриенко — «Шёлк»",
+   "year": 2025,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%B0%D0%BD%D1%8F%20%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%20%D0%A8%D1%91%D0%BB%D0%BA",
+   "qrType": "spotify_search",
+   "songId": "ru-698"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Кендрик Ламар получил Пулитцеровскую премию за музыкальный альбом",
+   "year": 2018
+  },
+  "theme": "Музыка",
+  "section": "final",
+  "hostComment": "Сначала: Кендрик Ламар получил Пулитцеровскую премию за музыкальный альбом (2018). Через 7 г.: Ваня Дмитриенко — «Шёлк» (2025)."
+ },
+ {
+  "id": "259",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "JONY — «Ты пари»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/track/6M4kHsLmDRUkNt1bz6LLW3",
+   "qrType": "spotify_track",
+   "songId": "ru-442"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра «Ведьмак 3: Дикая охота»",
+   "year": 2015
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Вышла игра «Ведьмак 3: Дикая охота» (2015). Через 5 г.: JONY — «Ты пари» (2020)."
+ },
+ {
+  "id": "260",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Oxxxymiron — «Где нас нет»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/search/Oxxxymiron%20%D0%93%D0%B4%D0%B5%20%D0%BD%D0%B0%D1%81%20%D0%BD%D0%B5%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-455"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Холодное сердце»",
+   "year": 2013
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел мультфильм «Холодное сердце» (2013). Через 2 г.: Oxxxymiron — «Где нас нет» (2015)."
+ },
+ {
+  "id": "261",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Скриптонит — «Притон»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/6z0FugLk3PX3uE9QpXqWoH",
+   "qrType": "spotify_track",
+   "songId": "ru-456"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал сериал «Мажор»",
+   "year": 2014
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Стартовал сериал «Мажор» (2014). Через 1 г.: Скриптонит — «Притон» (2015)."
+ },
+ {
+  "id": "262",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "JONY — «Аллея»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/4bLxzjTwWWSqb1nTMZzhMv",
+   "qrType": "spotify_track",
+   "songId": "ru-438"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла компьютерная игра GTA V",
+   "year": 2013
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Вышла компьютерная игра GTA V (2013). Через 6 г.: JONY — «Аллея» (2019)."
+ },
+ {
+  "id": "263",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Скриптонит — «Вечеринка»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/0SHrLci6xS1nY2mxymCLPm",
+   "qrType": "spotify_track",
+   "songId": "ru-466"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Голодные игры»",
+   "year": 2012
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел первый фильм «Голодные игры» (2012). Через 3 г.: Скриптонит — «Вечеринка» (2015)."
+ },
+ {
+  "id": "264",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Oxxxymiron — «Кто убил Марка?»",
+   "year": 2021,
+   "qrUrl": "https://open.spotify.com/search/Oxxxymiron%20%D0%9A%D1%82%D0%BE%20%D1%83%D0%B1%D0%B8%D0%BB%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B0%3F",
+   "qrType": "spotify_search",
+   "songId": "ru-476"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Чебурашка»",
+   "year": 2023
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Oxxxymiron — «Кто убил Марка?» (2021). Через 2 г.: Вышел фильм «Чебурашка» (2023)."
+ },
+ {
+  "id": "265",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Centr — «Зима»",
+   "year": 2007,
+   "qrUrl": "https://open.spotify.com/track/4yRtl5dYp1n3eHxYmDmMQ3",
+   "qrType": "spotify_track",
+   "songId": "ru-480"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел мультфильм «Тачки»",
+   "year": 2006
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел мультфильм «Тачки» (2006). Через 1 г.: Centr — «Зима» (2007)."
+ },
+ {
+  "id": "266",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Centr — «Жара 77»",
+   "year": 2006,
+   "qrUrl": "https://open.spotify.com/search/Centr%20%D0%96%D0%B0%D1%80%D0%B0%2077",
+   "qrType": "spotify_search",
+   "songId": "ru-481"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал сериал «Сваты»",
+   "year": 2008
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Centr — «Жара 77» (2006). Через 2 г.: Стартовал сериал «Сваты» (2008)."
+ },
+ {
+  "id": "267",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мот — «Абсолютно всё»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/6ofZUiViaPyY57Mv9ZaXiV",
+   "qrType": "spotify_track",
+   "songId": "ru-592"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Nintendo выпустила портативную приставку Nintendo DS с сенсорным экраном",
+   "year": 2004
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Nintendo выпустила портативную приставку Nintendo DS с сенсорным экраном (2004). Через 11 г.: Мот — «Абсолютно всё» (2015)."
+ },
+ {
+  "id": "268",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Centr — «Качели»",
+   "year": 2007,
+   "qrUrl": "https://open.spotify.com/track/7grLWbFAiMKmdrGyxG0SKb",
+   "qrType": "spotify_track",
+   "songId": "ru-482"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовало скетч-шоу «Наша Russia»",
+   "year": 2006
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Стартовало скетч-шоу «Наша Russia» (2006). Через 1 г.: Centr — «Качели» (2007)."
+ },
+ {
+  "id": "269",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Елена Темникова — «Голые»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/track/3QXJoT83L3BG6YXZ2VM2B9",
+   "qrType": "spotify_track",
+   "songId": "ru-429"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Южнокорейский фильм «Паразиты» получил «Оскар» за лучший фильм",
+   "year": 2020
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Елена Темникова — «Голые» (2017). Через 3 г.: Южнокорейский фильм «Паразиты» получил «Оскар» за лучший фильм (2020)."
+ },
+ {
+  "id": "270",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Серебро — «Мало тебя»",
+   "year": 2013,
+   "qrUrl": "https://open.spotify.com/search/%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%20%D0%9C%D0%B0%D0%BB%D0%BE%20%D1%82%D0%B5%D0%B1%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-422"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Показали публике первый видеотелефон",
+   "year": 1964
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Показали публике первый видеотелефон (1964). Через 49 г.: Серебро — «Мало тебя» (2013)."
+ },
+ {
+  "id": "271",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Платина и OG Buda — «Это не любовь»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/track/0xck4lseeBygalcMVwrlMw",
+   "qrType": "spotify_track",
+   "songId": "ru-483"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел сериал «Ведьмак» на Netflix",
+   "year": 2019
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Платина и OG Buda — «Это не любовь» (2018). Через 1 г.: Вышел сериал «Ведьмак» на Netflix (2019)."
+ },
+ {
+  "id": "272",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Клава Кока — «Замуж»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/track/2K8exj9BEQhtzaBlVS3fxZ",
+   "qrType": "spotify_track",
+   "songId": "ru-394"
+  },
+  "b": {
+   "kind": "event",
+   "text": "«Чанъэ-4» впервые совершил мягкую посадку на обратной стороне Луны",
+   "year": 2019
+  },
+  "theme": "Наука",
+  "section": "final",
+  "hostComment": "Сначала: «Чанъэ-4» впервые совершил мягкую посадку на обратной стороне Луны (2019). Через 4 г.: Клава Кока — «Замуж» (2023)."
+ },
+ {
+  "id": "273",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "OBLADAET — «99.0»",
+   "year": 2024,
+   "qrUrl": "https://open.spotify.com/search/OBLADAET%2099.0",
+   "qrType": "spotify_search",
+   "songId": "ru-488"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел сериал «Слово пацана»",
+   "year": 2023
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Вышел сериал «Слово пацана» (2023). Через 1 г.: OBLADAET — «99.0» (2024)."
+ },
+ {
+  "id": "274",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Каспийский груз и Гио Пика — «На белом»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/search/%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B3%D1%80%D1%83%D0%B7%20%D0%B8%20%D0%93%D0%B8%D0%BE%20%D0%9F%D0%B8%D0%BA%D0%B0%20%D0%9D%D0%B0%20%D0%B1%D0%B5%D0%BB%D0%BE%D0%BC",
+   "qrType": "spotify_search",
+   "songId": "ru-489"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра Elden Ring",
+   "year": 2022
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Вышла игра Elden Ring (2022). Через 1 г.: Каспийский груз и Гио Пика — «На белом» (2023)."
+ },
+ {
+  "id": "275",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "MAYOT — «Отпустил»",
+   "year": 2022,
+   "qrUrl": "https://open.spotify.com/track/7GSVp4TY6wY83VkhLzm3Ks",
+   "qrType": "spotify_track",
+   "songId": "ru-498"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Барби» с Марго Робби",
+   "year": 2023
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: MAYOT — «Отпустил» (2022). Через 1 г.: Вышел фильм «Барби» с Марго Робби (2023)."
+ },
+ {
+  "id": "276",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Markul и Oxxxymiron — «Fata Morgana»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/track/6xEYmCDzGbdXTbaRKAUH4b",
+   "qrType": "spotify_track",
+   "songId": "ru-499"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый сезон «Очень странных дел»",
+   "year": 2016
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Вышел первый сезон «Очень странных дел» (2016). Через 1 г.: Markul и Oxxxymiron — «Fata Morgana» (2017)."
+ },
+ {
+  "id": "277",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ANNA ASTI — «Верю в тебя»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/track/1QwOSwawM1n6ZjdUxLTShL",
+   "qrType": "spotify_track",
+   "songId": "ru-393"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Apple представила iPhone X без кнопки Home",
+   "year": 2017
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Apple представила iPhone X без кнопки Home (2017). Через 6 г.: ANNA ASTI — «Верю в тебя» (2023)."
+ },
+ {
+  "id": "278",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Смоки Мо — «Я всё помню»",
+   "year": 2015,
+   "qrUrl": "https://music.yandex.ru/search?text=%D0%A1%D0%BC%D0%BE%D0%BA%D0%B8%20%D0%9C%D0%BE%20%D0%AF%20%D0%B2%D1%81%D1%91%20%D0%BF%D0%BE%D0%BC%D0%BD%D1%8E",
+   "qrType": "yandex_search",
+   "songId": "ru-510"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Горько!»",
+   "year": 2013
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел фильм «Горько!» (2013). Через 2 г.: Смоки Мо — «Я всё помню» (2015)."
+ },
+ {
+  "id": "279",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ICEGERGERT и SKY RAE — «Наследство»",
+   "year": 2025,
+   "qrUrl": "https://open.spotify.com/search/ICEGERGERT%20%D0%B8%20SKY%20RAE%20%D0%9D%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE",
+   "qrType": "spotify_search",
+   "songId": "ru-520"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Мастер и Маргарита» с Цыгановым",
+   "year": 2024
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел фильм «Мастер и Маргарита» с Цыгановым (2024). Через 1 г.: ICEGERGERT и SKY RAE — «Наследство» (2025)."
+ },
+ {
+  "id": "280",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Елена Темникова — «Наверно»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/5ZB2oMWgdAmEzwrulQv1uo",
+   "qrType": "spotify_track",
+   "songId": "ru-426"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Google запустила Google Translate",
+   "year": 2006
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Google запустила Google Translate (2006). Через 9 г.: Елена Темникова — «Наверно» (2015)."
+ },
+ {
+  "id": "281",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ALBLAK 52 — «52 (Да здравствует Санкт-Петербург)»",
+   "year": 2023,
+   "qrUrl": "https://open.spotify.com/search/ALBLAK%2052%2052%20%28%D0%94%D0%B0%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%29",
+   "qrType": "spotify_search",
+   "songId": "ru-523"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Дюна» Дени Вильнёва",
+   "year": 2021
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел фильм «Дюна» Дени Вильнёва (2021). Через 2 г.: ALBLAK 52 — «52 (Да здравствует Санкт-Петербург)» (2023)."
+ },
+ {
+  "id": "282",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Жека — «Цвет шафрана»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/%D0%96%D0%B5%D0%BA%D0%B0%20%D0%A6%D0%B2%D0%B5%D1%82%20%D1%88%D0%B0%D1%84%D1%80%D0%B0%D0%BD%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-574"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Стартовал «Вечерний Ургант»",
+   "year": 2012
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: Стартовал «Вечерний Ургант» (2012). Через 4 г.: Жека — «Цвет шафрана» (2016)."
+ },
+ {
+  "id": "283",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Михаил Круг — «Кольщик»",
+   "year": 1994,
+   "qrUrl": "https://open.spotify.com/track/0xyGrNUHrpCi33BFXd7dRt",
+   "qrType": "spotify_track",
+   "songId": "ru-580"
+  },
+  "b": {
+   "kind": "event",
+   "text": "В России начали показывать «Санта-Барбару»",
+   "year": 1992
+  },
+  "theme": "ТВ",
+  "section": "final",
+  "hostComment": "Сначала: В России начали показывать «Санта-Барбару» (1992). Через 2 г.: Михаил Круг — «Кольщик» (1994)."
+ },
+ {
+  "id": "284",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мот — «Капкан»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%BE%D1%82%20%D0%9A%D0%B0%D0%BF%D0%BA%D0%B0%D0%BD",
+   "qrType": "spotify_search",
+   "songId": "ru-641"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Сёрфинг впервые стал олимпийским видом спорта",
+   "year": 2021
+  },
+  "theme": "Спорт",
+  "section": "final",
+  "hostComment": "Сначала: Мот — «Капкан» (2016). Через 5 г.: Сёрфинг впервые стал олимпийским видом спорта (2021)."
+ },
+ {
+  "id": "285",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Тимати и Егор Крид — «Гучи»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/search/%D0%A2%D0%B8%D0%BC%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%95%D0%B3%D0%BE%D1%80%20%D0%9A%D1%80%D0%B8%D0%B4%20%D0%93%D1%83%D1%87%D0%B8",
+   "qrType": "spotify_search",
+   "songId": "ru-610"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Джокер» с Хоакином Фениксом",
+   "year": 2019
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Тимати и Егор Крид — «Гучи» (2018). Через 1 г.: Вышел фильм «Джокер» с Хоакином Фениксом (2019)."
+ },
+ {
+  "id": "286",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Gayazov$ Brother$ — «Кредо»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/track/3exWGqm9TrzNf1OdKcKiPA",
+   "qrType": "spotify_track",
+   "songId": "ru-622"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел ремейк «Короля Льва»",
+   "year": 2019
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Gayazov$ Brother$ — «Кредо» (2018). Через 1 г.: Вышел ремейк «Короля Льва» (2019)."
+ },
+ {
+  "id": "287",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Gayazov$ Brother$ — «До встречи на танцполе»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/4udVKwmZmkDkpzP0pRhpVh",
+   "qrType": "spotify_track",
+   "songId": "ru-623"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Майор Гром: Чумной Доктор»",
+   "year": 2021
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Gayazov$ Brother$ — «До встречи на танцполе» (2019). Через 2 г.: Вышел фильм «Майор Гром: Чумной Доктор» (2021)."
+ },
+ {
+  "id": "288",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Gayazov$ Brother$ — «Пьяный туман»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/track/1aKXF23YdCnMobrgGz0VFI",
+   "qrType": "spotify_track",
+   "songId": "ru-624"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел первый фильм «Мстители»",
+   "year": 2012
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел первый фильм «Мстители» (2012). Через 7 г.: Gayazov$ Brother$ — «Пьяный туман» (2019)."
+ },
+ {
+  "id": "289",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Лёша Свик — «Дым»",
+   "year": 2018,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D1%91%D1%88%D0%B0%20%D0%A1%D0%B2%D0%B8%D0%BA%20%D0%94%D1%8B%D0%BC",
+   "qrType": "spotify_search",
+   "songId": "ru-627"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел клип Despacito",
+   "year": 2017
+  },
+  "theme": "Музыка",
+  "section": "final",
+  "hostComment": "Сначала: Вышел клип Despacito (2017). Через 1 г.: Лёша Свик — «Дым» (2018)."
+ },
+ {
+  "id": "290",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Скриптонит — «Танцуй сама»",
+   "year": 2015,
+   "qrUrl": "https://open.spotify.com/track/6nvXTYOmS7ES6BWuRASHHL",
+   "qrType": "spotify_track",
+   "songId": "ru-465"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла первая часть киносаги «Сумерки»",
+   "year": 2008
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышла первая часть киносаги «Сумерки» (2008). Через 7 г.: Скриптонит — «Танцуй сама» (2015)."
+ },
+ {
+  "id": "291",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Лёша Свик — «Я хочу танцевать»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/%D0%9B%D1%91%D1%88%D0%B0%20%D0%A1%D0%B2%D0%B8%D0%BA%20%D0%AF%20%D1%85%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D1%82%D1%8C",
+   "qrType": "spotify_search",
+   "songId": "ru-626"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появилось приложение Tinder",
+   "year": 2012
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Появилось приложение Tinder (2012). Через 5 г.: Лёша Свик — «Я хочу танцевать» (2017)."
+ },
+ {
+  "id": "292",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Мари Краймбрери — «Полюби меня пьяную»",
+   "year": 2017,
+   "qrUrl": "https://open.spotify.com/search/%D0%9C%D0%B0%D1%80%D0%B8%20%D0%9A%D1%80%D0%B0%D0%B9%D0%BC%D0%B1%D1%80%D0%B5%D1%80%D0%B8%20%D0%9F%D0%BE%D0%BB%D1%8E%D0%B1%D0%B8%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BF%D1%8C%D1%8F%D0%BD%D1%83%D1%8E",
+   "qrType": "spotify_search",
+   "songId": "ru-632"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Звёздные войны: Пробуждение силы»",
+   "year": 2015
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел фильм «Звёздные войны: Пробуждение силы» (2015). Через 2 г.: Мари Краймбрери — «Полюби меня пьяную» (2017)."
+ },
+ {
+  "id": "293",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Andro и JONY — «Мадам»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/track/5UoWXEiolwJbSG6hRdVuK5",
+   "qrType": "spotify_track",
+   "songId": "ru-441"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышел фильм «Отель „Гранд Будапешт“»",
+   "year": 2014
+  },
+  "theme": "Кино",
+  "section": "final",
+  "hostComment": "Сначала: Вышел фильм «Отель „Гранд Будапешт“» (2014). Через 6 г.: Andro и JONY — «Мадам» (2020)."
+ },
+ {
+  "id": "294",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "ANNA ASTI — «Феникс»",
+   "year": 2022,
+   "qrUrl": "https://open.spotify.com/track/5cFZNFr6cEYpUFn4N8BmZf",
+   "qrType": "spotify_track",
+   "songId": "ru-696"
+  },
+  "b": {
+   "kind": "event",
+   "text": "На аукционе Christie's продали портрет Эдмона де Белами, созданный с помощью ИИ",
+   "year": 2018
+  },
+  "theme": "Искусство",
+  "section": "final",
+  "hostComment": "Сначала: На аукционе Christie's продали портрет Эдмона де Белами, созданный с помощью ИИ (2018). Через 4 г.: ANNA ASTI — «Феникс» (2022)."
+ },
+ {
+  "id": "295",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Юлианна Караулова — «Внеорбитная»",
+   "year": 2016,
+   "qrUrl": "https://open.spotify.com/search/%D0%AE%D0%BB%D0%B8%D0%B0%D0%BD%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%B0%D1%83%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%92%D0%BD%D0%B5%D0%BE%D1%80%D0%B1%D0%B8%D1%82%D0%BD%D0%B0%D1%8F",
+   "qrType": "spotify_search",
+   "songId": "ru-639"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Появился Snapchat",
+   "year": 2011
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Появился Snapchat (2011). Через 5 г.: Юлианна Караулова — «Внеорбитная» (2016)."
+ },
+ {
+  "id": "296",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Cream Soda — «Комета»",
+   "year": 2019,
+   "qrUrl": "https://open.spotify.com/search/Cream%20Soda%20%D0%9A%D0%BE%D0%BC%D0%B5%D1%82%D0%B0",
+   "qrType": "spotify_search",
+   "songId": "ru-619"
+  },
+  "b": {
+   "kind": "event",
+   "text": "ChatGPT стал общедоступным",
+   "year": 2022
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Cream Soda — «Комета» (2019). Через 3 г.: ChatGPT стал общедоступным (2022)."
+ },
+ {
+  "id": "297",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Ваня Дмитриенко и Аня Пересильд — «Силуэт»",
+   "year": 2025,
+   "qrUrl": "https://open.spotify.com/search/%D0%92%D0%B0%D0%BD%D1%8F%20%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE%20%D0%B8%20%D0%90%D0%BD%D1%8F%20%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D1%8C%D0%B4%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82",
+   "qrType": "spotify_search",
+   "songId": "ru-557"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Начались продажи складного смартфона Samsung Galaxy Fold",
+   "year": 2019
+  },
+  "theme": "Технологии",
+  "section": "final",
+  "hostComment": "Сначала: Начались продажи складного смартфона Samsung Galaxy Fold (2019). Через 6 г.: Ваня Дмитриенко и Аня Пересильд — «Силуэт» (2025)."
+ },
+ {
+  "id": "298",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Miyagi & Эндшпиль — «Круговорот»",
+   "year": 2024,
+   "qrUrl": "https://open.spotify.com/track/3a5TMs2f4X05wQOPuXNcrh",
+   "qrType": "spotify_track",
+   "songId": "ru-690"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Открылся музей Лувр Абу-Даби",
+   "year": 2017
+  },
+  "theme": "Искусство",
+  "section": "final",
+  "hostComment": "Сначала: Открылся музей Лувр Абу-Даби (2017). Через 7 г.: Miyagi & Эндшпиль — «Круговорот» (2024)."
+ },
+ {
+  "id": "299",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "Miyagi & Andy Panda — «Kosandra»",
+   "year": 2020,
+   "qrUrl": "https://open.spotify.com/track/4CeBKWWLXMrQMFsP0Q0K3V",
+   "qrType": "spotify_track",
+   "songId": "ru-682"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Вышла игра «Хогвартс. Наследие»",
+   "year": 2023
+  },
+  "theme": "Игры",
+  "section": "final",
+  "hostComment": "Сначала: Miyagi & Andy Panda — «Kosandra» (2020). Через 3 г.: Вышла игра «Хогвартс. Наследие» (2023)."
+ },
+ {
+  "id": "300",
+  "format": "song_event",
+  "a": {
+   "kind": "song",
+   "text": "DJ Antoine, Тимати и Kalenna — «Welcome to St. Tropez»",
+   "year": 2011,
+   "qrUrl": "https://open.spotify.com/search/DJ%20Antoine%2C%20%D0%A2%D0%B8%D0%BC%D0%B0%D1%82%D0%B8%20%D0%B8%20Kalenna%20Welcome%20to%20St.%20Tropez",
+   "qrType": "spotify_search",
+   "songId": "ru-667"
+  },
+  "b": {
+   "kind": "event",
+   "text": "Россия получила право провести чемпионат мира по футболу 2018",
+   "year": 2010
+  },
+  "theme": "Спорт",
+  "section": "final",
+  "hostComment": "Сначала: Россия получила право провести чемпионат мира по футболу 2018 (2010). Через 1 г.: DJ Antoine, Тимати и Kalenna — «Welcome to St. Tropez» (2011)."
+ }
+]

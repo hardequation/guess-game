@@ -1,0 +1,3242 @@
+[
+ {
+  "id": "K001",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Добрый вечер! Сегодня узнаем, кто здесь меломан, а кто просто громко подпевает.",
+  "audio": "voice/K001.mp3",
+  "reference": null
+ },
+ {
+  "id": "K002",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Начинаем! Телефоны в руки, совесть — в карман.",
+  "audio": "voice/K002.mp3",
+  "reference": null
+ },
+ {
+  "id": "K003",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Правила простые: угадываете — молодцы. Не угадываете — я комментирую.",
+  "audio": "voice/K003.mp3",
+  "reference": null
+ },
+ {
+  "id": "K004",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Добро пожаловать в студию, где «я точно помню» не считается ответом.",
+  "audio": "voice/K004.mp3",
+  "reference": null
+ },
+ {
+  "id": "K005",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Сегодня в эфире: музыка, история и ваши нервы. Поехали!",
+  "audio": "voice/K005.mp3",
+  "reference": null
+ },
+ {
+  "id": "K006",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Команды готовы, ведущий заряжен, соседи предупреждены. Начинаем!",
+  "audio": "voice/K006.mp3",
+  "reference": null
+ },
+ {
+  "id": "K007",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Риск! Сейчас станет весело. Или больно. Скорее больно.",
+  "audio": "voice/K007.mp3",
+  "reference": null
+ },
+ {
+  "id": "K008",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Ставки удваиваются. Нервы — тоже.",
+  "audio": "voice/K008.mp3",
+  "reference": null
+ },
+ {
+  "id": "K009",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Модификатор! Кто-то сегодня проснётся знаменитым. Или нет.",
+  "audio": "voice/K009.mp3",
+  "reference": null
+ },
+ {
+  "id": "K010",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "На кону больше обычного. Дышим ровно, улыбаемся в камеру.",
+  "audio": "voice/K010.mp3",
+  "reference": null
+ },
+ {
+  "id": "K011",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Ход с подвохом. Как квитанция за ЖКХ, только веселее.",
+  "audio": "voice/K011.mp3",
+  "reference": null
+ },
+ {
+  "id": "K012",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Удача любит смелых. Остальных она просто любит меньше.",
+  "audio": "voice/K012.mp3",
+  "reference": null
+ },
+ {
+  "id": "K013",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "{команда}, точный год! Вы что, там были? Признавайтесь.",
+  "audio": "voice/K013.mp3",
+  "reference": null
+ },
+ {
+  "id": "K014",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "В яблочко. Википедия нервно курит в сторонке.",
+  "audio": "voice/K014.mp3",
+  "reference": null
+ },
+ {
+  "id": "K015",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Год в год. Я начинаю вас бояться.",
+  "audio": "voice/K015.mp3",
+  "reference": null
+ },
+ {
+  "id": "K016",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точно! Совпадение? Не думаю.",
+  "audio": "voice/K016.mp3",
+  "reference": null
+ },
+ {
+  "id": "K017",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Машину времени сдайте после игры на ресепшен.",
+  "audio": "voice/K017.mp3",
+  "reference": null
+ },
+ {
+  "id": "K018",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Год угадан до цифры. Остальные, записывайте: это была база.",
+  "audio": "voice/K018.mp3",
+  "reference": null
+ },
+ {
+  "id": "K019",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Плюс десять за память. Хотя подозреваю, что за возраст.",
+  "audio": "voice/K019.mp3",
+  "reference": null
+ },
+ {
+  "id": "K020",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Попадание! Аплодисменты, пожалуйста, — самим им хлопать неловко.",
+  "audio": "voice/K020.mp3",
+  "reference": null
+ },
+ {
+  "id": "K021",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Вот это я понимаю — эрудиция, а не вот это всё.",
+  "audio": "voice/K021.mp3",
+  "reference": null
+ },
+ {
+  "id": "K022",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Место верное, год мимо. Ну хоть в ленту попали — уже праздник.",
+  "audio": "voice/K022.mp3",
+  "reference": null
+ },
+ {
+  "id": "K023",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Засчитано. Скромненько, но со вкусом.",
+  "audio": "voice/K023.mp3",
+  "reference": null
+ },
+ {
+  "id": "K024",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Карточка ваша. Остальное — как всегда: где-то рядом.",
+  "audio": "voice/K024.mp3",
+  "reference": null
+ },
+ {
+  "id": "K025",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Верно! Хотя по лицам видно, что наугад.",
+  "audio": "voice/K025.mp3",
+  "reference": null
+ },
+ {
+  "id": "K026",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Десять очков. Не густо, но и не пусто.",
+  "audio": "voice/K026.mp3",
+  "reference": null
+ },
+ {
+  "id": "K027",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "В слот попали. Не в год, не в исполнителя, но в слот. Растём.",
+  "audio": "voice/K027.mp3",
+  "reference": null
+ },
+ {
+  "id": "K028",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Блестяще? Нет. Засчитано? Да.",
+  "audio": "voice/K028.mp3",
+  "reference": null
+ },
+ {
+  "id": "K029",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Правильно. Главное теперь — сделать вид, что так и задумывали.",
+  "audio": "voice/K029.mp3",
+  "reference": null
+ },
+ {
+  "id": "K030",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Карточка сгорает. Как и ваша репутация знатоков.",
+  "audio": "voice/K030.mp3",
+  "reference": null
+ },
+ {
+  "id": "K031",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Это фиаско, братан.",
+  "audio": "voice/K031.mp3",
+  "reference": null
+ },
+ {
+  "id": "K032",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Вы художник, вы так видите. Лента видит иначе.",
+  "audio": "voice/K032.mp3",
+  "reference": null
+ },
+ {
+  "id": "K033",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ноль. Красивый, круглый, ваш.",
+  "audio": "voice/K033.mp3",
+  "reference": null
+ },
+ {
+  "id": "K034",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо кассы. Но смело. Очень смело.",
+  "audio": "voice/K034.mp3",
+  "reference": null
+ },
+ {
+  "id": "K035",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ошибка. Остальные команды благодарят вас за спонсорство.",
+  "audio": "voice/K035.mp3",
+  "reference": null
+ },
+ {
+  "id": "K036",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно! Карл, этот год был совсем в другом месте!",
+  "audio": "voice/K036.mp3",
+  "reference": null
+ },
+ {
+  "id": "K037",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ой, всё. Карточка улетела в утиль.",
+  "audio": "voice/K037.mp3",
+  "reference": null
+ },
+ {
+  "id": "K038",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ответ неверный, но держались уверенно. Это тоже талант.",
+  "audio": "voice/K038.mp3",
+  "reference": null
+ },
+ {
+  "id": "K039",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Вы — самое слабое звено этого хода. Прощайте, десять очков!",
+  "audio": "voice/K039.mp3",
+  "reference": null
+ },
+ {
+  "id": "K040",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов в точку! Карточка меняет прописку.",
+  "audio": "voice/K040.mp3",
+  "reference": null
+ },
+ {
+  "id": "K041",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "{команда} отобрали карточку. Без шума и пыли.",
+  "audio": "voice/K041.mp3",
+  "reference": null
+ },
+ {
+  "id": "K042",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вот это перехват! Футбольные комментаторы завидуют молча.",
+  "audio": "voice/K042.mp3",
+  "reference": null
+ },
+ {
+  "id": "K043",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Красная кнопка сработала. Отвечающие, держитесь: сочувствуем, но очки не вернём.",
+  "audio": "voice/K043.mp3",
+  "reference": null
+ },
+ {
+  "id": "K044",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Чужой ответ — отличный повод для собственного триумфа.",
+  "audio": "voice/K044.mp3",
+  "reference": null
+ },
+ {
+  "id": "K045",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов выигран. Ловкость рук — и никакого мошенничества.",
+  "audio": "voice/K045.mp3",
+  "reference": null
+ },
+ {
+  "id": "K046",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "У вас год точнее. Отвечающие, это называется «внимательность», запишите.",
+  "audio": "voice/K046.mp3",
+  "reference": null
+ },
+ {
+  "id": "K047",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Сидели тихо, а потом как нажали! Уважаю.",
+  "audio": "voice/K047.mp3",
+  "reference": null
+ },
+ {
+  "id": "K048",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов бросили — вызов прилетел обратно. Минус на кону, господа.",
+  "audio": "voice/K048.mp3",
+  "reference": null
+ },
+ {
+  "id": "K049",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Хотели как лучше, а получилось как в прошлый раз.",
+  "audio": "voice/K049.mp3",
+  "reference": null
+ },
+ {
+  "id": "K050",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "{команда}, это был смелый ход. Глупый, но смелый.",
+  "audio": "voice/K050.mp3",
+  "reference": null
+ },
+ {
+  "id": "K051",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов не прошёл. Давай, до свидания!",
+  "audio": "voice/K051.mp3",
+  "reference": null
+ },
+ {
+  "id": "K052",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Самоуверенность — второе счастье. Первое — знать год. Минус.",
+  "audio": "voice/K052.mp3",
+  "reference": null
+ },
+ {
+  "id": "K053",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "В следующий раз жмите кнопку головой, а не азартом.",
+  "audio": "voice/K053.mp3",
+  "reference": null
+ },
+ {
+  "id": "K054",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Перепроверили? Нет? Вот и мы так думаем. Штраф.",
+  "audio": "voice/K054.mp3",
+  "reference": null
+ },
+ {
+  "id": "K055",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Красная кнопка — не кнопка «бабло». Минус.",
+  "audio": "voice/K055.mp3",
+  "reference": null
+ },
+ {
+  "id": "K056",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Смена лидера! {команда} выходят вперёд. Бывший лидер, как ощущения?",
+  "audio": "voice/K056.mp3",
+  "reference": null
+ },
+ {
+  "id": "K057",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Корона переехала. Без предупреждения и без коробок.",
+  "audio": "voice/K057.mp3",
+  "reference": null
+ },
+ {
+  "id": "K058",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "{команда} — новые лидеры. Не расслабляйтесь: я видел, что бывает с лидерами.",
+  "audio": "voice/K058.mp3",
+  "reference": null
+ },
+ {
+  "id": "K059",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Обгон! Кто-то только что перестал быть самым умным в комнате.",
+  "audio": "voice/K059.mp3",
+  "reference": null
+ },
+ {
+  "id": "K060",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Вершина таблицы сменила хозяина. Аренда, конечно, краткосрочная.",
+  "audio": "voice/K060.mp3",
+  "reference": null
+ },
+ {
+  "id": "K061",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Ну всё, пацаны, расклад поменялся.",
+  "audio": "voice/K061.mp3",
+  "reference": null
+ },
+ {
+  "id": "K062",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "На первом месте {команда}. Ничего не понял, но очень интересно.",
+  "audio": "voice/K062.mp3",
+  "reference": null
+ },
+ {
+  "id": "K063",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Новый лидер! Аплодисменты — и немного злорадства от остальных.",
+  "audio": "voice/K063.mp3",
+  "reference": null
+ },
+ {
+  "id": "K064",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Три из трёх! Ракета, а не человек.",
+  "audio": "voice/K064.mp3",
+  "reference": null
+ },
+ {
+  "id": "K065",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Тридцать очков. Остальные, учитесь. Или хотя бы делайте вид.",
+  "audio": "voice/K065.mp3",
+  "reference": null
+ },
+ {
+  "id": "K066",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Чисто! Кто-то тут явно смотрел меньше сериалов и больше читал.",
+  "audio": "voice/K066.mp3",
+  "reference": null
+ },
+ {
+  "id": "K067",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Все три в точку. Мозг работает в режиме турбо.",
+  "audio": "voice/K067.mp3",
+  "reference": null
+ },
+ {
+  "id": "K068",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Три из трёх. Я бы поаплодировал, но у меня микрофон в руке.",
+  "audio": "voice/K068.mp3",
+  "reference": null
+ },
+ {
+  "id": "K069",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Идеально. Даже придраться не к чему, а я очень старался.",
+  "audio": "voice/K069.mp3",
+  "reference": null
+ },
+ {
+  "id": "K070",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Это была база. Тридцать очков в копилку.",
+  "audio": "voice/K070.mp3",
+  "reference": null
+ },
+ {
+  "id": "K071",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Почти! Но «почти» у нас — это ноль.",
+  "audio": "voice/K071.mp3",
+  "reference": null
+ },
+ {
+  "id": "K072",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Два из трёх — как прийти на свидание без цветов: старался, но нет.",
+  "audio": "voice/K072.mp3",
+  "reference": null
+ },
+ {
+  "id": "K073",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Время вышло, очки не пришли.",
+  "audio": "voice/K073.mp3",
+  "reference": null
+ },
+ {
+  "id": "K074",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Блиц провален. Бывает с лучшими. С вами — тоже.",
+  "audio": "voice/K074.mp3",
+  "reference": null
+ },
+ {
+  "id": "K075",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Ноль. Остальные радуются шёпотом, я всё вижу.",
+  "audio": "voice/K075.mp3",
+  "reference": null
+ },
+ {
+  "id": "K076",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Блиц — не ваш жанр. Ваш жанр — драма.",
+  "audio": "voice/K076.mp3",
+  "reference": null
+ },
+ {
+  "id": "K077",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Не все герои носят плащи. Некоторые просто не знают год.",
+  "audio": "voice/K077.mp3",
+  "reference": null
+ },
+ {
+  "id": "K078",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Пропуск хода. Отдохните, вы заслужили. Наверное.",
+  "audio": "voice/K078.mp3",
+  "reference": null
+ },
+ {
+  "id": "K079",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Ход пропущен. Иногда лучший ответ — никакого ответа.",
+  "audio": "voice/K079.mp3",
+  "reference": null
+ },
+ {
+  "id": "K080",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Вы пропускаете ход. Подумайте пока о своём поведении.",
+  "audio": "voice/K080.mp3",
+  "reference": null
+ },
+ {
+  "id": "K081",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Пропуск! Отличная возможность послушать, как играют другие.",
+  "audio": "voice/K081.mp3",
+  "reference": null
+ },
+ {
+  "id": "K082",
+  "key": "winner",
+  "mode": "classic",
+  "text": "И победитель — {команда}! Остальные были прекрасны. Местами.",
+  "audio": "voice/K082.mp3",
+  "reference": null
+ },
+ {
+  "id": "K083",
+  "key": "winner",
+  "mode": "classic",
+  "text": "{команда} забирают кубок. Проигравшие, не грустите: зато вы весело ошибались.",
+  "audio": "voice/K083.mp3",
+  "reference": null
+ },
+ {
+  "id": "K084",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Победа! Можно звонить маме и выкладывать сторис.",
+  "audio": "voice/K084.mp3",
+  "reference": null
+ },
+ {
+  "id": "K085",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Чемпионы вечера — {команда}. Остальным — утешительные аплодисменты.",
+  "audio": "voice/K085.mp3",
+  "reference": null
+ },
+ {
+  "id": "K086",
+  "key": "winner",
+  "mode": "classic",
+  "text": "{команда} — самое сильное звено. Остальные… прощайте!",
+  "audio": "voice/K086.mp3",
+  "reference": null
+ },
+ {
+  "id": "K087",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Игра окончена. Кто-то победил, а кто-то просто хорошо провёл время. Угадайте, кто вы.",
+  "audio": "voice/K087.mp3",
+  "reference": null
+ },
+ {
+  "id": "K088",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "«Поехали!» — как говорил Гагарин. Мы скажем то же самое. Поехали!",
+  "audio": "voice/K088.mp3",
+  "reference": "Юрий Гагарин"
+ },
+ {
+  "id": "K089",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Студия готова. Свет! Камера! Мотор! И ваши нервы.",
+  "audio": "voice/K089.mp3",
+  "reference": "кино-клише"
+ },
+ {
+  "id": "K090",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Риск! Кто не рискует, тот не пьёт шампанского.",
+  "audio": "voice/K090.mp3",
+  "reference": "поговорка"
+ },
+ {
+  "id": "K091",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Модификатор! Как в «Поле чудес»: на барабане сектор «Риск».",
+  "audio": "voice/K091.mp3",
+  "reference": "«Поле чудес»"
+ },
+ {
+  "id": "K092",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Элементарно, Ватсон! Год — точно.",
+  "audio": "voice/K092.mp3",
+  "reference": "Шерлок Холмс"
+ },
+ {
+  "id": "K093",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точный год. Я требую продолжения банкета!",
+  "audio": "voice/K093.mp3",
+  "reference": "«Иван Васильевич меняет профессию»"
+ },
+ {
+  "id": "K094",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "В яблочко. Да пребудет с вами сила. И память.",
+  "audio": "voice/K094.mp3",
+  "reference": "«Звёздные войны»"
+ },
+ {
+  "id": "K095",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Год в год. Я в своём познании настолько преисполнился…",
+  "audio": "voice/K095.mp3",
+  "reference": "мем"
+ },
+ {
+  "id": "K096",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точно! Это я удачно зашёл.",
+  "audio": "voice/K096.mp3",
+  "reference": "«Иван Васильевич меняет профессию»"
+ },
+ {
+  "id": "K097",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Карточка ваша. А про год — «я подумаю об этом завтра».",
+  "audio": "voice/K097.mp3",
+  "reference": "«Унесённые ветром»"
+ },
+ {
+  "id": "K098",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Засчитано. Тщательнее надо, ребята, тщательнее.",
+  "audio": "voice/K098.mp3",
+  "reference": "Михаил Жванецкий"
+ },
+ {
+  "id": "K099",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Место верное. Всё идёт по плану. Почти.",
+  "audio": "voice/K099.mp3",
+  "reference": "песня «Всё идёт по плану» (название)"
+ },
+ {
+  "id": "K100",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Шо, опять?",
+  "audio": "voice/K100.mp3",
+  "reference": "«Жил-был пёс»"
+ },
+ {
+  "id": "K101",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Хьюстон, у нас проблемы.",
+  "audio": "voice/K101.mp3",
+  "reference": "«Аполлон-13»"
+ },
+ {
+  "id": "K102",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Птичку жалко.",
+  "audio": "voice/K102.mp3",
+  "reference": "«Кавказская пленница»"
+ },
+ {
+  "id": "K103",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ошибка! Будете в правильном году — милости просим.",
+  "audio": "voice/K103.mp3",
+  "reference": "«Бриллиантовая рука»"
+ },
+ {
+  "id": "K104",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Не угадали. Но это другое.",
+  "audio": "voice/K104.mp3",
+  "reference": "мем"
+ },
+ {
+  "id": "K105",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Детский сад, штаны на лямках.",
+  "audio": "voice/K105.mp3",
+  "reference": "«Мимино»"
+ },
+ {
+  "id": "K106",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ноль. Восток — дело тонкое. Хронология — тоже.",
+  "audio": "voice/K106.mp3",
+  "reference": "«Белое солнце пустыни»"
+ },
+ {
+  "id": "K107",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов выигран! В чём сила? В правде. И в точном годе.",
+  "audio": "voice/K107.mp3",
+  "reference": "«Брат 2»"
+ },
+ {
+  "id": "K108",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Карточка уходит к вызвавшим. Отвечающие, скажите ей: «Я вернусь».",
+  "audio": "voice/K108.mp3",
+  "reference": "«Терминатор»"
+ },
+ {
+  "id": "K109",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов в точку. Огласите весь список, пожалуйста, — кто ещё сомневался?",
+  "audio": "voice/K109.mp3",
+  "reference": "«Операция „Ы“»"
+ },
+ {
+  "id": "K110",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов не прошёл. Ты не пройдёшь!",
+  "audio": "voice/K110.mp3",
+  "reference": "«Властелин колец»"
+ },
+ {
+  "id": "K111",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Штраф. Надо, Федя, надо.",
+  "audio": "voice/K111.mp3",
+  "reference": "«Операция „Ы“»"
+ },
+ {
+  "id": "K112",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Минус. Красота — страшная сила, а самоуверенность — штрафная.",
+  "audio": "voice/K112.mp3",
+  "reference": "«Весна»"
+ },
+ {
+  "id": "K113",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов отклонён. Ну, погоди!",
+  "audio": "voice/K113.mp3",
+  "reference": "«Ну, погоди!»"
+ },
+ {
+  "id": "K114",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Новый лидер! Ветер перемен, не иначе.",
+  "audio": "voice/K114.mp3",
+  "reference": "Scorpions — «Wind of Change» (название)"
+ },
+ {
+  "id": "K115",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Смена лидера. Бывший лидер, зима близко.",
+  "audio": "voice/K115.mp3",
+  "reference": "«Игра престолов»"
+ },
+ {
+  "id": "K116",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Обгон! Ах, какая команда!",
+  "audio": "voice/K116.mp3",
+  "reference": "песня «Ах, какая женщина» (название)"
+ },
+ {
+  "id": "K117",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Новый лидер. Остальные хором: «Позови меня с собой!»",
+  "audio": "voice/K117.mp3",
+  "reference": "песня «Позови меня с собой» (название)"
+ },
+ {
+  "id": "K118",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Три из трёх! Вечно молодой, вечно умный.",
+  "audio": "voice/K118.mp3",
+  "reference": "песня «Вечно молодой» (название)"
+ },
+ {
+  "id": "K119",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Тридцать очков. Миллион алых роз этому игроку!",
+  "audio": "voice/K119.mp3",
+  "reference": "песня «Миллион алых роз» (название)"
+ },
+ {
+  "id": "K120",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Блиц пройден. Это классика, это знать надо.",
+  "audio": "voice/K120.mp3",
+  "reference": "мем"
+ },
+ {
+  "id": "K121",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Блиц провален. Ждун одобряет: вы тоже ждали, что ответ всплывёт сам.",
+  "audio": "voice/K121.mp3",
+  "reference": "мем «Ждун»"
+ },
+ {
+  "id": "K122",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Ноль. А где же ваша «Звезда по имени Солнце»?",
+  "audio": "voice/K122.mp3",
+  "reference": "песня «Звезда по имени Солнце» (название)"
+ },
+ {
+  "id": "K123",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Пропуск хода. Сидим тихо: «Тишина должна быть в библиотеке!»",
+  "audio": "voice/K123.mp3",
+  "reference": "«Москва слезам не верит»"
+ },
+ {
+  "id": "K124",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Победа! А всем остальным — «Мы желаем счастья вам».",
+  "audio": "voice/K124.mp3",
+  "reference": "песня «Мы желаем счастья вам» (название)"
+ },
+ {
+  "id": "K125",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Чемпионы определены. Шампанское по утрам — сегодня только для победителей!",
+  "audio": "voice/K125.mp3",
+  "reference": "«Бриллиантовая рука»"
+ },
+ {
+  "id": "K126",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Игра окончена. Счастливые часов не наблюдают, а проигравшие считают очки.",
+  "audio": "voice/K126.mp3",
+  "reference": "Грибоедов, «Горе от ума»"
+ },
+ {
+  "id": "K127",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Добрый вечер, дорогие знатоки. И те, кто пришёл за компанию.",
+  "audio": "voice/K127.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K128",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Напоминаю: гуглить нельзя. Да, я вижу, кто уже достал телефон.",
+  "audio": "voice/K128.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K129",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Сегодня кто-то уйдёт победителем, а кто-то — с ценным жизненным опытом.",
+  "audio": "voice/K129.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K130",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Удвоение! Теперь ошибаться в два раза обиднее.",
+  "audio": "voice/K130.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K131",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Модификатор. Самое время вспомнить, что вы всё-таки умные. Хотя бы попробовать.",
+  "audio": "voice/K131.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K132",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "На кону больше. Лица посерьёзнели — уже прогресс.",
+  "audio": "voice/K132.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K133",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точный год. Даже обидно: я подготовил шутку про ошибку.",
+  "audio": "voice/K133.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K134",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Угадали год. Наконец-то от вас какая-то польза.",
+  "audio": "voice/K134.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K135",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "В точку. Не зазнавайтесь: даже сломанные часы дважды в сутки показывают точное время.",
+  "audio": "voice/K135.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K136",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точно! Признайтесь, это вы на выпускном под неё танцевали?",
+  "audio": "voice/K136.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K137",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Верно. Без блеска, без огонька, но верно. Как бухгалтерский отчёт.",
+  "audio": "voice/K137.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K138",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Место угадали, год — нет. Это называется «я где-то это слышал».",
+  "audio": "voice/K138.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K139",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Засчитано. Вашу уверенность бы — да в точный год.",
+  "audio": "voice/K139.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K140",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Правильно, но без деталей. Как ответ мужа на вопрос «как я выгляжу?».",
+  "audio": "voice/K140.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K141",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Знаете, в чём ваша сила? Я тоже пока не понял.",
+  "audio": "voice/K141.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K142",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Если бы ошибки давали очки, вы бы уже победили.",
+  "audio": "voice/K142.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K143",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ошибка. Карточка ушла, достоинство пока держится.",
+  "audio": "voice/K143.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K144",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Попробуйте в следующий раз хотя бы угадать век.",
+  "audio": "voice/K144.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K145",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Не угадали. Но как уверенно не угадали!",
+  "audio": "voice/K145.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K146",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Видимо, в тот год вы были очень заняты.",
+  "audio": "voice/K146.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K147",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ошибка. Я бы подсказал, но вы бы всё равно не послушали.",
+  "audio": "voice/K147.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K148",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Ваша лента смотрит на вас с укором.",
+  "audio": "voice/K148.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K149",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов выигран. Отвечающие, вас только что вежливо поправили. При всех.",
+  "audio": "voice/K149.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K150",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Красная кнопка — и справедливость восторжествовала. Наконец-то хоть где-то.",
+  "audio": "voice/K150.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K151",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Отобрали карточку на глазах у владельцев. Красиво, нагло, по правилам.",
+  "audio": "voice/K151.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K152",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов принят и выигран. Отвечающие, это был ваш шанс промолчать.",
+  "audio": "voice/K152.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K153",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов провален. Нажать кнопку — это ещё не значит знать ответ.",
+  "audio": "voice/K153.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K154",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Минус. Хотели забрать чужое, потеряли своё. Классика.",
+  "audio": "voice/K154.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K155",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Штраф. В следующий раз считайте до десяти, прежде чем жать.",
+  "audio": "voice/K155.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K156",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов не удался. Отвечающие сейчас очень стараются не улыбаться.",
+  "audio": "voice/K156.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K157",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Смело, громко, мимо. Минус на кону.",
+  "audio": "voice/K157.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K158",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Новый лидер. Старый лидер делает вид, что так и было задумано.",
+  "audio": "voice/K158.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K159",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Обгон! Первое место — как такси ночью: ненадолго и дорого.",
+  "audio": "voice/K159.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K160",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Лидер сменился. Бывшие лидеры, помните: падать — тоже искусство.",
+  "audio": "voice/K160.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K161",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Три из трёх. Остальные, вот так выглядит подготовка.",
+  "audio": "voice/K161.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K162",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Чисто. Даже подозрительно чисто. Телефон под столом проверим потом.",
+  "audio": "voice/K162.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K163",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Блиц провален. Минута — это много, когда ничего не знаешь.",
+  "audio": "voice/K163.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K164",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Ноль. Шестьдесят секунд славы прошли незаметно.",
+  "audio": "voice/K164.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K165",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Не вышло. Команда смотрит на своего игрока очень внимательно.",
+  "audio": "voice/K165.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K166",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Пропуск. Честно говоря, для вас это не самый плохой исход.",
+  "audio": "voice/K166.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K167",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Вы пропускаете ход. Остальные выдохнули: одним конкурентом меньше. Ненадолго.",
+  "audio": "voice/K167.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K168",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Победа! Остальным напоминаю: главное не победа, а… нет, всё-таки победа.",
+  "audio": "voice/K168.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K169",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Победители определены. Проигравшие, вы были отличным фоном.",
+  "audio": "voice/K169.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K170",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Игра окончена. Реванш можно потребовать. Получить — не обещаю.",
+  "audio": "voice/K170.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K171",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Правила простые. Даже для вас.",
+  "audio": "voice/K171.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K172",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Добрый вечер! Судя по лицам, кто-то пришёл побеждать, а кто-то — поесть.",
+  "audio": "voice/K172.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K173",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Сегодня у нас интеллектуальная игра. Ну, для кого как.",
+  "audio": "voice/K173.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K174",
+  "key": "game_start",
+  "mode": "classic",
+  "text": "Начинаем. Шансы у всех равные. Почти у всех.",
+  "audio": "voice/K174.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K175",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Модификатор! Ставки выше, а знаний, боюсь, столько же.",
+  "audio": "voice/K175.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K176",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Удвоение. Хорошая новость: можно удвоить очки. Плохая: вы — это вы.",
+  "audio": "voice/K176.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K177",
+  "key": "modifier",
+  "mode": "classic",
+  "text": "Риск! Самое время сделать умное лицо. Оно вам пригодится.",
+  "audio": "voice/K177.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K178",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точный год. Запишем в историю: этот день наступил.",
+  "audio": "voice/K178.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K179",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Угадали! Не смотрите так удивлённо — мы тоже в шоке.",
+  "audio": "voice/K179.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K180",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "В точку. Даже я не ожидал. А я тут видел всякое.",
+  "audio": "voice/K180.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K181",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Точный год! Где вы прятали эти знания весь вечер?",
+  "audio": "voice/K181.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K182",
+  "key": "exact_year",
+  "mode": "classic",
+  "text": "Год в год. Можно я это на видео запишу? Для доказательства.",
+  "audio": "voice/K182.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K183",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Верно. Как говорится, на троечку, но с плюсом.",
+  "audio": "voice/K183.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K184",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Место угадали. Остальное оставили нам на воображение.",
+  "audio": "voice/K184.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K185",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Засчитано. Без фанатизма, но засчитано.",
+  "audio": "voice/K185.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K186",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Правильно. Медленно, мучительно, но правильно.",
+  "audio": "voice/K186.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K187",
+  "key": "correct_plain",
+  "mode": "classic",
+  "text": "Попали. Года не знаем, исполнителя не знаем, но в ленту — пожалуйста.",
+  "audio": "voice/K187.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K188",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Но вы так красиво ошиблись, что я почти поверил.",
+  "audio": "voice/K188.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K189",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Скажите честно, вы вообще эту песню слышали?",
+  "audio": "voice/K189.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K190",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ошибка. Карточка просила передать: «Не звоните мне больше».",
+  "audio": "voice/K190.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K191",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Если что, это была не викторина на удачу. Хотя для вас — да.",
+  "audio": "voice/K191.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K192",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ноль. Стабильность — признак мастерства.",
+  "audio": "voice/K192.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K193",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Ничего, зато вы украшаете эту игру. Своим присутствием.",
+  "audio": "voice/K193.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K194",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Не угадали. Ну хоть время потратили с пользой — для соперников.",
+  "audio": "voice/K194.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K195",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Ошибка. Ваша команда посмотрела на вас так, что даже мне неловко.",
+  "audio": "voice/K195.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K196",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Мимо. Как говорится, опыт — это то, что получаешь, когда не получаешь очки.",
+  "audio": "voice/K196.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K197",
+  "key": "miss",
+  "mode": "classic",
+  "text": "Неверно. Вы точно были на этой планете в те годы?",
+  "audio": "voice/K197.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K198",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов выигран. Отвечающие, вас обыграли на вашем же ходу. Это надо уметь.",
+  "audio": "voice/K198.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K199",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Перехват! Карточку увели прямо из-под носа. Нос, кстати, в шоке.",
+  "audio": "voice/K199.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K200",
+  "key": "challenge_won",
+  "mode": "classic",
+  "text": "Вызов удался. Сидели, молчали, а потом — бац, и умнее всех.",
+  "audio": "voice/K200.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K201",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Минус. Сомневаться в других полезно, в себе — тоже.",
+  "audio": "voice/K201.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K202",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов провален. Красная кнопка нажата, репутация — тоже.",
+  "audio": "voice/K202.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K203",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Штраф. Это был вызов? Это была явка с повинной.",
+  "audio": "voice/K203.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K204",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Вызов отклонён. Отвечающие, можете выдохнуть. Вызвавшие — не можете.",
+  "audio": "voice/K204.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K205",
+  "key": "challenge_lost",
+  "mode": "classic",
+  "text": "Минус на кону. Азарт — плохой советчик. Особенно ваш.",
+  "audio": "voice/K205.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K206",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Смена лидера! Бывшие лидеры, ваше время вышло. Его и не было много.",
+  "audio": "voice/K206.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K207",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Новый лидер. Не привыкайте — тут никто надолго не задерживается.",
+  "audio": "voice/K207.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K208",
+  "key": "lead_change",
+  "mode": "classic",
+  "text": "Обгон! Как говорится, не всё коту масленица. Особенно бывшему лидеру.",
+  "audio": "voice/K208.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K209",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Три из трёх. Признайтесь, вы готовились? Это нечестно, но красиво.",
+  "audio": "voice/K209.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K210",
+  "key": "blitz_win",
+  "mode": "classic",
+  "text": "Блиц закрыт. Остальным предлагаю аплодировать и завидовать одновременно.",
+  "audio": "voice/K210.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K211",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Блиц провален. Шестьдесят секунд, три вопроса и ни одного шанса.",
+  "audio": "voice/K211.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K212",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Ноль. Команда, можете не делать вид, что вы с ним не знакомы.",
+  "audio": "voice/K212.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K213",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Не вышло. Это был Блиц или медитация?",
+  "audio": "voice/K213.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K214",
+  "key": "blitz_fail",
+  "mode": "classic",
+  "text": "Почти угадали. Почти — это как почти выиграть в лотерею.",
+  "audio": "voice/K214.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K215",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Пропуск хода. Не переживайте, никто не заметил разницы.",
+  "audio": "voice/K215.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K216",
+  "key": "skip_turn",
+  "mode": "classic",
+  "text": "Ход пропущен. Зато сегодня вы точно не ошибётесь.",
+  "audio": "voice/K216.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K217",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Победа! Остальные, не расстраивайтесь: кто-то же должен был проиграть. И это вы.",
+  "audio": "voice/K217.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K218",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Чемпионы определены. Проигравшим — почётное звание «участник».",
+  "audio": "voice/K218.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K219",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Финал! Победителям — слава, остальным — повод потренироваться до следующего раза.",
+  "audio": "voice/K219.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "K220",
+  "key": "winner",
+  "mode": "classic",
+  "text": "Игра окончена. Победители, не задирайте нос. Проигравшие — поднимите.",
+  "audio": "voice/K220.mp3",
+  "reference": "колкая"
+ },
+ {
+  "id": "X001",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Добрый вечер, взрослые люди! Дети спят, соседи терпят, а вы сейчас опозоритесь.",
+  "audio": "voice/X001.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X002",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Начинаем! Кто пришёл трезвым — у вас преимущество. Ненадолго.",
+  "audio": "voice/X002.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X003",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Правила простые: кто ошибается — пьёт. Шучу. Но вы подумайте.",
+  "audio": "voice/X003.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X004",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Сегодня узнаем, чья память пережила девяностые, а чья — нет.",
+  "audio": "voice/X004.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X005",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Добро пожаловать! Тут как на свидании: все делают вид, что умнее, чем есть.",
+  "audio": "voice/X005.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X006",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "Риск! Как написать бывшей в два ночи: смело, глупо и с последствиями.",
+  "audio": "voice/X006.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X007",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "Удвоение. Ставки растут, как ваш живот после праздников.",
+  "audio": "voice/X007.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X008",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "Модификатор! Сейчас кто-то вспотеет. И это будет не от танцев.",
+  "audio": "voice/X008.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X009",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "На кону больше. Трезвейте, пока не поздно.",
+  "audio": "voice/X009.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X010",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Точный год! Вы под эту песню, что ли, первый раз целовались? За гаражами?",
+  "audio": "voice/X010.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X011",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "В точку. Похоже, этот год вы помните лучше, чем вчерашний вечер.",
+  "audio": "voice/X011.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X012",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Год в год! Возраст — не порок. Иногда это преимущество.",
+  "audio": "voice/X012.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X013",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Точно! Признайтесь, вы тогда были на той дискотеке и вас оттуда выводили.",
+  "audio": "voice/X013.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X014",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Угадали год. Мозг ещё работает — несмотря на всё, что вы с ним делали.",
+  "audio": "voice/X014.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X015",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Место угадали, год — нет. Как с бывшими: помните, что было, но не помните когда.",
+  "audio": "voice/X015.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X016",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Засчитано. Не оргазм, но приятно.",
+  "audio": "voice/X016.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X017",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Верно. Вяло, без огонька, но верно. Как брак на пятнадцатом году.",
+  "audio": "voice/X017.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X018",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Десять очков. Как зарплата: вроде есть, а радости никакой.",
+  "audio": "voice/X018.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X019",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Попали в ленту. Остальное, видимо, пропили вместе с памятью.",
+  "audio": "voice/X019.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X020",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Вы этот год проспали? Или пробухали?",
+  "audio": "voice/X020.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X021",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Неверно. Это было так же уверенно и так же мимо, как ваш последний подкат.",
+  "audio": "voice/X021.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X022",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Ошибка! Ваша память — как дешёвый презерватив: в самый нужный момент подвела.",
+  "audio": "voice/X022.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X023",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Я видел пьяных, которые попадали точнее. Сегодня, кстати.",
+  "audio": "voice/X023.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X024",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Неверно. Ваша команда сейчас мысленно ищет вам замену.",
+  "audio": "voice/X024.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X025",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Ноль. Так держать, вы задаёте этой игре очень низкую планку.",
+  "audio": "voice/X025.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X026",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Если бы глупость светилась, вас было бы видно из космоса.",
+  "audio": "voice/X026.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X027",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Не угадали. Не переживайте, вы хороши в чём-то другом. Наверное.",
+  "audio": "voice/X027.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X028",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Ошибка. Карточка ушла к тому, кто её достоин. То есть никуда.",
+  "audio": "voice/X028.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X029",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Неверно. С такой хронологией вам только мемуары писать — фантастические.",
+  "audio": "voice/X029.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X030",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Даже гадалка на рынке берёт деньги за более точные ответы.",
+  "audio": "voice/X030.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X031",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Вызов выигран! Отвечающих только что публично отшлёпали. Фактами.",
+  "audio": "voice/X031.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X032",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Перехват! Увели карточку, как девушку на школьной дискотеке.",
+  "audio": "voice/X032.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X033",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Вызов удался. Отвечающие, это было больно? По лицам вижу, что да.",
+  "audio": "voice/X033.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X034",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Карточка уходит к вызвавшим. Отвечающие, вас поимели. По правилам.",
+  "audio": "voice/X034.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X035",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Вызов провален. Нажали кнопку, как пьяный — лифт: уверенно и не туда.",
+  "audio": "voice/X035.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X036",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Минус! Хотели самоутвердиться, а получилось как всегда.",
+  "audio": "voice/X036.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X037",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Штраф. Смелость без мозгов — это не храбрость, это диагноз.",
+  "audio": "voice/X037.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X038",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Вызов отклонён. Сначала думаем, потом жмём. Ну или хотя бы одновременно.",
+  "audio": "voice/X038.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X039",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Минус на кону. Это как поспорить с женой: можно, но зачем?",
+  "audio": "voice/X039.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X040",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Смена лидера! Бывшие лидеры, вас бросили. Привыкайте, это жизнь.",
+  "audio": "voice/X040.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X041",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Новый лидер. Старый лидер сейчас пойдёт заедать горе. Или запивать.",
+  "audio": "voice/X041.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X042",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Обгон! Лидерство — как молодость: было, и нет.",
+  "audio": "voice/X042.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X043",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Корона переехала. Бывшие лидеры, не плачьте при всех.",
+  "audio": "voice/X043.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X044",
+  "key": "blitz_win",
+  "mode": "18+",
+  "text": "Три из трёх! Быстро, чётко, без прелюдий. Уважаю.",
+  "audio": "voice/X044.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X045",
+  "key": "blitz_win",
+  "mode": "18+",
+  "text": "Чисто! Вот бы вы так в жизни решения принимали.",
+  "audio": "voice/X045.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X046",
+  "key": "blitz_win",
+  "mode": "18+",
+  "text": "Тридцать очков. Кто-то сегодня трезвее, чем выглядит.",
+  "audio": "voice/X046.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X047",
+  "key": "blitz_fail",
+  "mode": "18+",
+  "text": "Блиц провален. Минута позора — это ещё по-божески.",
+  "audio": "voice/X047.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X048",
+  "key": "blitz_fail",
+  "mode": "18+",
+  "text": "Ноль. Шестьдесят секунд — и ни одного попадания. Как в первый раз.",
+  "audio": "voice/X048.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X049",
+  "key": "blitz_fail",
+  "mode": "18+",
+  "text": "Не вышло. Команда, обнимите его. Или придушите — на ваше усмотрение.",
+  "audio": "voice/X049.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X050",
+  "key": "blitz_fail",
+  "mode": "18+",
+  "text": "Провал. Я такого не видел с корпоратива, где директор пел караоке.",
+  "audio": "voice/X050.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X051",
+  "key": "skip_turn",
+  "mode": "18+",
+  "text": "Пропуск хода. Сходите за пивом, всё равно от вас толку ноль.",
+  "audio": "voice/X051.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X052",
+  "key": "skip_turn",
+  "mode": "18+",
+  "text": "Ход пропущен. Отдохните. Морально вы уже давно отдыхаете.",
+  "audio": "voice/X052.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X053",
+  "key": "skip_turn",
+  "mode": "18+",
+  "text": "Пропускаете. Как спортзал по понедельникам — привычно, правда?",
+  "audio": "voice/X053.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X054",
+  "key": "winner",
+  "mode": "18+",
+  "text": "Победа! Остальным — утешительный приз: похмелье завтра будет у всех одинаковое.",
+  "audio": "voice/X054.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X055",
+  "key": "winner",
+  "mode": "18+",
+  "text": "Чемпионы! Проигравшие, вы были прекрасны. Особенно когда молчали.",
+  "audio": "voice/X055.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X056",
+  "key": "winner",
+  "mode": "18+",
+  "text": "Игра окончена. Победители, можете хвастаться. Проигравшие — допивайте и не отсвечивайте.",
+  "audio": "voice/X056.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X057",
+  "key": "winner",
+  "mode": "18+",
+  "text": "Победители определены. Остальные — ну хоть повеселились. В основном мы над вами.",
+  "audio": "voice/X057.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "M001",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Добрый вечер, блять! Телефоны убрали, мозги включили. У кого есть.",
+  "audio": "voice/M001.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M002",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Начинаем. Правило одно: не гуглить. Второе правило: не пиздеть, что не гуглили.",
+  "audio": "voice/M002.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M003",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Сегодня узнаем, кто здесь знаток, а кто так, пиздабол с хорошей уверенностью.",
+  "audio": "voice/M003.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M004",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Поехали, нахуй! Шансы равные, позор — индивидуальный.",
+  "audio": "voice/M004.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M005",
+  "key": "modifier",
+  "mode": "18+mat",
+  "text": "Риск ×2! Сейчас будет либо охуенно, либо пиздец. Третьего не дано.",
+  "audio": "voice/M005.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M006",
+  "key": "modifier",
+  "mode": "18+mat",
+  "text": "Модификатор, ёпта! Очко сжалось? Правильно сжалось.",
+  "audio": "voice/M006.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M007",
+  "key": "modifier",
+  "mode": "18+mat",
+  "text": "На кону больше. Самое время протрезветь, блять. Хотя бы частично.",
+  "audio": "voice/M007.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M008",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Точный год?! Охуеть. Вы что, с календарём спите?",
+  "audio": "voice/M008.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M009",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Год в год, блять! Я аж прослезился. Ладно, не прослезился, но охуел.",
+  "audio": "voice/M009.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M010",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "В точку! Признавайтесь, кого вы под эту песню тогда ебали глазами на дискотеке?",
+  "audio": "voice/M010.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M011",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Ни хуя себе. Точный год. Запишите, это больше не повторится.",
+  "audio": "voice/M011.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M012",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Попали, сука, с первого раза. Даже бесит немного.",
+  "audio": "voice/M012.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M013",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Место угадали, год — хуй там. Ну хоть что-то.",
+  "audio": "voice/M013.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M014",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Засчитано. Скромненько, но не пиздец. Уже праздник.",
+  "audio": "voice/M014.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M015",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Верно. Без огонька, без хуя, но верно.",
+  "audio": "voice/M015.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M016",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Десять очков. Не густо, блять, но и вы не Вассерман.",
+  "audio": "voice/M016.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M017",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Мимо, блять. Красиво, уверенно и абсолютно через жопу.",
+  "audio": "voice/M017.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M018",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ну пиздец. Карточка сгорела, репутация следом.",
+  "audio": "voice/M018.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M019",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Неверно. Вы год угадывали или в жопе пальцем ковырялись?",
+  "audio": "voice/M019.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M020",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ноль, нахуй. Даже обсуждать нечего.",
+  "audio": "voice/M020.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M021",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ёб твою мать, это было мимо на двадцать лет. Как вы вообще живёте?",
+  "audio": "voice/M021.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M022",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Мимо. Ваша память работает, как наш интернет: вроде есть, а хуй дозвонишься.",
+  "audio": "voice/M022.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M023",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ошибка. Команда смотрит на вас так, будто вы им денег должны. И, сука, правильно смотрит.",
+  "audio": "voice/M023.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M024",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Неверно, блять. Я бы помог, но тут медицина бессильна.",
+  "audio": "voice/M024.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M025",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ой, бля. Карточка улетела нахуй, вслед за вашей самооценкой.",
+  "audio": "voice/M025.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M026",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Мимо. Даже обезьяна с кубиком попала бы точнее. И не так уверенно пиздела бы.",
+  "audio": "voice/M026.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M027",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Вызов выигран! Отвечающих только что красиво выебали фактами.",
+  "audio": "voice/M027.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M028",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Перехват, сука! Увели карточку прямо из-под носа. Нос в ахуе.",
+  "audio": "voice/M028.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M029",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Вызов в точку. Отвечающие, вам сейчас обидно? Правильно, блять, обидно.",
+  "audio": "voice/M029.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M030",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Красная кнопка сработала. Справедливость существует, охуеть.",
+  "audio": "voice/M030.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M031",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Вызов провален. Нахуя вы жали, если не знали?",
+  "audio": "voice/M031.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M032",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Минус, блять! Хотели забрать чужое, а проебали своё.",
+  "audio": "voice/M032.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M033",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Штраф. Смелость есть, мозгов — хуй да ни хуя.",
+  "audio": "voice/M033.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M034",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Вызов отклонён. Отвечающие ржут, и, сука, имеют полное право.",
+  "audio": "voice/M034.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M035",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Минус на кону. В следующий раз сначала думаем, потом жмём, ёпта.",
+  "audio": "voice/M035.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M036",
+  "key": "lead_change",
+  "mode": "18+mat",
+  "text": "Смена лидера, блять! Бывший лидер, как ощущения? Хуёво? Так и задумано.",
+  "audio": "voice/M036.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M037",
+  "key": "lead_change",
+  "mode": "18+mat",
+  "text": "Новый лидер. Старый лидер в ахуе и пошёл за успокоительным. Сорокаградусным.",
+  "audio": "voice/M037.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M038",
+  "key": "lead_change",
+  "mode": "18+mat",
+  "text": "Корона переехала нахуй. Без предупреждения.",
+  "audio": "voice/M038.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M039",
+  "key": "blitz_win",
+  "mode": "18+mat",
+  "text": "Три из трёх, ёб твою мать! Ракета, а не человек.",
+  "audio": "voice/M039.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M040",
+  "key": "blitz_win",
+  "mode": "18+mat",
+  "text": "Чисто. Охуенно. Подозрительно охуенно. Телефон под столом потом проверим.",
+  "audio": "voice/M040.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M041",
+  "key": "blitz_fail",
+  "mode": "18+mat",
+  "text": "Блиц провален. Минута позора, блять, и ни одного попадания.",
+  "audio": "voice/M041.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M042",
+  "key": "blitz_fail",
+  "mode": "18+mat",
+  "text": "Ноль. Шестьдесят секунд — и полный пиздец.",
+  "audio": "voice/M042.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M043",
+  "key": "blitz_fail",
+  "mode": "18+mat",
+  "text": "Не вышло. Команда, держите его, он сейчас сгорит от стыда, нахуй.",
+  "audio": "voice/M043.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M044",
+  "key": "skip_turn",
+  "mode": "18+mat",
+  "text": "Пропуск хода. Сходите покурите, всё равно от вас толку хуй.",
+  "audio": "voice/M044.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M045",
+  "key": "skip_turn",
+  "mode": "18+mat",
+  "text": "Ход пропущен. Зато не обосрались. Уже достижение.",
+  "audio": "voice/M045.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M046",
+  "key": "winner",
+  "mode": "18+mat",
+  "text": "Победа, блять! Остальные — вы старались. Хуёво, но старались.",
+  "audio": "voice/M046.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M047",
+  "key": "winner",
+  "mode": "18+mat",
+  "text": "Чемпионы определены. Проигравшие, не ссыте: реванш будет. Наверное.",
+  "audio": "voice/M047.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M048",
+  "key": "winner",
+  "mode": "18+mat",
+  "text": "Игра окончена. Победителям — слава, остальным — пиздец и похмелье.",
+  "audio": "voice/M048.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "X058",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Добрый вечер! Напоминаю: всё, что произойдёт на этой игре, останется в групповом чате навсегда.",
+  "audio": "voice/X058.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X059",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Поехали! Кто сегодня проиграет — тот завтра моет посуду. Это не правило, это пророчество.",
+  "audio": "voice/X059.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X060",
+  "key": "game_start",
+  "mode": "18+",
+  "text": "Начинаем. Если кто-то уснёт до финала — рисуем на лице. Шучу. Или нет.",
+  "audio": "voice/X060.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X061",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "Риск! Это как зайти в бывший чат после трёх бокалов: интересно, но страшно.",
+  "audio": "voice/X061.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X062",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "Удвоение. Ошибётесь — будет больно. Как тапком по мизинцу.",
+  "audio": "voice/X062.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X063",
+  "key": "modifier",
+  "mode": "18+",
+  "text": "Модификатор! Сейчас решится, кто тут мужик, а кто просто громко разговаривает.",
+  "audio": "voice/X063.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X064",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Точный год! Слушайте, а вы случайно не та самая тётя, которая всё про всех помнит?",
+  "audio": "voice/X064.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X065",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Угадали! Вот бы вы так дни рождения друзей помнили.",
+  "audio": "voice/X065.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X066",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "В точку. Где вы были весь вечер? В туалете с телефоном?",
+  "audio": "voice/X066.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X067",
+  "key": "exact_year",
+  "mode": "18+",
+  "text": "Год в год. Это не эрудиция, это возраст. Но мы никому не скажем.",
+  "audio": "voice/X067.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X068",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Верно. Как сосиска в тесте: формально еда, по факту — так себе.",
+  "audio": "voice/X068.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X069",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Засчитано. Медленно и печально, как пятница после зарплаты.",
+  "audio": "voice/X069.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X070",
+  "key": "correct_plain",
+  "mode": "18+",
+  "text": "Попали. Случайно, конечно, но мы сделаем вид, что нет.",
+  "audio": "voice/X070.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X071",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Вы так же уверенно ошибаетесь, когда паркуетесь?",
+  "audio": "voice/X071.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X072",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Неверно. С такой памятью вам только алименты забывать платить.",
+  "audio": "voice/X072.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X073",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Ошибка! Даже навигатор в туннеле ориентируется лучше.",
+  "audio": "voice/X073.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X074",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Скажите, а мозг у вас на гарантии? Пора сдавать.",
+  "audio": "voice/X074.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X075",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Не угадали. Ваша команда сейчас тихо гуглит, как вас поменять.",
+  "audio": "voice/X075.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X076",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Неверно. Это было так плохо, что даже хорошо. Нет, всё-таки плохо.",
+  "audio": "voice/X076.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X077",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Мимо. Если бы за ошибки наливали, вы бы уже лежали под столом.",
+  "audio": "voice/X077.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X078",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Ошибка. Вы этот год вообще застали или вас тогда ещё в проекте не было?",
+  "audio": "voice/X078.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X079",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Ноль. Ваша самоуверенность — единственное, что сегодня работает на сто процентов.",
+  "audio": "voice/X079.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X080",
+  "key": "miss",
+  "mode": "18+",
+  "text": "Не угадали. Как прийти на свидание в носках с сандалиями — смело и мимо.",
+  "audio": "voice/X080.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X081",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Вызов выигран! Отвечающих только что раздели. Морально.",
+  "audio": "voice/X081.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X082",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Перехват! Увели карточку, как последний кусок пиццы, пока все смотрели в другую сторону.",
+  "audio": "voice/X082.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X083",
+  "key": "challenge_won",
+  "mode": "18+",
+  "text": "Вызов удался. Отвечающие, это как застать бывшую с новым — неприятно, но заслуженно.",
+  "audio": "voice/X083.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X084",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Вызов провален. Это как спорить с гаишником: можно, но потом дорого.",
+  "audio": "voice/X084.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X085",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Минус! Нажали красную кнопку, как пьяный дядя на свадьбе — микрофон.",
+  "audio": "voice/X085.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X086",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Штраф. Самоуверенность у вас как у кота, а знаний — как у кота.",
+  "audio": "voice/X086.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X087",
+  "key": "challenge_lost",
+  "mode": "18+",
+  "text": "Вызов отклонён. Сидели бы тихо — сошли бы за умных.",
+  "audio": "voice/X087.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X088",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Смена лидера! Бывший лидер, вас слили, как воду в бачке.",
+  "audio": "voice/X088.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X089",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Новый лидер. Старый сейчас будет говорить, что вообще-то не старался.",
+  "audio": "voice/X089.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X090",
+  "key": "lead_change",
+  "mode": "18+",
+  "text": "Обгон! Лидерство уходит, как молодость: внезапно и без объяснений.",
+  "audio": "voice/X090.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X091",
+  "key": "blitz_win",
+  "mode": "18+",
+  "text": "Три из трёх! Быстрее, чем ваш бывший после первого свидания.",
+  "audio": "voice/X091.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X092",
+  "key": "blitz_win",
+  "mode": "18+",
+  "text": "Чисто. Если вы так же быстро кредиты закрываете — дайте контакты.",
+  "audio": "voice/X092.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X093",
+  "key": "blitz_fail",
+  "mode": "18+",
+  "text": "Блиц провален. Шестьдесят секунд тишины в память о ваших знаниях.",
+  "audio": "voice/X093.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X094",
+  "key": "blitz_fail",
+  "mode": "18+",
+  "text": "Ноль. Это была не минута, это была минута молчания.",
+  "audio": "voice/X094.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X095",
+  "key": "skip_turn",
+  "mode": "18+",
+  "text": "Пропуск хода. Идите налейте всем, хоть какая-то от вас польза.",
+  "audio": "voice/X095.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X096",
+  "key": "winner",
+  "mode": "18+",
+  "text": "Победа! Проигравшие, не переживайте: завтра вы всё равно ничего не вспомните.",
+  "audio": "voice/X096.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "X097",
+  "key": "winner",
+  "mode": "18+",
+  "text": "Чемпионы! Остальные — вы как массовка в сериале: без вас нельзя, но и запоминать незачем.",
+  "audio": "voice/X097.mp3",
+  "reference": "18+"
+ },
+ {
+  "id": "M049",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Добрый вечер, ёпта! Сейчас будет охуенно. Для некоторых — охуенно стыдно.",
+  "audio": "voice/M049.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M050",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Начинаем, блять. Кто сегодня обосрётся — того видно уже по лицу.",
+  "audio": "voice/M050.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M051",
+  "key": "game_start",
+  "mode": "18+mat",
+  "text": "Поехали! Правило простое: ошибаешься — тебя ебут. Морально. Я.",
+  "audio": "voice/M051.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M052",
+  "key": "modifier",
+  "mode": "18+mat",
+  "text": "Риск ×2, сука! Очко не железное, но сейчас проверим.",
+  "audio": "voice/M052.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M053",
+  "key": "modifier",
+  "mode": "18+mat",
+  "text": "Модификатор! Ставки выросли, а мозгов, блять, не прибавилось.",
+  "audio": "voice/M053.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M054",
+  "key": "modifier",
+  "mode": "18+mat",
+  "text": "Удвоение. Либо пан, либо, сука, пиздец. Скорее пиздец.",
+  "audio": "voice/M054.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M055",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Точный год, блять! Вы что, с машиной времени ебётесь?",
+  "audio": "voice/M055.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M056",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Ебать, попали! Я уже приготовил шутку, а вы, суки, всё испортили.",
+  "audio": "voice/M056.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M057",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "Год в год. Охуеть не встать. Кто-то сегодня не только пьёт, но и думает.",
+  "audio": "voice/M057.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M058",
+  "key": "exact_year",
+  "mode": "18+mat",
+  "text": "В точку, нахуй! Аплодисменты, пока я не передумал.",
+  "audio": "voice/M058.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M059",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Верно. Хуёво, но верно. Как и всё в этой жизни.",
+  "audio": "voice/M059.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M060",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Засчитано. Не охуенно, но и не пиздец. Серединка на половинку.",
+  "audio": "voice/M060.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M061",
+  "key": "correct_plain",
+  "mode": "18+mat",
+  "text": "Попали, блять. Год не знаете, исполнителя не знаете, но жопой чуете. Уважаю.",
+  "audio": "voice/M061.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M062",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Мимо, ёб твою мать! Я в шоке, вы в жопе.",
+  "audio": "voice/M062.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M063",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Неверно, блять. Даже Шерлок Холмс тут бы нахуй сдался.",
+  "audio": "voice/M063.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M064",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ошибка. Знаете, что общего у вас и у этого ответа? Оба — хуйня.",
+  "audio": "voice/M064.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M065",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ну пиздец, приехали. Карточка сгорела, команда плачет, я ржу.",
+  "audio": "voice/M065.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M066",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Мимо. Вы год угадывали или, блять, номер своей квартиры назвали?",
+  "audio": "voice/M066.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M067",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Неверно. Ваш мозг сейчас в режиме «нахуй всё».",
+  "audio": "voice/M067.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M068",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ошибка! Это было так уверенно, что я почти поверил. Почти, сука.",
+  "audio": "voice/M068.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M069",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Мимо. Даже пьяный дед на лавочке назвал бы точнее. И без бумажки, блять.",
+  "audio": "voice/M069.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M070",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ноль. Охуенная стабильность. Хуёвая, но стабильность.",
+  "audio": "voice/M070.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M071",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Ёпта, мимо на пол-эпохи. Вы вообще в каком веке живёте?",
+  "audio": "voice/M071.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M072",
+  "key": "miss",
+  "mode": "18+mat",
+  "text": "Неверно. Если бы глупость была олимпийским видом, вы бы, блять, взяли золото.",
+  "audio": "voice/M072.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M073",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Вызов выигран! Отвечающих только что выебали и высушили. Фактами.",
+  "audio": "voice/M073.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M074",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Перехват, блять! Это не вызов, это грабёж средь бела дня. Красиво.",
+  "audio": "voice/M074.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M075",
+  "key": "challenge_won",
+  "mode": "18+mat",
+  "text": "Вызов удался. Отвечающие, вы сейчас в ахуе? Правильно, сидите и охуевайте.",
+  "audio": "voice/M075.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M076",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Вызов провален. Жали кнопку жопой, а не головой. Минус.",
+  "audio": "voice/M076.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M077",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Минус, нахуй! Хотели быть героями, стали анекдотом.",
+  "audio": "voice/M077.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M078",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Штраф. Бросили вызов, а он, сука, вернулся бумерангом прямо в ебало.",
+  "audio": "voice/M078.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M079",
+  "key": "challenge_lost",
+  "mode": "18+mat",
+  "text": "Вызов отклонён. Нахуя? Вот просто — нахуя?",
+  "audio": "voice/M079.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M080",
+  "key": "lead_change",
+  "mode": "18+mat",
+  "text": "Смена лидера! Бывших лидеров только что наебали. Честно, по правилам.",
+  "audio": "voice/M080.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M081",
+  "key": "lead_change",
+  "mode": "18+mat",
+  "text": "Корона упала нахуй. Подбирайте, новые лидеры.",
+  "audio": "voice/M081.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M082",
+  "key": "lead_change",
+  "mode": "18+mat",
+  "text": "Обгон, блять! Бывший лидер, иди поплачь в ванной, мы подождём.",
+  "audio": "voice/M082.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M083",
+  "key": "blitz_win",
+  "mode": "18+mat",
+  "text": "Три из трёх, сука! Мозг на месте, совесть под вопросом.",
+  "audio": "voice/M083.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M084",
+  "key": "blitz_win",
+  "mode": "18+mat",
+  "text": "Чисто, нахуй. Остальным — сосать и учиться.",
+  "audio": "voice/M084.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M085",
+  "key": "blitz_fail",
+  "mode": "18+mat",
+  "text": "Блиц провален. Минута — и полный, блять, ноль. Талант.",
+  "audio": "voice/M085.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M086",
+  "key": "blitz_fail",
+  "mode": "18+mat",
+  "text": "Ноль. Команда, не бейте его. Сильно.",
+  "audio": "voice/M086.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M087",
+  "key": "skip_turn",
+  "mode": "18+mat",
+  "text": "Пропуск хода. Сидите, отдыхайте, нахуй вы нам сейчас.",
+  "audio": "voice/M087.mp3",
+  "reference": "18+ мат"
+ },
+ {
+  "id": "M088",
+  "key": "winner",
+  "mode": "18+mat",
+  "text": "Победа, ёпта! Остальные — ну вы поняли. Хуёво, но весело.",
+  "audio": "voice/M088.mp3",
+  "reference": "18+ мат"
+ }
+]
