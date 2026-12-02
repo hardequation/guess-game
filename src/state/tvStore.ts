@@ -1,0 +1,257 @@
+// Основной экран — хост партии: держит истинное состояние, применяет действия, рассылает снимки.
+import { useSyncExternalStore } from 'react';
+import { cloneConfig, DEFAULTS, type Config } from '../config/defaults';
+import { RuleError } from '../engine/core';
+import { initialState, reduce } from '../engine/reducer';
+import { cryptoSeed } from '../engine/rng';
+import type { Action, Content, GameState } from '../engine/types';
+import { viewFor } from '../engine/view';
+import { LocalTransport } from '../transport/local';
+import { PeerHostTransport } from '../transport/peer';
+import type { HostTransport, Msg } from '../transport/types';
+import { KEYS, load, randomCode, save } from './storage';
+
+type Client = { role: 'team' | 'host' | 'guest'; teamId: string | null; clientId: string; player?: string };
+
+export type TvExtras = { spotify: string; netStatus: string; hostOnline: boolean };
+
+function mergeConfig(saved: any): Config {
+  const d = cloneConfig(DEFAULTS);
+  const deep = (a: any, b: any) => {
+    if (!b || typeof b !== 'object') return a;
+    for (const k of Object.keys(a)) {
+      if (!(k in b)) continue;
+      if (a[k] && typeof a[k] === 'object' && !Array.isArray(a[k])) deep(a[k], b[k]);
+      else a[k] = b[k];
+    }
+    return a;
+  };
+  return deep(d, saved);
+}
+
+export class TvGame {
+  state: GameState;
+  content: Content;
+  hostKey: string;
+  transport: HostTransport | null = null;
+  clients = new Map<string, Client>();
+  extras: TvExtras = { spotify: 'off', netStatus: 'offline', hostOnline: false };
+  lastError = '';
+  private listeners = new Set<() => void>();
+  private timer: any = null;
+  private version = 0;
+
+  constructor(content: Content) {
+    this.content = content;
+    this.hostKey = load(KEYS.hostKey, '') || randomCode(8);
+    save(KEYS.hostKey, this.hostKey);
+    const saved = load<GameState | null>(KEYS.game, null);
+    if (saved && saved.v === 1 && saved.room) {
+      this.state = { ...saved, config: mergeConfig(saved.config) };
+    } else {
+      const room = load(KEYS.room, '') || randomCode(4);
+      this.state = initialState(room, mergeConfig(load(KEYS.config, null)));
+    }
+    save(KEYS.room, this.state.room);
+    const hist = load(KEYS.history, { cards: [], blitz: [], pairs: [] });
+    this.state.history = hist;
+  }
+
+  // ---------- подписка для React ----------
+  subscribe = (fn: () => void) => { this.listeners.add(fn); return () => this.listeners.delete(fn); };
+  getVersion = () => this.version;
+  private notify() { this.version++; for (const l of this.listeners) l(); }
+
+  // ---------- сеть ----------
+  startNetwork() {
+    this.transport?.stop();
+    const t: HostTransport = this.state.mode === 'single' ? new LocalTransport() : new PeerHostTransport(this.state.room);
+    t.onStatus = (st, d) => { this.extras.netStatus = d === 'local' ? 'local' : st; this.notify(); };
+    t.onConnect = (id) => this.clients.set(id, { role: 'guest', teamId: null, clientId: '' });
+    t.onDisconnect = (id) => { this.clients.delete(id); this.syncOnline(); };
+    t.onMessage = (id, m) => this.onClientMessage(id, m);
+    this.transport = t;
+    t.start();
+    clearInterval(this.timer);
+    this.timer = setInterval(() => this.tick(), 250);
+  }
+
+  stop() {
+    clearInterval(this.timer);
+    this.transport?.stop();
+  }
+
+  private tick() {
+    const s = this.state, t = s.turn, now = Date.now();
+    const due =
+      (s.phase === 'challenge' && t && ((!t.challenge && t.challengeDeadline && now >= t.challengeDeadline) ||
+        (t.challenge && !t.challenge.confirmed && !t.challenge.late && now >= t.challenge.deadline))) ||
+      (s.phase === 'special' && t?.special?.deadline && now >= t.special.deadline);
+    if (due) this.dispatch({ type: 'TIMEOUT', by: 'host' });
+  }
+
+  private syncOnline() {
+    const online: Record<string, number> = {};
+    let host = false;
+    for (const c of this.clients.values()) {
+      if (c.role === 'team' && c.teamId) online[c.teamId] = (online[c.teamId] ?? 0) + 1;
+      if (c.role === 'host') host = true;
+    }
+    this.extras.hostOnline = host;
+    const changed = this.state.teams.some((t) => (online[t.id] ?? 0) !== t.online);
+    if (changed) this.dispatch({ type: 'SET_ONLINE', by: 'host', online });
+    else this.notify();
+  }
+
+  private onClientMessage(id: string, m: Msg) {
+    const c = this.clients.get(id);
+    if (!c) return;
+    const reply = (msg: Msg) => this.transport?.send(id, msg);
+    try {
+      switch (m.t) {
+        case 'hello': {
+          c.clientId = String(m.clientId ?? '');
+          if (m.role === 'host') {
+            if (m.key !== this.hostKey) { reply({ t: 'error', msg: 'Неверный ключ пульта ведущего' }); return; }
+            c.role = 'host';
+          } else {
+            c.role = 'team';
+            c.teamId = m.teamId && this.state.teams.some((t) => t.id === m.teamId) ? m.teamId : null;
+          }
+          this.syncOnline();
+          this.sendState(id);
+          return;
+        }
+        case 'create_team': {
+          const teamId = `t${Date.now().toString(36)}${Math.floor(Math.random() * 1000)}`;
+          const err = this.dispatch({ type: 'ADD_TEAM', by: 'host', id: teamId, name: m.name, player: m.player });
+          if (err) { reply({ t: 'error', msg: err }); return; }
+          c.role = 'team'; c.teamId = teamId; c.player = m.player;
+          this.syncOnline();
+          this.sendState(id);
+          return;
+        }
+        case 'join_team': {
+          const err = this.dispatch({ type: 'JOIN_TEAM', by: 'host', teamId: m.teamId, player: m.player });
+          if (err) { reply({ t: 'error', msg: err }); return; }
+          c.role = 'team'; c.teamId = m.teamId; c.player = m.player;
+          this.syncOnline();
+          this.sendState(id);
+          return;
+        }
+        case 'leave_team':
+          c.teamId = null;
+          this.syncOnline();
+          this.sendState(id);
+          return;
+        case 'action': {
+          const a = { ...(m.action ?? {}) } as Action;
+          if (c.role === 'host') a.by = 'host';
+          else if (c.teamId) a.by = c.teamId;
+          else { reply({ t: 'error', msg: 'Сначала выберите команду' }); return; }
+          if (a.type === 'START_GAME' && !a.seed) a.seed = cryptoSeed();
+          const err = this.dispatch(a);
+          if (err) reply({ t: 'error', msg: err });
+          return;
+        }
+        case 'ping':
+          reply({ t: 'pong', now: Date.now() });
+          return;
+      }
+    } catch (e) {
+      reply({ t: 'error', msg: String((e as Error)?.message ?? e) });
+    }
+  }
+
+  private sendState(id: string) {
+    const c = this.clients.get(id);
+    if (!c) return;
+    const viewer = c.role === 'host' ? 'host' : c.teamId ?? 'guest';
+    this.transport?.send(id, {
+      t: 'state', view: viewFor(this.state, viewer), now: Date.now(),
+      you: { role: c.role, teamId: c.teamId }, tv: this.extras,
+    });
+  }
+
+  broadcast() {
+    if (!this.transport || this.transport.kind === 'local') return;
+    for (const id of this.transport.connections()) this.sendState(id);
+  }
+
+  // ---------- действия ----------
+  /** Возвращает текст ошибки или '' */
+  dispatch(a: Action): string {
+    try {
+      if (a.type === 'START_GAME') {
+        a.seed ??= cryptoSeed();
+        this.prepareHistory();
+      }
+      const before = this.state;
+      this.state = reduce(this.state, a, { now: Date.now(), content: this.content });
+      this.afterChange(before);
+      this.lastError = '';
+      return '';
+    } catch (e) {
+      const msg = e instanceof RuleError ? e.message : String((e as Error)?.message ?? e);
+      if (!(e instanceof RuleError)) console.error(e);
+      this.lastError = msg;
+      this.notify();
+      return msg;
+    }
+  }
+
+  private prepareHistory() {
+    // банк пройден почти целиком — начинаем круг заново
+    const h = this.state.history;
+    const bank = this.content.songs.length + this.content.events.length;
+    if (h.cards.length > bank * 0.85) h.cards = [];
+    if (h.blitz.length > this.content.blitz.length * 0.85) h.blitz = [];
+    if (h.pairs.length > this.content.beforeAfter.length * 0.85) h.pairs = [];
+  }
+
+  private afterChange(before: GameState) {
+    const s = this.state;
+    if (before.mode !== s.mode) this.startNetwork();
+    if (s.used !== before.used) {
+      const h = s.history;
+      const merge = (a: string[], b: string[]) => [...new Set([...a, ...b])];
+      s.history = { cards: merge(h.cards, s.used.cards), blitz: merge(h.blitz, s.used.blitz), pairs: merge(h.pairs, s.used.pairs) };
+      save(KEYS.history, s.history);
+    }
+    if (s.phase === 'lobby') save(KEYS.config, s.config);
+    save(KEYS.game, s);
+    this.broadcast();
+    this.notify();
+  }
+
+  /** Полный сброс: новая комната, без команд */
+  resetAll() {
+    const room = randomCode(4);
+    save(KEYS.room, room);
+    const fresh = initialState(room, this.state.config);
+    fresh.history = this.state.history;
+    fresh.mode = this.state.mode;
+    this.state = fresh;
+    save(KEYS.game, fresh);
+    this.startNetwork();
+    this.notify();
+  }
+
+  setSpotifyStatus(st: string) {
+    if (this.extras.spotify === st) return;
+    this.extras.spotify = st;
+    this.broadcast();
+    this.notify();
+  }
+}
+
+let game: TvGame | null = null;
+export function getTvGame(content: Content) {
+  game ??= new TvGame(content);
+  return game;
+}
+
+export function useTv(g: TvGame) {
+  useSyncExternalStore(g.subscribe, g.getVersion);
+  return g;
+}

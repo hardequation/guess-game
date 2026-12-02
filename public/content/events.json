@@ -1,0 +1,5690 @@
+[
+ {
+  "id": "E001",
+  "kind": "event",
+  "text": "Вышел фильм «Девчата»",
+  "year": 1962,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E002",
+  "kind": "event",
+  "text": "Вышел фильм «Человек-амфибия»",
+  "year": 1962,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E003",
+  "kind": "event",
+  "text": "Вышел фильм «Я шагаю по Москве»",
+  "year": 1964,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E004",
+  "kind": "event",
+  "text": "Вышел фильм «Берегись автомобиля»",
+  "year": 1966,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E005",
+  "kind": "event",
+  "text": "Вышел фильм «Неуловимые мстители»",
+  "year": 1967,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E006",
+  "kind": "event",
+  "text": "Вышел фильм «Белое солнце пустыни»",
+  "year": 1970,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E007",
+  "kind": "event",
+  "text": "Вышел фильм «Афоня»",
+  "year": 1975,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E008",
+  "kind": "event",
+  "text": "По телевизору впервые показали «Здравствуйте, я ваша тётя!»",
+  "year": 1975,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E009",
+  "kind": "event",
+  "text": "Вышел фильм «Мимино»",
+  "year": 1977,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E010",
+  "kind": "event",
+  "text": "По телевизору впервые показали «Д'Артаньян и три мушкетёра»",
+  "year": 1979,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E011",
+  "kind": "event",
+  "text": "По телевизору впервые показали «Приключения Электроника»",
+  "year": 1980,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E012",
+  "kind": "event",
+  "text": "«Москва слезам не верит» получила «Оскар»",
+  "year": 1981,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E013",
+  "kind": "event",
+  "text": "По телевизору впервые показали «Чародеев»",
+  "year": 1982,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E014",
+  "kind": "event",
+  "text": "По телевизору впервые показали «Собачье сердце»",
+  "year": 1988,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E015",
+  "kind": "event",
+  "text": "«Утомлённые солнцем» Никиты Михалкова получили «Оскар»",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E016",
+  "kind": "event",
+  "text": "Вышел фильм «Ширли-мырли»",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E017",
+  "kind": "event",
+  "text": "Вышел фильм «ДМБ»",
+  "year": 2000,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E018",
+  "kind": "event",
+  "text": "Фильм «Возвращение» Андрея Звягинцева получил «Золотого льва» в Венеции",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E019",
+  "kind": "event",
+  "text": "Вышел фильм «Бумер»",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E020",
+  "kind": "event",
+  "text": "Вышел фильм «Жмурки»",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E021",
+  "kind": "event",
+  "text": "Вышел фильм «Остров» Павла Лунгина",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E022",
+  "kind": "event",
+  "text": "Вышел фильм «Стиляги»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E023",
+  "kind": "event",
+  "text": "Вышел фильм «Духless»",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E024",
+  "kind": "event",
+  "text": "Вышел фильм «Экипаж» с Данилой Козловским",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E025",
+  "kind": "event",
+  "text": "Вышел фильм «Притяжение» Фёдора Бондарчука",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E026",
+  "kind": "event",
+  "text": "Вышел фильм «Последний богатырь»",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E027",
+  "kind": "event",
+  "text": "Вышел «Вызов» — первый фильм, сцены которого сняли на МКС",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E028",
+  "kind": "event",
+  "text": "Вышел фильм «Один дома»",
+  "year": 1990,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E029",
+  "kind": "event",
+  "text": "Вышел фильм «Форрест Гамп»",
+  "year": 1994,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E030",
+  "kind": "event",
+  "text": "Вышел фильм «Криминальное чтиво»",
+  "year": 1994,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E031",
+  "kind": "event",
+  "text": "Вышел фильм «Маска» с Джимом Керри",
+  "year": 1994,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E032",
+  "kind": "event",
+  "text": "Вышел фильм «Джуманджи» с Робином Уильямсом",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E033",
+  "kind": "event",
+  "text": "Вышел фильм «Люди в чёрном»",
+  "year": 1997,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E034",
+  "kind": "event",
+  "text": "Вышел фильм «Челюсти» Стивена Спилберга",
+  "year": 1975,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E035",
+  "kind": "event",
+  "text": "Вышел фильм «Крепкий орешек» с Брюсом Уиллисом",
+  "year": 1988,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E036",
+  "kind": "event",
+  "text": "Вышел первый фильм о Гарри Поттере — «Философский камень»",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E037",
+  "kind": "event",
+  "text": "Вышел фильм «Хатико: Самый верный друг»",
+  "year": 2009,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E038",
+  "kind": "event",
+  "text": "Вышел фильм «Начало» Кристофера Нолана",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E039",
+  "kind": "event",
+  "text": "Вышел фильм «1+1» («Неприкасаемые»)",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E040",
+  "kind": "event",
+  "text": "Вышел мультфильм «Снежная королева» студии «Союзмультфильм»",
+  "year": 1957,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E041",
+  "kind": "event",
+  "text": "Вышел мультфильм «Вовка в Тридевятом царстве»",
+  "year": 1965,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E042",
+  "kind": "event",
+  "text": "Вышел мультфильм «Каникулы Бонифация»",
+  "year": 1965,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E043",
+  "kind": "event",
+  "text": "Вышел мультфильм «Варежка»",
+  "year": 1967,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E044",
+  "kind": "event",
+  "text": "Вышел мультфильм «Бременские музыканты»",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E045",
+  "kind": "event",
+  "text": "Вышел мультфильм «Умка»",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E046",
+  "kind": "event",
+  "text": "Вышел первый мультфильм «Котёнок по имени Гав»",
+  "year": 1976,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E047",
+  "kind": "event",
+  "text": "Вышел мультфильм «Летучий корабль»",
+  "year": 1979,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E048",
+  "kind": "event",
+  "text": "Вышел мультфильм «Пластилиновая ворона»",
+  "year": 1981,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E049",
+  "kind": "event",
+  "text": "Вышел мультфильм «Падал прошлогодний снег»",
+  "year": 1983,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E050",
+  "kind": "event",
+  "text": "Вышел мультфильм «Возвращение блудного попугая»",
+  "year": 1984,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E051",
+  "kind": "event",
+  "text": "Вышел мультфильм «Алёша Попович и Тугарин Змей»",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E052",
+  "kind": "event",
+  "text": "Вышел мультфильм «Ледниковый период»",
+  "year": 2002,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E053",
+  "kind": "event",
+  "text": "Вышел мультфильм «Корпорация монстров»",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E054",
+  "kind": "event",
+  "text": "Вышел мультфильм «Мадагаскар»",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E055",
+  "kind": "event",
+  "text": "Вышел мультфильм «Рататуй»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E056",
+  "kind": "event",
+  "text": "Вышел мультфильм «Кунг-фу панда»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E057",
+  "kind": "event",
+  "text": "Вышел мультфильм «Вверх»",
+  "year": 2009,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E058",
+  "kind": "event",
+  "text": "Вышел мультфильм «Головоломка»",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E059",
+  "kind": "event",
+  "text": "Вышел мультфильм «Зверополис»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E060",
+  "kind": "event",
+  "text": "Вышел мультфильм «Тайна Коко»",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Мультфильмы",
+  "yearVerified": true
+ },
+ {
+  "id": "E061",
+  "kind": "event",
+  "text": "Стартовал сериал «Твин Пикс»",
+  "year": 1990,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E062",
+  "kind": "event",
+  "text": "Стартовал сериал «Секретные материалы»",
+  "year": 1993,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E063",
+  "kind": "event",
+  "text": "Стартовал сериал «Доктор Хаус»",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E064",
+  "kind": "event",
+  "text": "Стартовал сериал «Как я встретил вашу маму»",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E065",
+  "kind": "event",
+  "text": "Стартовал сериал «Теория большого взрыва»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E066",
+  "kind": "event",
+  "text": "Стартовал сериал «Во все тяжкие»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E067",
+  "kind": "event",
+  "text": "Стартовал сериал «Солдаты»",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E068",
+  "kind": "event",
+  "text": "Стартовал сериал «Не родись красивой»",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E069",
+  "kind": "event",
+  "text": "Стартовал сериал «Кадетство»",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E070",
+  "kind": "event",
+  "text": "Стартовал сериал «Глухарь»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E071",
+  "kind": "event",
+  "text": "Стартовал сериал «Реальные пацаны»",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E072",
+  "kind": "event",
+  "text": "Стартовал сериал «Закрытая школа»",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E073",
+  "kind": "event",
+  "text": "Стартовал сериал «Метод» с Константином Хабенским",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E074",
+  "kind": "event",
+  "text": "Вышел первый «Голубой огонёк»",
+  "year": 1962,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E075",
+  "kind": "event",
+  "text": "Вышел первый выпуск программы «Клуб путешественников»",
+  "year": 1960,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E076",
+  "kind": "event",
+  "text": "Вышел первый выпуск программы «Время»",
+  "year": 1968,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E077",
+  "kind": "event",
+  "text": "Вышел первый выпуск конкурса «Песня года»",
+  "year": 1971,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E078",
+  "kind": "event",
+  "text": "Вышел первый выпуск передачи «Очевидное — невероятное»",
+  "year": 1973,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E079",
+  "kind": "event",
+  "text": "Вышел первый выпуск «Утренней почты»",
+  "year": 1974,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E080",
+  "kind": "event",
+  "text": "Вышел первый выпуск передачи «Вокруг смеха»",
+  "year": 1978,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E081",
+  "kind": "event",
+  "text": "Вышел первый выпуск «Аншлага»",
+  "year": 1987,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E082",
+  "kind": "event",
+  "text": "Вышел первый выпуск передачи «Устами младенца»",
+  "year": 1992,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E083",
+  "kind": "event",
+  "text": "Вышел первый выпуск кулинарной передачи «Смак»",
+  "year": 1993,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E084",
+  "kind": "event",
+  "text": "Вышел первый выпуск юмористической передачи «Каламбур»",
+  "year": 1996,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E085",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «О, счастливчик!» — будущего «Кто хочет стать миллионером?»",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E086",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «Слабое звено» с Марией Киселёвой",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E087",
+  "kind": "event",
+  "text": "Вышел первый выпуск ток-шоу «Большая стирка» с Андреем Малаховым",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E088",
+  "kind": "event",
+  "text": "Вышел первый выпуск ток-шоу «Окна» с Дмитрием Нагиевым",
+  "year": 2002,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E089",
+  "kind": "event",
+  "text": "Вышел первый выпуск ток-шоу «Пусть говорят»",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E090",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «Танцы со звёздами»",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E091",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «Битва экстрасенсов»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E092",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «Минута славы»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E093",
+  "kind": "event",
+  "text": "Вышел первый выпуск «Модного приговора»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E094",
+  "kind": "event",
+  "text": "Вышел первый выпуск «Comedy Woman»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E095",
+  "kind": "event",
+  "text": "Вышел первый выпуск «Орла и решки»",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E096",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «Голос. Дети»",
+  "year": 2014,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E097",
+  "kind": "event",
+  "text": "Вышел первый выпуск шоу «Импровизация»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E098",
+  "kind": "event",
+  "text": "Прошёл фестиваль «Вудсток»",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E099",
+  "kind": "event",
+  "text": "The Beatles объявили о распаде",
+  "year": 1970,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E100",
+  "kind": "event",
+  "text": "Прошёл благотворительный концерт Live Aid",
+  "year": 1985,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E101",
+  "kind": "event",
+  "text": "Билли Джоэл дал концерты в СССР",
+  "year": 1987,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E102",
+  "kind": "event",
+  "text": "В Москве начала вещать «Европа Плюс»",
+  "year": 1990,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E103",
+  "kind": "event",
+  "text": "Майкл Джексон впервые выступил в Москве",
+  "year": 1993,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E104",
+  "kind": "event",
+  "text": "Начало вещать «Русское радио»",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E105",
+  "kind": "event",
+  "text": "Начал вещать телеканал «Муз-ТВ»",
+  "year": 1996,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E106",
+  "kind": "event",
+  "text": "Вручили первый «Золотой граммофон»",
+  "year": 1996,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E107",
+  "kind": "event",
+  "text": "Алла Пугачёва выступила на «Евровидении» с песней «Примадонна»",
+  "year": 1997,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E108",
+  "kind": "event",
+  "text": "The Rolling Stones впервые выступили в Москве",
+  "year": 1998,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E109",
+  "kind": "event",
+  "text": "Пол Маккартни выступил на Красной площади",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E110",
+  "kind": "event",
+  "text": "t.A.T.u. заняли третье место на «Евровидении»",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E111",
+  "kind": "event",
+  "text": "Мадонна впервые выступила в Москве",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E112",
+  "kind": "event",
+  "text": "Москва приняла «Евровидение»",
+  "year": 2009,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E113",
+  "kind": "event",
+  "text": "Запустился сервис «Яндекс Музыка»",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E114",
+  "kind": "event",
+  "text": "«Бурановские бабушки» заняли второе место на «Евровидении»",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E115",
+  "kind": "event",
+  "text": "Spotify стал доступен в России",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E116",
+  "kind": "event",
+  "text": "В СССР начали выпускать электронную игру «Ну, погоди!» (волк ловит яйца)",
+  "year": 1984,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E117",
+  "kind": "event",
+  "text": "В России начали продавать приставку Dendy",
+  "year": 1992,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E118",
+  "kind": "event",
+  "text": "Вышла игра StarCraft",
+  "year": 1998,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E119",
+  "kind": "event",
+  "text": "Вышла игра «Герои меча и магии III»",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E120",
+  "kind": "event",
+  "text": "Вышла приставка PlayStation 2",
+  "year": 2000,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E121",
+  "kind": "event",
+  "text": "Вышла приставка Xbox",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E122",
+  "kind": "event",
+  "text": "Вышла игра GTA: Vice City",
+  "year": 2002,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E123",
+  "kind": "event",
+  "text": "Вышла игра «Космические рейнджеры»",
+  "year": 2002,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E124",
+  "kind": "event",
+  "text": "Вышла игра Need for Speed: Underground",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E125",
+  "kind": "event",
+  "text": "Вышла игра Roblox",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E126",
+  "kind": "event",
+  "text": "Вышла игра League of Legends",
+  "year": 2009,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E127",
+  "kind": "event",
+  "text": "Вышла игра Subway Surfers",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E128",
+  "kind": "event",
+  "text": "Вышла игра Clash of Clans",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E129",
+  "kind": "event",
+  "text": "Вышла игра Flappy Bird",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E130",
+  "kind": "event",
+  "text": "Вышла игра The Last of Us",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E131",
+  "kind": "event",
+  "text": "Вышла приставка Nintendo Switch",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E132",
+  "kind": "event",
+  "text": "Вышла игра Among Us",
+  "year": 2018,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E133",
+  "kind": "event",
+  "text": "Вышла игра Red Dead Redemption 2",
+  "year": 2018,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E134",
+  "kind": "event",
+  "text": "Вышла приставка PlayStation 5",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E135",
+  "kind": "event",
+  "text": "Вышла игра Genshin Impact",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E136",
+  "kind": "event",
+  "text": "Отправили первое в истории спам-письмо",
+  "year": 1978,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E137",
+  "kind": "event",
+  "text": "В электронном письме впервые поставили смайлик :-)",
+  "year": 1982,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E138",
+  "kind": "event",
+  "text": "Появился мессенджер ICQ («аська»)",
+  "year": 1996,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E139",
+  "kind": "event",
+  "text": "Появилась почта Mail.ru",
+  "year": 1998,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E140",
+  "kind": "event",
+  "text": "Появился «Живой журнал» (LiveJournal)",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E141",
+  "kind": "event",
+  "text": "Появился сайт «Кинопоиск»",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E142",
+  "kind": "event",
+  "text": "Появился Rutube",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E143",
+  "kind": "event",
+  "text": "Появился сайт объявлений «Авито»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E144",
+  "kind": "event",
+  "text": "В интернете распространился розыгрыш с клипом Рика Эстли (рикролл)",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E145",
+  "kind": "event",
+  "text": "Появился стриминговый сервис Twitch",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E146",
+  "kind": "event",
+  "text": "Появилась анимация Nyan Cat (радужный кот)",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E147",
+  "kind": "event",
+  "text": "Запустился сервис «Яндекс Такси»",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E148",
+  "kind": "event",
+  "text": "Весь интернет танцевал Harlem Shake",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E149",
+  "kind": "event",
+  "text": "Появился мессенджер Discord",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E150",
+  "kind": "event",
+  "text": "Интернет спорил о цвете платья: бело-золотое или сине-чёрное",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E151",
+  "kind": "event",
+  "text": "Приложение TikTok стало доступно за пределами Китая",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E152",
+  "kind": "event",
+  "text": "Весь мир крутил спиннеры",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E153",
+  "kind": "event",
+  "text": "Сборная СССР выиграла первый в истории чемпионат Европы",
+  "year": 1960,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E154",
+  "kind": "event",
+  "text": "Лев Яшин получил «Золотой мяч»",
+  "year": 1963,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E155",
+  "kind": "event",
+  "text": "«Спартак» стал первым чемпионом России",
+  "year": 1992,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E156",
+  "kind": "event",
+  "text": "Дэвид Бекхэм перешёл в мадридский «Реал»",
+  "year": 2003,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E157",
+  "kind": "event",
+  "text": "ЦСКА выиграл Кубок УЕФА",
+  "year": 2005,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E158",
+  "kind": "event",
+  "text": "«Ливерпуль» отыгрался с 0:3 в финале Лиги чемпионов в Стамбуле",
+  "year": 2005,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E159",
+  "kind": "event",
+  "text": "Зидан ударил Матерацци головой в финале чемпионата мира",
+  "year": 2006,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E160",
+  "kind": "event",
+  "text": "Дэвид Бекхэм перешёл в «Лос-Анджелес Гэлакси»",
+  "year": 2007,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E161",
+  "kind": "event",
+  "text": "Сборная России вышла в полуфинал чемпионата Европы",
+  "year": 2008,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E162",
+  "kind": "event",
+  "text": "Андрей Аршавин перешёл в «Арсенал»",
+  "year": 2009,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E163",
+  "kind": "event",
+  "text": "Лионель Месси впервые получил «Золотой мяч»",
+  "year": 2009,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E164",
+  "kind": "event",
+  "text": "«Лестер» сенсационно стал чемпионом Англии",
+  "year": 2016,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E165",
+  "kind": "event",
+  "text": "Неймар перешёл в «ПСЖ» за 222 миллиона евро",
+  "year": 2017,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E166",
+  "kind": "event",
+  "text": "«Спартак» в последний раз стал чемпионом России",
+  "year": 2017,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E167",
+  "kind": "event",
+  "text": "Месси выиграл чемпионат мира со сборной Аргентины",
+  "year": 2022,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E168",
+  "kind": "event",
+  "text": "Прошёл первый чемпионат мира по футболу",
+  "year": 1930,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E169",
+  "kind": "event",
+  "text": "В Москве открылся стадион «Лужники» (тогда Центральный стадион имени Ленина)",
+  "year": 1956,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E170",
+  "kind": "event",
+  "text": "Открылся стадион «Открытие Арена» в Москве",
+  "year": 2014,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E171",
+  "kind": "event",
+  "text": "Открылся стадион «Санкт-Петербург» на Крестовском острове",
+  "year": 2017,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E172",
+  "kind": "event",
+  "text": "Прошла Суперсерия СССР — Канада",
+  "year": 1972,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E173",
+  "kind": "event",
+  "text": "Александр Овечкин дебютировал в НХЛ",
+  "year": 2005,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E174",
+  "kind": "event",
+  "text": "Сборная России выиграла чемпионат мира по хоккею в Квебеке",
+  "year": 2008,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E175",
+  "kind": "event",
+  "text": "Разыграли первый Кубок Гагарина КХЛ",
+  "year": 2009,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E176",
+  "kind": "event",
+  "text": "Овечкин выиграл Кубок Стэнли с «Вашингтоном»",
+  "year": 2018,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E177",
+  "kind": "event",
+  "text": "Российские хоккеисты выиграли олимпийское золото в Пхёнчхане",
+  "year": 2018,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E178",
+  "kind": "event",
+  "text": "Овечкин побил рекорд Гретцки по голам в НХЛ",
+  "year": 2025,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E179",
+  "kind": "event",
+  "text": "Евгений Кафельников выиграл «Ролан Гаррос»",
+  "year": 1996,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E180",
+  "kind": "event",
+  "text": "Марат Сафин выиграл US Open",
+  "year": 2000,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E181",
+  "kind": "event",
+  "text": "Сборная России впервые выиграла Кубок Дэвиса",
+  "year": 2002,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E182",
+  "kind": "event",
+  "text": "Роджер Федерер впервые выиграл Уимблдон",
+  "year": 2003,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E183",
+  "kind": "event",
+  "text": "Мария Шарапова выиграла Уимблдон в 17 лет",
+  "year": 2004,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E184",
+  "kind": "event",
+  "text": "Даниил Медведев выиграл US Open",
+  "year": 2021,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E185",
+  "kind": "event",
+  "text": "Новак Джокович выиграл 24-й турнир Большого шлема",
+  "year": 2023,
+  "theme": "sport",
+  "subtheme": "Теннис",
+  "yearVerified": true
+ },
+ {
+  "id": "E186",
+  "kind": "event",
+  "text": "Анатолий Карпов стал чемпионом мира по шахматам",
+  "year": 1975,
+  "theme": "sport",
+  "subtheme": "Шахматы",
+  "yearVerified": true
+ },
+ {
+  "id": "E187",
+  "kind": "event",
+  "text": "Прошёл матч Спасский — Фишер в Рейкьявике",
+  "year": 1972,
+  "theme": "sport",
+  "subtheme": "Шахматы",
+  "yearVerified": true
+ },
+ {
+  "id": "E188",
+  "kind": "event",
+  "text": "Гарри Каспаров стал чемпионом мира по шахматам",
+  "year": 1985,
+  "theme": "sport",
+  "subtheme": "Шахматы",
+  "yearVerified": true
+ },
+ {
+  "id": "E190",
+  "kind": "event",
+  "text": "Прошли первые зимние Олимпийские игры",
+  "year": 1924,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E191",
+  "kind": "event",
+  "text": "Олимпиада прошла в Москве",
+  "year": 1980,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E192",
+  "kind": "event",
+  "text": "Сборная СССР по баскетболу выиграла олимпийский финал у США за 3 секунды до конца",
+  "year": 1972,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E193",
+  "kind": "event",
+  "text": "Надя Комэнеч получила первую в истории «десятку» в гимнастике",
+  "year": 1976,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E194",
+  "kind": "event",
+  "text": "Ирина Роднина выиграла третье олимпийское золото подряд",
+  "year": 1980,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E195",
+  "kind": "event",
+  "text": "Евгений Плющенко стал олимпийским чемпионом",
+  "year": 2006,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E196",
+  "kind": "event",
+  "text": "Майкл Фелпс выиграл 8 золотых медалей на одной Олимпиаде",
+  "year": 2008,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E197",
+  "kind": "event",
+  "text": "Мужская сборная России по волейболу выиграла олимпийское золото в Лондоне",
+  "year": 2012,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E198",
+  "kind": "event",
+  "text": "Олимпийский факел побывал в открытом космосе",
+  "year": 2013,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E199",
+  "kind": "event",
+  "text": "Алина Загитова стала олимпийской чемпионкой в 15 лет",
+  "year": 2018,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E200",
+  "kind": "event",
+  "text": "Сергей Бубка первым прыгнул с шестом на 6 метров",
+  "year": 1985,
+  "theme": "sport",
+  "subtheme": "Лёгкая атлетика",
+  "yearVerified": true
+ },
+ {
+  "id": "E201",
+  "kind": "event",
+  "text": "Елена Исинбаева первой прыгнула с шестом на 5 метров",
+  "year": 2005,
+  "theme": "sport",
+  "subtheme": "Лёгкая атлетика",
+  "yearVerified": true
+ },
+ {
+  "id": "E202",
+  "kind": "event",
+  "text": "Элиуд Кипчоге пробежал марафон быстрее двух часов",
+  "year": 2019,
+  "theme": "sport",
+  "subtheme": "Лёгкая атлетика",
+  "yearVerified": true
+ },
+ {
+  "id": "E203",
+  "kind": "event",
+  "text": "Прошёл бой Али — Форман «Грохот в джунглях»",
+  "year": 1974,
+  "theme": "sport",
+  "subtheme": "Бокс и единоборства",
+  "yearVerified": true
+ },
+ {
+  "id": "E204",
+  "kind": "event",
+  "text": "Фёдор Емельяненко стал чемпионом Pride",
+  "year": 2003,
+  "theme": "sport",
+  "subtheme": "Бокс и единоборства",
+  "yearVerified": true
+ },
+ {
+  "id": "E205",
+  "kind": "event",
+  "text": "Николай Валуев стал чемпионом мира по версии WBA",
+  "year": 2005,
+  "theme": "sport",
+  "subtheme": "Бокс и единоборства",
+  "yearVerified": true
+ },
+ {
+  "id": "E206",
+  "kind": "event",
+  "text": "Хабиб Нурмагомедов победил Конора Макгрегора",
+  "year": 2018,
+  "theme": "sport",
+  "subtheme": "Бокс и единоборства",
+  "yearVerified": true
+ },
+ {
+  "id": "E207",
+  "kind": "event",
+  "text": "Андрей Кириленко дебютировал в НБА",
+  "year": 2001,
+  "theme": "sport",
+  "subtheme": "Баскетбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E208",
+  "kind": "event",
+  "text": "Леброн Джеймс дебютировал в НБА",
+  "year": 2003,
+  "theme": "sport",
+  "subtheme": "Баскетбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E209",
+  "kind": "event",
+  "text": "Коби Брайант набрал 81 очко за матч",
+  "year": 2006,
+  "theme": "sport",
+  "subtheme": "Баскетбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E210",
+  "kind": "event",
+  "text": "ЦСКА выиграл баскетбольную Евролигу в Праге",
+  "year": 2006,
+  "theme": "sport",
+  "subtheme": "Баскетбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E211",
+  "kind": "event",
+  "text": "Прошёл первый чемпионат мира «Формулы-1»",
+  "year": 1950,
+  "theme": "sport",
+  "subtheme": "Автоспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E212",
+  "kind": "event",
+  "text": "Айртон Сенна впервые стал чемпионом «Формулы-1»",
+  "year": 1988,
+  "theme": "sport",
+  "subtheme": "Автоспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E213",
+  "kind": "event",
+  "text": "Льюис Хэмилтон впервые стал чемпионом «Формулы-1»",
+  "year": 2008,
+  "theme": "sport",
+  "subtheme": "Автоспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E214",
+  "kind": "event",
+  "text": "Виталий Петров стал первым россиянином в «Формуле-1»",
+  "year": 2010,
+  "theme": "sport",
+  "subtheme": "Автоспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E215",
+  "kind": "event",
+  "text": "Макс Ферстаппен впервые стал чемпионом «Формулы-1»",
+  "year": 2021,
+  "theme": "sport",
+  "subtheme": "Автоспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E216",
+  "kind": "event",
+  "text": "Прошла первая «Тур де Франс»",
+  "year": 1903,
+  "theme": "sport",
+  "subtheme": "Другое",
+  "yearVerified": true
+ },
+ {
+  "id": "E217",
+  "kind": "event",
+  "text": "Сыграли первый Супербоул",
+  "year": 1967,
+  "theme": "sport",
+  "subtheme": "Другое",
+  "yearVerified": true
+ },
+ {
+  "id": "E218",
+  "kind": "event",
+  "text": "Запустили первый искусственный спутник Земли",
+  "year": 1957,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E219",
+  "kind": "event",
+  "text": "Белка и Стрелка слетали в космос и вернулись",
+  "year": 1960,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E220",
+  "kind": "event",
+  "text": "Валентина Терешкова стала первой женщиной в космосе",
+  "year": 1963,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E221",
+  "kind": "event",
+  "text": "Алексей Леонов первым вышел в открытый космос",
+  "year": 1965,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E222",
+  "kind": "event",
+  "text": "Корабли «Союз» и «Аполлон» состыковались на орбите",
+  "year": 1975,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E223",
+  "kind": "event",
+  "text": "Шаттл впервые полетел в космос",
+  "year": 1981,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E224",
+  "kind": "event",
+  "text": "На орбиту вывели первый модуль станции «Мир»",
+  "year": 1986,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E225",
+  "kind": "event",
+  "text": "«Буран» совершил свой единственный полёт",
+  "year": 1988,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E226",
+  "kind": "event",
+  "text": "На орбиту вывели первый модуль МКС",
+  "year": 1998,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E227",
+  "kind": "event",
+  "text": "Деннис Тито стал первым космическим туристом",
+  "year": 2001,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E228",
+  "kind": "event",
+  "text": "Ракета Falcon 9 впервые приземлилась обратно на Землю",
+  "year": 2015,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E229",
+  "kind": "event",
+  "text": "Илон Маск отправил свою Tesla в космос",
+  "year": 2018,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E230",
+  "kind": "event",
+  "text": "Philips представила компакт-кассету",
+  "year": 1963,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E231",
+  "kind": "event",
+  "text": "Появились видеокассеты VHS",
+  "year": 1976,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E232",
+  "kind": "event",
+  "text": "Apple представила первый Macintosh",
+  "year": 1984,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E233",
+  "kind": "event",
+  "text": "Вышла Windows 1.0",
+  "year": 1985,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E234",
+  "kind": "event",
+  "text": "В России впервые позвонили по сотовому телефону",
+  "year": 1991,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E235",
+  "kind": "event",
+  "text": "Зарегистрировали домен .ru",
+  "year": 1994,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E236",
+  "kind": "event",
+  "text": "Появились DVD-диски",
+  "year": 1996,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E237",
+  "kind": "event",
+  "text": "Появились USB-флешки",
+  "year": 2000,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E238",
+  "kind": "event",
+  "text": "Вышла Windows XP",
+  "year": 2001,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E239",
+  "kind": "event",
+  "text": "Появились Blu-ray диски",
+  "year": 2006,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E240",
+  "kind": "event",
+  "text": "Открыли для всех домен .рф",
+  "year": 2010,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E241",
+  "kind": "event",
+  "text": "Начались продажи Apple Watch",
+  "year": 2015,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E243",
+  "kind": "event",
+  "text": "Эйнштейн опубликовал специальную теорию относительности",
+  "year": 1905,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E244",
+  "kind": "event",
+  "text": "Александр Флеминг открыл пенициллин",
+  "year": 1928,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E245",
+  "kind": "event",
+  "text": "Андрей Гейм и Константин Новосёлов получили Нобелевскую премию за графен",
+  "year": 2010,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E246",
+  "kind": "event",
+  "text": "Братья Райт совершили первый полёт на самолёте",
+  "year": 1903,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E248",
+  "kind": "event",
+  "text": "Выпустили первый автомобиль «Победа»",
+  "year": 1946,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E249",
+  "kind": "event",
+  "text": "Сверхзвуковой Ту-144 совершил первый полёт",
+  "year": 1968,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E250",
+  "kind": "event",
+  "text": "С конвейера ВАЗа сошли первые «Жигули» («копейка»)",
+  "year": 1970,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E251",
+  "kind": "event",
+  "text": "Tesla начала продавать Model S",
+  "year": 2012,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E252",
+  "kind": "event",
+  "text": "В Москве открылось Московское центральное кольцо (МЦК)",
+  "year": 2016,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E253",
+  "kind": "event",
+  "text": "В Москве запустили первые МЦД",
+  "year": 2019,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E254",
+  "kind": "event",
+  "text": "Открылось Московское метро",
+  "year": 1935,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E255",
+  "kind": "event",
+  "text": "Открылось метро в Ленинграде",
+  "year": 1955,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E256",
+  "kind": "event",
+  "text": "Открылась ВСХВ — будущая ВДНХ",
+  "year": 1939,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E259",
+  "kind": "event",
+  "text": "Достроили Останкинскую телебашню",
+  "year": 1967,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E260",
+  "kind": "event",
+  "text": "Освятили восстановленный храм Христа Спасителя",
+  "year": 2000,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E261",
+  "kind": "event",
+  "text": "Открылся небоскрёб Бурдж-Халифа",
+  "year": 2010,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E262",
+  "kind": "event",
+  "text": "Открылся парк «Зарядье»",
+  "year": 2017,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E263",
+  "kind": "event",
+  "text": "В Москве открылось колесо обозрения «Солнце Москвы»",
+  "year": 2022,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E264",
+  "kind": "event",
+  "text": "В СССР начали разливать «Пепси-колу»",
+  "year": 1974,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E265",
+  "kind": "event",
+  "text": "Появилось шоколадное яйцо «Киндер Сюрприз»",
+  "year": 1974,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E266",
+  "kind": "event",
+  "text": "Появилась паста «Нутелла»",
+  "year": 1964,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E267",
+  "kind": "event",
+  "text": "В России прошла деноминация рубля (убрали три нуля)",
+  "year": 1998,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E268",
+  "kind": "event",
+  "text": "В Химках открылась первая в России IKEA",
+  "year": 2000,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E269",
+  "kind": "event",
+  "text": "Евро появился в наличных купюрах и монетах",
+  "year": 2002,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E270",
+  "kind": "event",
+  "text": "В Москве открылась первая кофейня Starbucks",
+  "year": 2007,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E271",
+  "kind": "event",
+  "text": "В России открылся первый Burger King",
+  "year": 2010,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E272",
+  "kind": "event",
+  "text": "Вышел фильм «Карнавальная ночь»",
+  "year": 1956,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E273",
+  "kind": "event",
+  "text": "Вышел фильм «Весна на Заречной улице»",
+  "year": 1956,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E274",
+  "kind": "event",
+  "text": "Фильм «Летят журавли» получил «Золотую пальмовую ветвь» в Каннах",
+  "year": 1958,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E275",
+  "kind": "event",
+  "text": "Вышел фильм «Человек-паук: Нет пути домой»",
+  "year": 2021,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E276",
+  "kind": "event",
+  "text": "Вышел фильм «Топ Ган: Мэверик»",
+  "year": 2022,
+  "theme": "pop",
+  "subtheme": "Кино",
+  "yearVerified": true
+ },
+ {
+  "id": "E277",
+  "kind": "event",
+  "text": "Вышел сериал «Уэнсдэй»",
+  "year": 2022,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E278",
+  "kind": "event",
+  "text": "Вышел сериал «Король и Шут»",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Сериалы",
+  "yearVerified": true
+ },
+ {
+  "id": "E279",
+  "kind": "event",
+  "text": "Вышла игра Baldur's Gate 3",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E280",
+  "kind": "event",
+  "text": "Вышла игра «Смута»",
+  "year": 2024,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E281",
+  "kind": "event",
+  "text": "Вышла игра Palworld",
+  "year": 2024,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E282",
+  "kind": "event",
+  "text": "Вышла приставка Nintendo Switch 2",
+  "year": 2025,
+  "theme": "pop",
+  "subtheme": "Игры",
+  "yearVerified": true
+ },
+ {
+  "id": "E283",
+  "kind": "event",
+  "text": "Весь интернет обсуждал «Скибиди-туалеты»",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E284",
+  "kind": "event",
+  "text": "Запустилась соцсеть Threads",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E285",
+  "kind": "event",
+  "text": "«Локомотив» впервые стал чемпионом России",
+  "year": 2002,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E286",
+  "kind": "event",
+  "text": "«Зенит» впервые стал чемпионом России",
+  "year": 2007,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E287",
+  "kind": "event",
+  "text": "«Краснодар» впервые стал чемпионом России",
+  "year": 2025,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E288",
+  "kind": "event",
+  "text": "В России прошёл Кубок конфедераций",
+  "year": 2017,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E289",
+  "kind": "event",
+  "text": "Криштиану Роналду перешёл в «Ювентус»",
+  "year": 2018,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E290",
+  "kind": "event",
+  "text": "Прошёл чемпионат Европы, который назывался «Евро-2020»",
+  "year": 2021,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E291",
+  "kind": "event",
+  "text": "Месси перешёл в «ПСЖ»",
+  "year": 2021,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E292",
+  "kind": "event",
+  "text": "Месси перешёл в «Интер Майами»",
+  "year": 2023,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E293",
+  "kind": "event",
+  "text": "Роналду перешёл в саудовский «Аль-Наср»",
+  "year": 2023,
+  "theme": "sport",
+  "subtheme": "Футбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E294",
+  "kind": "event",
+  "text": "Сборная СССР впервые выиграла олимпийское золото по хоккею",
+  "year": 1956,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E295",
+  "kind": "event",
+  "text": "Евгений Малкин получил приз «Конн Смайт» как лучший игрок плей-офф",
+  "year": 2009,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E296",
+  "kind": "event",
+  "text": "Молодёжная сборная России отыгралась с 0:3 в финале против Канады",
+  "year": 2011,
+  "theme": "sport",
+  "subtheme": "Хоккей",
+  "yearVerified": true
+ },
+ {
+  "id": "E297",
+  "kind": "event",
+  "text": "Александр Попов выиграл олимпийское золото в Барселоне",
+  "year": 1992,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E298",
+  "kind": "event",
+  "text": "Алексей Ягудин стал олимпийским чемпионом",
+  "year": 2002,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E299",
+  "kind": "event",
+  "text": "Роджер Баннистер пробежал милю быстрее 4 минут",
+  "year": 1954,
+  "theme": "sport",
+  "subtheme": "Лёгкая атлетика",
+  "yearVerified": true
+ },
+ {
+  "id": "E300",
+  "kind": "event",
+  "text": "Боб Бимон прыгнул в длину на 8,90 м",
+  "year": 1968,
+  "theme": "sport",
+  "subtheme": "Лёгкая атлетика",
+  "yearVerified": true
+ },
+ {
+  "id": "E301",
+  "kind": "event",
+  "text": "Карл Льюис выиграл 4 золота на одной Олимпиаде",
+  "year": 1984,
+  "theme": "sport",
+  "subtheme": "Лёгкая атлетика",
+  "yearVerified": true
+ },
+ {
+  "id": "E302",
+  "kind": "event",
+  "text": "Прошёл первый турнир UFC",
+  "year": 1993,
+  "theme": "sport",
+  "subtheme": "Бокс и единоборства",
+  "yearVerified": true
+ },
+ {
+  "id": "E303",
+  "kind": "event",
+  "text": "Костя Цзю стал абсолютным чемпионом мира",
+  "year": 2001,
+  "theme": "sport",
+  "subtheme": "Бокс и единоборства",
+  "yearVerified": true
+ },
+ {
+  "id": "E304",
+  "kind": "event",
+  "text": "Майкл Джордан выиграл шестой титул НБА",
+  "year": 1998,
+  "theme": "sport",
+  "subtheme": "Баскетбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E305",
+  "kind": "event",
+  "text": "«Голден Стэйт» выиграл 73 матча за сезон — рекорд НБА",
+  "year": 2016,
+  "theme": "sport",
+  "subtheme": "Баскетбол",
+  "yearVerified": true
+ },
+ {
+  "id": "E306",
+  "kind": "event",
+  "text": "Владимир Крамник обыграл Каспарова в матче за звание чемпиона мира",
+  "year": 2000,
+  "theme": "sport",
+  "subtheme": "Шахматы",
+  "yearVerified": true
+ },
+ {
+  "id": "E307",
+  "kind": "event",
+  "text": "Дин Лижэнь стал чемпионом мира по шахматам",
+  "year": 2023,
+  "theme": "sport",
+  "subtheme": "Шахматы",
+  "yearVerified": true
+ },
+ {
+  "id": "E308",
+  "kind": "event",
+  "text": "Гукеш стал самым молодым чемпионом мира по шахматам",
+  "year": 2024,
+  "theme": "sport",
+  "subtheme": "Шахматы",
+  "yearVerified": true
+ },
+ {
+  "id": "E309",
+  "kind": "event",
+  "text": "Team Spirit выиграла The International по Dota 2",
+  "year": 2021,
+  "theme": "sport",
+  "subtheme": "Киберспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E310",
+  "kind": "event",
+  "text": "На орбиту вывели первую орбитальную станцию «Салют-1»",
+  "year": 1971,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E311",
+  "kind": "event",
+  "text": "Астронавты сделали снимок Земли «Голубой мрамор»",
+  "year": 1972,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E312",
+  "kind": "event",
+  "text": "Валерий Поляков вернулся на Землю после 437 суток в космосе",
+  "year": 1995,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E313",
+  "kind": "event",
+  "text": "Китай вывел на орбиту первый модуль своей станции",
+  "year": 2021,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E314",
+  "kind": "event",
+  "text": "Индия впервые посадила аппарат у южного полюса Луны",
+  "year": 2023,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E315",
+  "kind": "event",
+  "text": "Ракета Starship впервые полетела в полной сборке",
+  "year": 2023,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E316",
+  "kind": "event",
+  "text": "Появилась первая банковская карта Diners Club",
+  "year": 1950,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E317",
+  "kind": "event",
+  "text": "Появился копировальный аппарат Xerox 914",
+  "year": 1959,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E318",
+  "kind": "event",
+  "text": "IBM представила дискету",
+  "year": 1971,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E319",
+  "kind": "event",
+  "text": "Появился первый вирус для IBM PC — Brain",
+  "year": 1986,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E320",
+  "kind": "event",
+  "text": "Утвердили первый стандарт Wi-Fi",
+  "year": 1997,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E321",
+  "kind": "event",
+  "text": "В СССР начали выпускать телевизор «КВН» с линзой",
+  "year": 1949,
+  "theme": "history",
+  "subtheme": "Изобретения",
+  "yearVerified": true
+ },
+ {
+  "id": "E322",
+  "kind": "event",
+  "text": "Открыли Плутон",
+  "year": 1930,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E323",
+  "kind": "event",
+  "text": "Открыли первый пульсар",
+  "year": 1967,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E324",
+  "kind": "event",
+  "text": "Хирург Кристиан Барнард впервые пересадил сердце",
+  "year": 1967,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E325",
+  "kind": "event",
+  "text": "Представили вакцину Солка от полиомиелита",
+  "year": 1955,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E326",
+  "kind": "event",
+  "text": "Григорий Перельман отказался от Филдсовской премии",
+  "year": 2006,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E327",
+  "kind": "event",
+  "text": "Основали «Аэрофлот»",
+  "year": 1923,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E328",
+  "kind": "event",
+  "text": "В Москве пустили первый троллейбус",
+  "year": 1933,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E329",
+  "kind": "event",
+  "text": "Boeing 747 совершил первый полёт",
+  "year": 1969,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E330",
+  "kind": "event",
+  "text": "Открылся тоннель под Ла-Маншем",
+  "year": 1994,
+  "theme": "history",
+  "subtheme": "Транспорт",
+  "yearVerified": true
+ },
+ {
+  "id": "E331",
+  "kind": "event",
+  "text": "Достроили главное здание МГУ на Воробьёвых горах",
+  "year": 1953,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E332",
+  "kind": "event",
+  "text": "Открылся Кремлёвский дворец съездов",
+  "year": 1961,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E333",
+  "kind": "event",
+  "text": "Открылся Сиднейский оперный театр",
+  "year": 1973,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E334",
+  "kind": "event",
+  "text": "Во дворе Лувра открылась стеклянная пирамида",
+  "year": 1989,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E335",
+  "kind": "event",
+  "text": "Пала Берлинская стена",
+  "year": 1989,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E336",
+  "kind": "event",
+  "text": "Во Владивостоке открылся Русский мост",
+  "year": 2012,
+  "theme": "history",
+  "subtheme": "Город",
+  "yearVerified": true
+ },
+ {
+  "id": "E337",
+  "kind": "event",
+  "text": "Открылся «Детский мир» на Лубянке",
+  "year": 1957,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E338",
+  "kind": "event",
+  "text": "Появились леденцы Chupa Chups",
+  "year": 1958,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E340",
+  "kind": "event",
+  "text": "В России отменили переход на зимнее время",
+  "year": 2011,
+  "theme": "history",
+  "subtheme": "Быт",
+  "yearVerified": true
+ },
+ {
+  "id": "E341",
+  "kind": "event",
+  "text": "Давид Гильберт представил свои 23 проблемы математики",
+  "year": 1900,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E342",
+  "kind": "event",
+  "text": "Курт Гёдель опубликовал теоремы о неполноте",
+  "year": 1931,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E343",
+  "kind": "event",
+  "text": "Андрей Колмогоров построил аксиомы теории вероятностей",
+  "year": 1933,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E344",
+  "kind": "event",
+  "text": "Вручили первую Филдсовскую премию",
+  "year": 1936,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E345",
+  "kind": "event",
+  "text": "Алан Тьюринг описал «машину Тьюринга»",
+  "year": 1936,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E346",
+  "kind": "event",
+  "text": "Бенуа Мандельброт придумал слово «фрактал»",
+  "year": 1975,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E347",
+  "kind": "event",
+  "text": "Теорему о четырёх красках впервые доказали с помощью компьютера",
+  "year": 1976,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E348",
+  "kind": "event",
+  "text": "Эндрю Уайлс объявил, что доказал Великую теорему Ферма",
+  "year": 1993,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E349",
+  "kind": "event",
+  "text": "Джон Нэш получил Нобелевскую премию по экономике",
+  "year": 1994,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E350",
+  "kind": "event",
+  "text": "Институт Клэя назвал семь «задач тысячелетия» с призом в миллион долларов",
+  "year": 2000,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E351",
+  "kind": "event",
+  "text": "Григорий Перельман выложил в интернет доказательство гипотезы Пуанкаре",
+  "year": 2002,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E352",
+  "kind": "event",
+  "text": "Вручили первую Абелевскую премию по математике",
+  "year": 2003,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E353",
+  "kind": "event",
+  "text": "Число π вычислили до 100 триллионов знаков",
+  "year": 2022,
+  "theme": "history",
+  "subtheme": "Математика",
+  "yearVerified": true
+ },
+ {
+  "id": "E357",
+  "kind": "event",
+  "text": "Мария Кюри стала первой женщиной — лауреатом Нобелевской премии",
+  "year": 1903,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E358",
+  "kind": "event",
+  "text": "Эрнест Резерфорд открыл атомное ядро",
+  "year": 1911,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E359",
+  "kind": "event",
+  "text": "Эйнштейн представил общую теорию относительности",
+  "year": 1915,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E360",
+  "kind": "event",
+  "text": "Наблюдение солнечного затмения подтвердило, что свет отклоняется гравитацией",
+  "year": 1919,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E361",
+  "kind": "event",
+  "text": "Джеймс Чедвик открыл нейтрон",
+  "year": 1932,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E362",
+  "kind": "event",
+  "text": "В Обнинске заработала первая в мире атомная электростанция",
+  "year": 1954,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E363",
+  "kind": "event",
+  "text": "Учёные впервые зарегистрировали нейтрино",
+  "year": 1956,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E364",
+  "kind": "event",
+  "text": "Черенков, Франк и Тамм получили Нобелевскую премию по физике",
+  "year": 1958,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E365",
+  "kind": "event",
+  "text": "Вступил в строй атомный ледокол «Ленин»",
+  "year": 1959,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E366",
+  "kind": "event",
+  "text": "Лев Ландау получил Нобелевскую премию по физике",
+  "year": 1962,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E367",
+  "kind": "event",
+  "text": "Пётр Капица получил Нобелевскую премию по физике",
+  "year": 1978,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E368",
+  "kind": "event",
+  "text": "Открыли высокотемпературную сверхпроводимость",
+  "year": 1986,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E369",
+  "kind": "event",
+  "text": "Жорес Алфёров получил Нобелевскую премию по физике",
+  "year": 2000,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E370",
+  "kind": "event",
+  "text": "Запустили Большой адронный коллайдер",
+  "year": 2008,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E371",
+  "kind": "event",
+  "text": "Google заявила о «квантовом превосходстве» своего компьютера",
+  "year": 2019,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E372",
+  "kind": "event",
+  "text": "Термоядерный синтез впервые дал больше энергии, чем в него вложили лазеры",
+  "year": 2022,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E373",
+  "kind": "event",
+  "text": "Джеффри Хинтон получил Нобелевскую премию по физике за нейросети",
+  "year": 2024,
+  "theme": "history",
+  "subtheme": "Физика",
+  "yearVerified": true
+ },
+ {
+  "id": "E375",
+  "kind": "event",
+  "text": "Открыли инсулин",
+  "year": 1921,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E376",
+  "kind": "event",
+  "text": "Нашли гробницу Тутанхамона",
+  "year": 1922,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E377",
+  "kind": "event",
+  "text": "В Китае нашли Терракотовую армию",
+  "year": 1974,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E378",
+  "kind": "event",
+  "text": "Программа AlphaGo обыграла чемпиона по го Ли Седоля",
+  "year": 2016,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E379",
+  "kind": "event",
+  "text": "Нейросеть AlphaFold научилась предсказывать форму белков",
+  "year": 2020,
+  "theme": "history",
+  "subtheme": "Наука",
+  "yearVerified": true
+ },
+ {
+  "id": "E385",
+  "kind": "event",
+  "text": "Джон Бэрд показал публике работающее телевидение",
+  "year": 1926,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E386",
+  "kind": "event",
+  "text": "Представили компьютер ENIAC",
+  "year": 1946,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E387",
+  "kind": "event",
+  "text": "Изобрели транзистор",
+  "year": 1947,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E388",
+  "kind": "event",
+  "text": "IBM выпустила первый жёсткий диск",
+  "year": 1956,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E389",
+  "kind": "event",
+  "text": "Появился язык программирования Fortran",
+  "year": 1957,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E390",
+  "kind": "event",
+  "text": "Джек Килби создал первую микросхему",
+  "year": 1958,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E391",
+  "kind": "event",
+  "text": "Запустили спутник связи Telstar — первый прямой телемост через океан",
+  "year": 1962,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E392",
+  "kind": "event",
+  "text": "Гордон Мур сформулировал «закон Мура»",
+  "year": 1965,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E393",
+  "kind": "event",
+  "text": "Вышла первая версия языка Python",
+  "year": 1991,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E394",
+  "kind": "event",
+  "text": "Утвердили формат изображений JPEG",
+  "year": 1992,
+  "theme": "history",
+  "subtheme": "Технологии",
+  "yearVerified": true
+ },
+ {
+  "id": "E395",
+  "kind": "event",
+  "text": "«Луна-9» впервые мягко села на Луну",
+  "year": 1966,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E396",
+  "kind": "event",
+  "text": "«Венера-7» первой села на другую планету и передала данные",
+  "year": 1970,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E397",
+  "kind": "event",
+  "text": "Зонд Parker полетел к Солнцу",
+  "year": 2018,
+  "theme": "history",
+  "subtheme": "Космос",
+  "yearVerified": true
+ },
+ {
+  "id": "E398",
+  "kind": "event",
+  "text": "Женщины впервые выступили на Олимпийских играх",
+  "year": 1900,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E399",
+  "kind": "event",
+  "text": "Фигурное катание впервые вошло в программу Олимпиады",
+  "year": 1908,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E400",
+  "kind": "event",
+  "text": "Хоккей впервые сыграли на Олимпиаде",
+  "year": 1920,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E401",
+  "kind": "event",
+  "text": "На Играх впервые зажгли олимпийский огонь",
+  "year": 1928,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E402",
+  "kind": "event",
+  "text": "Впервые провели эстафету олимпийского огня",
+  "year": 1936,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E403",
+  "kind": "event",
+  "text": "Сборная СССР впервые выступила на Олимпиаде",
+  "year": 1952,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E404",
+  "kind": "event",
+  "text": "Олимпиада впервые прошла в Южном полушарии — в Мельбурне",
+  "year": 1956,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E405",
+  "kind": "event",
+  "text": "Прошли первые Паралимпийские игры",
+  "year": 1960,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E406",
+  "kind": "event",
+  "text": "Олимпиада впервые прошла в Азии — в Токио",
+  "year": 1964,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E407",
+  "kind": "event",
+  "text": "Теннис вернулся в программу Олимпиады",
+  "year": 1988,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E408",
+  "kind": "event",
+  "text": "На Играх «Токио-2020» впервые разыграли медали в скейтбординге и сёрфинге",
+  "year": 2021,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E409",
+  "kind": "event",
+  "text": "В Москве прошли первые Игры доброй воли",
+  "year": 1986,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E410",
+  "kind": "event",
+  "text": "Объединённая команда бывшего СССР выиграла общий медальный зачёт летней Олимпиады",
+  "year": 1992,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E411",
+  "kind": "event",
+  "text": "Пляжный волейбол впервые вошёл в программу Олимпиады",
+  "year": 1996,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E412",
+  "kind": "event",
+  "text": "Тхэквондо и триатлон впервые вошли в программу Олимпиады",
+  "year": 2000,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E413",
+  "kind": "event",
+  "text": "Сноуборд впервые вошёл в программу зимней Олимпиады",
+  "year": 1998,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E414",
+  "kind": "event",
+  "text": "Брейкинг впервые вошёл в программу Олимпиады",
+  "year": 2024,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E415",
+  "kind": "event",
+  "text": "Уругвай обыграл Бразилию в решающем матче на «Маракане» («Мараканасо»)",
+  "year": 1950,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E416",
+  "kind": "event",
+  "text": "ФРГ обыграла Венгрию в финале чемпионата мира («Чудо в Берне»)",
+  "year": 1954,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E417",
+  "kind": "event",
+  "text": "Бразилия с 17-летним Пеле впервые стала чемпионом мира",
+  "year": 1958,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E418",
+  "kind": "event",
+  "text": "Англия выиграла домашний чемпионат мира",
+  "year": 1966,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E419",
+  "kind": "event",
+  "text": "Пеле стал трёхкратным чемпионом мира",
+  "year": 1970,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E420",
+  "kind": "event",
+  "text": "Аргентина впервые стала чемпионом мира",
+  "year": 1978,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E421",
+  "kind": "event",
+  "text": "Италия во главе с Паоло Росси выиграла чемпионат мира в Испании",
+  "year": 1982,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E422",
+  "kind": "event",
+  "text": "Олег Саленко забил 5 голов за один матч чемпионата мира",
+  "year": 1994,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E423",
+  "kind": "event",
+  "text": "Германия разгромила Бразилию 7:1 в полуфинале чемпионата мира",
+  "year": 2014,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E424",
+  "kind": "event",
+  "text": "Прошёл первый чемпионат мира по футболу на 48 команд",
+  "year": 2026,
+  "theme": "sport",
+  "subtheme": "Чемпионат мира по футболу",
+  "yearVerified": true
+ },
+ {
+  "id": "E425",
+  "kind": "event",
+  "text": "Вручили первую премию MTV Video Music Awards",
+  "year": 1984,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E426",
+  "kind": "event",
+  "text": "Мадонна поцеловала Бритни Спирс и Кристину Агилеру на сцене MTV VMA",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E427",
+  "kind": "event",
+  "text": "Канье Уэст выхватил микрофон у Тейлор Свифт на MTV VMA",
+  "year": 2009,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E428",
+  "kind": "event",
+  "text": "Леди Гага пришла на MTV VMA в платье из сырого мяса",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E429",
+  "kind": "event",
+  "text": "Вручили первую премию MTV Europe Music Awards",
+  "year": 1994,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E430",
+  "kind": "event",
+  "text": "Впервые вручили MTV Russia Music Awards",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E431",
+  "kind": "event",
+  "text": "Впервые вручили премию Муз-ТВ",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E434",
+  "kind": "event",
+  "text": "Прошла первая церемония «Оскар»",
+  "year": 1929,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E435",
+  "kind": "event",
+  "text": "«Война и мир» Сергея Бондарчука получила «Оскар»",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E436",
+  "kind": "event",
+  "text": "«Дерсу Узала» Акиры Куросавы получил «Оскар» как фильм СССР",
+  "year": 1976,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E437",
+  "kind": "event",
+  "text": "Мультфильм «Старик и море» Александра Петрова получил «Оскар»",
+  "year": 2000,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E438",
+  "kind": "event",
+  "text": "«Гладиатор» получил «Оскар» за лучший фильм",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E439",
+  "kind": "event",
+  "text": "«Властелин колец: Возвращение короля» получил 11 «Оскаров»",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E440",
+  "kind": "event",
+  "text": "На «Оскаре» перепутали конверт и вместо «Лунного света» объявили «Ла-Ла Ленд»",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E441",
+  "kind": "event",
+  "text": "Уилл Смит ударил Криса Рока на церемонии «Оскар»",
+  "year": 2022,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E442",
+  "kind": "event",
+  "text": "Вручили первую кинопремию «Ника»",
+  "year": 1988,
+  "theme": "pop",
+  "subtheme": "Премии",
+  "yearVerified": true
+ },
+ {
+  "id": "E443",
+  "kind": "event",
+  "text": "Вручили первую театральную премию «Золотая маска»",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Театр",
+  "yearVerified": true
+ },
+ {
+  "id": "E444",
+  "kind": "event",
+  "text": "Вручили первую театральную премию «Хрустальная Турандот»",
+  "year": 1991,
+  "theme": "pop",
+  "subtheme": "Театр",
+  "yearVerified": true
+ },
+ {
+  "id": "E445",
+  "kind": "event",
+  "text": "Прошёл первый VK Fest",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E447",
+  "kind": "event",
+  "text": "Полина Гагарина победила во второй «Фабрике звёзд»",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E448",
+  "kind": "event",
+  "text": "На Муз-ТВ стартовала «Новая фабрика звёзд»",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E449",
+  "kind": "event",
+  "text": "Стартовало реалити-шоу «За стеклом»",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E450",
+  "kind": "event",
+  "text": "В Нидерландах стартовало первое шоу Big Brother",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E451",
+  "kind": "event",
+  "text": "На ТНТ стартовало шоу «Холостяк»",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E452",
+  "kind": "event",
+  "text": "Стартовало реалити-шоу «Пацанки»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E453",
+  "kind": "event",
+  "text": "Стартовало шоу «Беременна в 16»",
+  "year": 2019,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E454",
+  "kind": "event",
+  "text": "Стартовало шоу «Звёзды в Африке» с Ольгой Бузовой и Михаилом Галустяном",
+  "year": 2021,
+  "theme": "pop",
+  "subtheme": "Реалити",
+  "yearVerified": true
+ },
+ {
+  "id": "E455",
+  "kind": "event",
+  "text": "Шоу «Что было дальше?» начало выходить во ВКонтакте",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Интернет",
+  "yearVerified": true
+ },
+ {
+  "id": "E457",
+  "kind": "event",
+  "text": "КВН вернулся на телевидение после долгого перерыва",
+  "year": 1986,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E459",
+  "kind": "event",
+  "text": "Стартовало шоу «Comedy Баттл»",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E460",
+  "kind": "event",
+  "text": "На ТНТ стартовало шоу «Stand Up»",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E461",
+  "kind": "event",
+  "text": "Стартовало скетч-шоу «Однажды в России»",
+  "year": 2014,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E462",
+  "kind": "event",
+  "text": "Стартовало шоу «Где логика?»",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "ТВ",
+  "yearVerified": true
+ },
+ {
+  "id": "E463",
+  "kind": "event",
+  "text": "Стартовал сериал «Секс в большом городе»",
+  "year": 1998,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E464",
+  "kind": "event",
+  "text": "Стартовал сериал «Клан Сопрано»",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E465",
+  "kind": "event",
+  "text": "Стартовал сериал «Прослушка»",
+  "year": 2002,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E466",
+  "kind": "event",
+  "text": "Стартовал сериал «Настоящий детектив»",
+  "year": 2014,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E467",
+  "kind": "event",
+  "text": "Стартовал сериал «Мир Дикого Запада»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E468",
+  "kind": "event",
+  "text": "Стартовал сериал «Большая маленькая ложь»",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E469",
+  "kind": "event",
+  "text": "Стартовал сериал «Наследники»",
+  "year": 2018,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E470",
+  "kind": "event",
+  "text": "Стартовал сериал «Эйфория»",
+  "year": 2019,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E471",
+  "kind": "event",
+  "text": "Стартовал сериал «Белый лотос»",
+  "year": 2021,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E472",
+  "kind": "event",
+  "text": "Стартовал сериал «Дом Дракона»",
+  "year": 2022,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E473",
+  "kind": "event",
+  "text": "Стартовал сериал «Одни из нас» с Педро Паскалем",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Сериалы HBO",
+  "yearVerified": true
+ },
+ {
+  "id": "E474",
+  "kind": "event",
+  "text": "Стартовал сериал «Карточный домик» — первый большой хит Netflix",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Сериалы Netflix",
+  "yearVerified": true
+ },
+ {
+  "id": "E475",
+  "kind": "event",
+  "text": "Стартовал сериал «Нарко»",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Сериалы Netflix",
+  "yearVerified": true
+ },
+ {
+  "id": "E476",
+  "kind": "event",
+  "text": "Стартовал сериал «Корона»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Сериалы Netflix",
+  "yearVerified": true
+ },
+ {
+  "id": "E477",
+  "kind": "event",
+  "text": "Стартовал сериал «Бумажный дом»",
+  "year": 2017,
+  "theme": "pop",
+  "subtheme": "Сериалы Netflix",
+  "yearVerified": true
+ },
+ {
+  "id": "E478",
+  "kind": "event",
+  "text": "Стартовал сериал «Ход королевы»",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Сериалы Netflix",
+  "yearVerified": true
+ },
+ {
+  "id": "E479",
+  "kind": "event",
+  "text": "Стартовал сериал «Бриджертоны»",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Сериалы Netflix",
+  "yearVerified": true
+ },
+ {
+  "id": "E480",
+  "kind": "event",
+  "text": "Стартовал сериал «Даёшь молодёжь!»",
+  "year": 2009,
+  "theme": "pop",
+  "subtheme": "Сериалы ТНТ",
+  "yearVerified": true
+ },
+ {
+  "id": "E481",
+  "kind": "event",
+  "text": "Стартовал сериал «Универ. Новая общага»",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Сериалы ТНТ",
+  "yearVerified": true
+ },
+ {
+  "id": "E482",
+  "kind": "event",
+  "text": "Стартовал сериал «Деффчонки»",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Сериалы ТНТ",
+  "yearVerified": true
+ },
+ {
+  "id": "E483",
+  "kind": "event",
+  "text": "Стартовал сериал «СашаТаня»",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Сериалы ТНТ",
+  "yearVerified": true
+ },
+ {
+  "id": "E484",
+  "kind": "event",
+  "text": "Стартовал сериал «Полицейский с Рублёвки»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Сериалы ТНТ",
+  "yearVerified": true
+ },
+ {
+  "id": "E485",
+  "kind": "event",
+  "text": "Стартовал сериал «Ольга»",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "Сериалы ТНТ",
+  "yearVerified": true
+ },
+ {
+  "id": "E486",
+  "kind": "event",
+  "text": "Стартовал сериал «Тайны следствия»",
+  "year": 2000,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E487",
+  "kind": "event",
+  "text": "Стартовал сериал «Идиот» с Евгением Мироновым",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E488",
+  "kind": "event",
+  "text": "Стартовал сериал «Дети Арбата»",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E489",
+  "kind": "event",
+  "text": "Стартовал сериал «Ликвидация»",
+  "year": 2007,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E490",
+  "kind": "event",
+  "text": "Стартовал сериал «Земский доктор»",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E491",
+  "kind": "event",
+  "text": "Стартовал сериал «Склифосовский»",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E492",
+  "kind": "event",
+  "text": "Стартовал сериал «Шерлок Холмс» с Игорем Петренко",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E493",
+  "kind": "event",
+  "text": "Стартовал сериал «Екатерина» с Мариной Александровой",
+  "year": 2014,
+  "theme": "pop",
+  "subtheme": "Сериалы «Россия»",
+  "yearVerified": true
+ },
+ {
+  "id": "E494",
+  "kind": "event",
+  "text": "Вручили первые Нобелевские премии",
+  "year": 1901,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E495",
+  "kind": "event",
+  "text": "Иван Павлов стал первым русским нобелевским лауреатом",
+  "year": 1904,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E496",
+  "kind": "event",
+  "text": "Илья Мечников получил Нобелевскую премию по медицине",
+  "year": 1908,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E497",
+  "kind": "event",
+  "text": "Мария Кюри получила вторую Нобелевскую премию — по химии",
+  "year": 1911,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E498",
+  "kind": "event",
+  "text": "Иван Бунин стал первым русским писателем — нобелевским лауреатом",
+  "year": 1933,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E499",
+  "kind": "event",
+  "text": "Эрнест Хемингуэй получил Нобелевскую премию по литературе",
+  "year": 1954,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E500",
+  "kind": "event",
+  "text": "Николай Семёнов получил Нобелевскую премию по химии",
+  "year": 1956,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E501",
+  "kind": "event",
+  "text": "Борису Пастернаку присудили Нобелевскую премию по литературе",
+  "year": 1958,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E502",
+  "kind": "event",
+  "text": "Мартин Лютер Кинг получил Нобелевскую премию мира",
+  "year": 1964,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E503",
+  "kind": "event",
+  "text": "Михаил Шолохов получил Нобелевскую премию по литературе",
+  "year": 1965,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E504",
+  "kind": "event",
+  "text": "Впервые вручили Нобелевскую премию по экономике",
+  "year": 1969,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E505",
+  "kind": "event",
+  "text": "Александр Солженицын получил Нобелевскую премию по литературе",
+  "year": 1970,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E506",
+  "kind": "event",
+  "text": "Мать Тереза получила Нобелевскую премию мира",
+  "year": 1979,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E507",
+  "kind": "event",
+  "text": "Габриэль Гарсиа Маркес получил Нобелевскую премию по литературе",
+  "year": 1982,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E508",
+  "kind": "event",
+  "text": "Иосиф Бродский получил Нобелевскую премию по литературе",
+  "year": 1987,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E509",
+  "kind": "event",
+  "text": "Питер Хиггс получил Нобелевскую премию за предсказание бозона",
+  "year": 2013,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E510",
+  "kind": "event",
+  "text": "Малала Юсуфзай стала самым молодым нобелевским лауреатом",
+  "year": 2014,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E511",
+  "kind": "event",
+  "text": "Светлана Алексиевич получила Нобелевскую премию по литературе",
+  "year": 2015,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E512",
+  "kind": "event",
+  "text": "Кадзуо Исигуро получил Нобелевскую премию по литературе",
+  "year": 2017,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E513",
+  "kind": "event",
+  "text": "Нобелевскую премию по химии дали за «генетические ножницы» CRISPR",
+  "year": 2020,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E514",
+  "kind": "event",
+  "text": "Нобелевскую премию по медицине дали за мРНК-вакцины",
+  "year": 2023,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E515",
+  "kind": "event",
+  "text": "Хан Ган стала первой кореянкой — лауреатом Нобелевской премии по литературе",
+  "year": 2024,
+  "theme": "history",
+  "subtheme": "Нобелевская премия",
+  "yearVerified": true
+ },
+ {
+  "id": "E522",
+  "kind": "event",
+  "text": "Вышел роман «Двенадцать стульев»",
+  "year": 1928,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E523",
+  "kind": "event",
+  "text": "Вышла сказка «Золотой ключик, или Приключения Буратино»",
+  "year": 1936,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E524",
+  "kind": "event",
+  "text": "Вышел «Хоббит» Толкина",
+  "year": 1937,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E525",
+  "kind": "event",
+  "text": "Вышел «Волшебник Изумрудного города» Александра Волкова",
+  "year": 1939,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E526",
+  "kind": "event",
+  "text": "Вышел «Маленький принц»",
+  "year": 1943,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E527",
+  "kind": "event",
+  "text": "Вышел роман Оруэлла «1984»",
+  "year": 1949,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E528",
+  "kind": "event",
+  "text": "Вышел роман «Над пропастью во ржи»",
+  "year": 1951,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E529",
+  "kind": "event",
+  "text": "Вышел роман «451 градус по Фаренгейту»",
+  "year": 1953,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E530",
+  "kind": "event",
+  "text": "Вышел роман «Убить пересмешника»",
+  "year": 1960,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E531",
+  "kind": "event",
+  "text": "Вышла повесть Стругацких «Понедельник начинается в субботу»",
+  "year": 1965,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E532",
+  "kind": "event",
+  "text": "Вышел роман «Дюна» Фрэнка Герберта",
+  "year": 1965,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E533",
+  "kind": "event",
+  "text": "Журнал «Москва» начал печатать «Мастера и Маргариту»",
+  "year": 1966,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E534",
+  "kind": "event",
+  "text": "Вышел роман «Сто лет одиночества»",
+  "year": 1967,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E535",
+  "kind": "event",
+  "text": "Вручили первую Букеровскую премию",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E536",
+  "kind": "event",
+  "text": "Вышла повесть Стругацких «Пикник на обочине»",
+  "year": 1972,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E537",
+  "kind": "event",
+  "text": "Вышел «Азазель» — первый роман Акунина о Фандорине",
+  "year": 1998,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E538",
+  "kind": "event",
+  "text": "Вышел роман Пелевина «Generation П»",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E545",
+  "kind": "event",
+  "text": "Вышла повесть «Алые паруса» Александра Грина",
+  "year": 1923,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E546",
+  "kind": "event",
+  "text": "Вышел роман «Великий Гэтсби»",
+  "year": 1925,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E547",
+  "kind": "event",
+  "text": "Вышел роман «Золотой телёнок»",
+  "year": 1931,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E548",
+  "kind": "event",
+  "text": "Вышел роман Агаты Кристи «Убийство в „Восточном экспрессе“»",
+  "year": 1934,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E549",
+  "kind": "event",
+  "text": "Вышел роман «Унесённые ветром»",
+  "year": 1936,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E550",
+  "kind": "event",
+  "text": "Вышла повесть «Старик Хоттабыч»",
+  "year": 1938,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E551",
+  "kind": "event",
+  "text": "Вышла повесть «Тимур и его команда»",
+  "year": 1940,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E552",
+  "kind": "event",
+  "text": "Вышел первый том «Властелина колец»",
+  "year": 1954,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E553",
+  "kind": "event",
+  "text": "Вышла книга Носова «Приключения Незнайки и его друзей»",
+  "year": 1954,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E554",
+  "kind": "event",
+  "text": "«Новый мир» напечатал «Один день Ивана Денисовича»",
+  "year": 1962,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E555",
+  "kind": "event",
+  "text": "Вышла повесть Стругацких «Трудно быть богом»",
+  "year": 1964,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E556",
+  "kind": "event",
+  "text": "Вышла книга «Чарли и шоколадная фабрика»",
+  "year": 1964,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E557",
+  "kind": "event",
+  "text": "Вышел роман Умберто Эко «Имя розы»",
+  "year": 1980,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E558",
+  "kind": "event",
+  "text": "Вышел роман «Парфюмер» Патрика Зюскинда",
+  "year": 1985,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E559",
+  "kind": "event",
+  "text": "Вышел роман «Код да Винчи»",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E560",
+  "kind": "event",
+  "text": "Вышла книга «Сумерки» Стефани Майер",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E561",
+  "kind": "event",
+  "text": "Вышел роман «Метро 2033» Дмитрия Глуховского отдельной книгой",
+  "year": 2005,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E562",
+  "kind": "event",
+  "text": "Вручили первую премию «Большая книга»",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E563",
+  "kind": "event",
+  "text": "Вышла книга «Голодные игры»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E564",
+  "kind": "event",
+  "text": "Вышел роман «Задача трёх тел» Лю Цысиня",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Литература",
+  "yearVerified": true
+ },
+ {
+  "id": "E566",
+  "kind": "event",
+  "text": "Трек RAKHIM «Fendi» стал главным музыкальным хитом TikTok в России",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "TikTok",
+  "yearVerified": true
+ },
+ {
+  "id": "E575",
+  "kind": "event",
+  "text": "В сети завирусилась песня про капибар",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "TikTok",
+  "yearVerified": true
+ },
+ {
+  "id": "E576",
+  "kind": "event",
+  "text": "Енот танцевал в «кружочке» под песню про Педро",
+  "year": 2024,
+  "theme": "pop",
+  "subtheme": "TikTok",
+  "yearVerified": true
+ },
+ {
+  "id": "E580",
+  "kind": "event",
+  "text": "Песня «Сигма бой» стала мемом в TikTok",
+  "year": 2024,
+  "theme": "pop",
+  "subtheme": "TikTok",
+  "yearVerified": true
+ },
+ {
+  "id": "E581",
+  "kind": "event",
+  "text": "«Фёдор Двинятин» впервые сыграл в Высшей лиге КВН",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E582",
+  "kind": "event",
+  "text": "«МаксимуМ» из Томска стал чемпионом Высшей лиги КВН",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E583",
+  "kind": "event",
+  "text": "Сборная Краснодарского края «БАК — Соучастники» стала чемпионом Высшей лиги КВН",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E584",
+  "kind": "event",
+  "text": "«СОК» из Самары стал чемпионом Высшей лиги КВН",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E585",
+  "kind": "event",
+  "text": "«Триод и Диод» из Смоленска стали чемпионами Высшей лиги КВН",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E586",
+  "kind": "event",
+  "text": "«ГородЪ ПятигорскЪ» стал чемпионом Высшей лиги КВН",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E587",
+  "kind": "event",
+  "text": "«Союз» из Тюмени стал чемпионом Высшей лиги КВН",
+  "year": 2014,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E588",
+  "kind": "event",
+  "text": "Сборная Камызякского края стала чемпионом Высшей лиги КВН",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E589",
+  "kind": "event",
+  "text": "«Азия MIX» стала чемпионом Высшей лиги КВН",
+  "year": 2016,
+  "theme": "pop",
+  "subtheme": "КВН",
+  "yearVerified": true
+ },
+ {
+  "id": "E590",
+  "kind": "event",
+  "text": "Основали группу «Машина времени»",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E591",
+  "kind": "event",
+  "text": "Основали группу «Аквариум»",
+  "year": 1972,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E592",
+  "kind": "event",
+  "text": "Прошёл рок-фестиваль «Весенние ритмы. Тбилиси-80»",
+  "year": 1980,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E593",
+  "kind": "event",
+  "text": "В Уфе появилась группа «ДДТ»",
+  "year": 1980,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E594",
+  "kind": "event",
+  "text": "Открылся Ленинградский рок-клуб",
+  "year": 1981,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E595",
+  "kind": "event",
+  "text": "Появилась группа «Кино»",
+  "year": 1981,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E596",
+  "kind": "event",
+  "text": "Появилась группа «Ласковый май»",
+  "year": 1986,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E597",
+  "kind": "event",
+  "text": "В Лужниках прошёл Московский международный фестиваль мира с Bon Jovi и Scorpions",
+  "year": 1989,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E598",
+  "kind": "event",
+  "text": "В Тушине прошёл концерт «Монстры рока» с Metallica",
+  "year": 1991,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E599",
+  "kind": "event",
+  "text": "В Витебске прошёл первый «Славянский базар»",
+  "year": 1992,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E600",
+  "kind": "event",
+  "text": "Появилась группа «Иванушки International»",
+  "year": 1994,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E601",
+  "kind": "event",
+  "text": "Россия впервые выступила на «Евровидении»",
+  "year": 1994,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E602",
+  "kind": "event",
+  "text": "Филипп Киркоров представил Россию на «Евровидении»",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E603",
+  "kind": "event",
+  "text": "Появилась группа «Блестящие»",
+  "year": 1995,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E604",
+  "kind": "event",
+  "text": "Появилась группа «Руки Вверх!»",
+  "year": 1997,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E605",
+  "kind": "event",
+  "text": "Появилась группа «Ленинград»",
+  "year": 1997,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E606",
+  "kind": "event",
+  "text": "Прошёл первый рок-фестиваль «Нашествие»",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E607",
+  "kind": "event",
+  "text": "Появилась группа t.A.T.u.",
+  "year": 1999,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E608",
+  "kind": "event",
+  "text": "Появилась группа «ВИА Гра»",
+  "year": 2000,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E609",
+  "kind": "event",
+  "text": "В Юрмале прошла первая «Новая волна»",
+  "year": 2002,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E610",
+  "kind": "event",
+  "text": "Дима Билан занял второе место на «Евровидении»",
+  "year": 2006,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E611",
+  "kind": "event",
+  "text": "Сергей Лазарев занял третье место на «Евровидении» с песней «Scream»",
+  "year": 2019,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E612",
+  "kind": "event",
+  "text": "Алла Пугачёва получила Гран-при фестиваля в Сопоте",
+  "year": 1978,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E613",
+  "kind": "event",
+  "text": "Основали фирму грамзаписи «Мелодия»",
+  "year": 1964,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E614",
+  "kind": "event",
+  "text": "Элтон Джон дал концерты в СССР",
+  "year": 1979,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E615",
+  "kind": "event",
+  "text": "Элвис Пресли впервые выступил на шоу Эда Салливана",
+  "year": 1956,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E616",
+  "kind": "event",
+  "text": "The Beatles выступили на шоу Эда Салливана",
+  "year": 1964,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E617",
+  "kind": "event",
+  "text": "The Rolling Stones дали первый концерт",
+  "year": 1962,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E618",
+  "kind": "event",
+  "text": "The Beatles дали последний концерт — на крыше студии",
+  "year": 1969,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E619",
+  "kind": "event",
+  "text": "Прошёл первый конкурс «Евровидение»",
+  "year": 1956,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E620",
+  "kind": "event",
+  "text": "Вручили первую премию «Грэмми»",
+  "year": 1959,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E621",
+  "kind": "event",
+  "text": "ABBA выиграли «Евровидение» с песней «Waterloo»",
+  "year": 1974,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E622",
+  "kind": "event",
+  "text": "Майкл Джексон впервые показал «лунную походку»",
+  "year": 1983,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E623",
+  "kind": "event",
+  "text": "Селин Дион выиграла «Евровидение» за Швейцарию",
+  "year": 1988,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E624",
+  "kind": "event",
+  "text": "Запустился сервис Apple Music",
+  "year": 2015,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E625",
+  "kind": "event",
+  "text": "Билли Айлиш забрала все главные «Грэмми»",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E626",
+  "kind": "event",
+  "text": "BTS впервые возглавили американский чарт Billboard Hot 100",
+  "year": 2020,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E627",
+  "kind": "event",
+  "text": "Måneskin выиграли «Евровидение»",
+  "year": 2021,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E628",
+  "kind": "event",
+  "text": "Продажи виниловых пластинок в США впервые за десятилетия обогнали CD",
+  "year": 2022,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E629",
+  "kind": "event",
+  "text": "Бейонсе стала рекордсменкой по числу «Грэмми»",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E630",
+  "kind": "event",
+  "text": "Стартовал тур Тейлор Свифт The Eras Tour",
+  "year": 2023,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E631",
+  "kind": "event",
+  "text": "Прошёл первый фестиваль «Пикник „Афиши“»",
+  "year": 2004,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E632",
+  "kind": "event",
+  "text": "Прошёл первый фестиваль Park Live",
+  "year": 2013,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E633",
+  "kind": "event",
+  "text": "Вышел альбом Pink Floyd «The Dark Side of the Moon»",
+  "year": 1973,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E634",
+  "kind": "event",
+  "text": "Вышел альбом AC/DC «Back in Black»",
+  "year": 1980,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E635",
+  "kind": "event",
+  "text": "Появилась группа «Любэ»",
+  "year": 1989,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E636",
+  "kind": "event",
+  "text": "Майкл Джексон получил 8 «Грэмми» за один вечер",
+  "year": 1984,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E637",
+  "kind": "event",
+  "text": "У дуэта Milli Vanilli отобрали «Грэмми» — оказалось, пели не они",
+  "year": 1990,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E638",
+  "kind": "event",
+  "text": "Карлос Сантана получил 8 «Грэмми» за альбом «Supernatural»",
+  "year": 2000,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E639",
+  "kind": "event",
+  "text": "Эминем и Элтон Джон спели дуэтом на «Грэмми»",
+  "year": 2001,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E640",
+  "kind": "event",
+  "text": "Нора Джонс забрала 8 «Грэмми» за дебютный альбом",
+  "year": 2003,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E641",
+  "kind": "event",
+  "text": "Эми Уайнхаус получила 5 «Грэмми»",
+  "year": 2008,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E642",
+  "kind": "event",
+  "text": "Тейлор Свифт впервые получила «Грэмми» за альбом года",
+  "year": 2010,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E643",
+  "kind": "event",
+  "text": "Леди Гага приехала на «Грэмми» внутри огромного яйца",
+  "year": 2011,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E644",
+  "kind": "event",
+  "text": "Адель получила 6 «Грэмми» за альбом «21»",
+  "year": 2012,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E645",
+  "kind": "event",
+  "text": "Daft Punk получили «Грэмми» за альбом года",
+  "year": 2014,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E646",
+  "kind": "event",
+  "text": "Бруно Марс получил «Грэмми» за альбом года «24K Magic»",
+  "year": 2018,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E647",
+  "kind": "event",
+  "text": "Тейлор Свифт первой получила «Грэмми» за альбом года в четвёртый раз",
+  "year": 2024,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E648",
+  "kind": "event",
+  "text": "Бейонсе получила «Грэмми» за альбом года «Cowboy Carter»",
+  "year": 2025,
+  "theme": "pop",
+  "subtheme": "Музыка",
+  "yearVerified": true
+ },
+ {
+  "id": "E649",
+  "kind": "event",
+  "text": "«Реал» выиграл первый Кубок европейских чемпионов",
+  "year": 1956,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E650",
+  "kind": "event",
+  "text": "Кубок чемпионов переименовали в Лигу чемпионов УЕФА",
+  "year": 1992,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E651",
+  "kind": "event",
+  "text": "«Манчестер Юнайтед» забил «Баварии» два гола в добавленное время финала Лиги чемпионов",
+  "year": 1999,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E652",
+  "kind": "event",
+  "text": "«Порту» с Жозе Моуриньо выиграл Лигу чемпионов",
+  "year": 2004,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E653",
+  "kind": "event",
+  "text": "Финал Лиги чемпионов прошёл в Москве: «Манчестер Юнайтед» обыграл «Челси»",
+  "year": 2008,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E654",
+  "kind": "event",
+  "text": "«Челси» впервые выиграл Лигу чемпионов",
+  "year": 2012,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E655",
+  "kind": "event",
+  "text": "«Реал» выиграл Лигу чемпионов в десятый раз («Ла Десима»)",
+  "year": 2014,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E656",
+  "kind": "event",
+  "text": "«Барселона» отыгралась после 0:4 и разгромила ПСЖ 6:1",
+  "year": 2017,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E657",
+  "kind": "event",
+  "text": "«Реал» выиграл Лигу чемпионов третий раз подряд",
+  "year": 2018,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E658",
+  "kind": "event",
+  "text": "«Ливерпуль» отыгрался после 0:3 и выбил «Барселону» из Лиги чемпионов",
+  "year": 2019,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E659",
+  "kind": "event",
+  "text": "«Бавария» разгромила «Барселону» 8:2 в Лиге чемпионов",
+  "year": 2020,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E660",
+  "kind": "event",
+  "text": "«Манчестер Сити» впервые выиграл Лигу чемпионов",
+  "year": 2023,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E661",
+  "kind": "event",
+  "text": "ПСЖ впервые выиграл Лигу чемпионов",
+  "year": 2025,
+  "theme": "sport",
+  "subtheme": "Лига чемпионов",
+  "yearVerified": true
+ },
+ {
+  "id": "E662",
+  "kind": "event",
+  "text": "Уэйн Гретцки забил 92 гола за сезон НХЛ — рекорд до сих пор",
+  "year": 1982,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E663",
+  "kind": "event",
+  "text": "Юрий Седых установил мировой рекорд в метании молота",
+  "year": 1986,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E664",
+  "kind": "event",
+  "text": "Флоренс Гриффит-Джойнер установила мировой рекорд в беге на 100 метров",
+  "year": 1988,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E665",
+  "kind": "event",
+  "text": "Хавьер Сотомайор прыгнул в высоту на 2,45 м — мировой рекорд",
+  "year": 1993,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E666",
+  "kind": "event",
+  "text": "Джонатан Эдвардс установил мировой рекорд в тройном прыжке",
+  "year": 1995,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E667",
+  "kind": "event",
+  "text": "Майкл Джонсон в золотых кроссовках поставил мировой рекорд на 200 метров",
+  "year": 1996,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E668",
+  "kind": "event",
+  "text": "Дэвид Рудиша установил мировой рекорд на 800 метров в олимпийском финале",
+  "year": 2012,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E669",
+  "kind": "event",
+  "text": "Лионель Месси забил 91 гол за календарный год",
+  "year": 2012,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E670",
+  "kind": "event",
+  "text": "Арманд Дюплантис впервые побил мировой рекорд в прыжке с шестом",
+  "year": 2020,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E671",
+  "kind": "event",
+  "text": "Криштиану Роналду первым забил 900 официальных голов",
+  "year": 2024,
+  "theme": "sport",
+  "subtheme": "Рекорды",
+  "yearVerified": true
+ },
+ {
+  "id": "E644",
+  "kind": "event",
+  "text": "Сборная СССР впервые выиграла общий медальный зачёт Олимпиады",
+  "year": 1956,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E645",
+  "kind": "event",
+  "text": "Усэйн Болт установил мировой рекорд 9,69 на олимпийской стометровке",
+  "year": 2008,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E646",
+  "kind": "event",
+  "text": "Сергей Бубка выиграл своё единственное олимпийское золото",
+  "year": 1988,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E647",
+  "kind": "event",
+  "text": "Валерий Борзов выиграл олимпийское золото на 100 и 200 метрах",
+  "year": 1972,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ },
+ {
+  "id": "E648",
+  "kind": "event",
+  "text": "Сборная России впервые выступила на Олимпиаде под своим флагом",
+  "year": 1994,
+  "theme": "sport",
+  "subtheme": "Олимпиада",
+  "yearVerified": true
+ }
+]
