@@ -258,7 +258,17 @@ export async function spotifyPlayContext(contextUri: string): Promise<boolean> {
   if (!id) return false;
   const q = `device_id=${encodeURIComponent(id)}`;
   await api(`/me/player/shuffle?state=true&${q}`, { method: 'PUT' }).catch(() => null);
-  const r = await api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify({ context_uri: contextUri }) }).catch(() => null);
+  // случайный порядок: перемешивание включено, а первую песню берём случайную,
+  // иначе Spotify часто начинает с первой песни плейлиста
+  let offset: { position: number } | undefined;
+  const pl = contextUri.match(/^spotify:playlist:(\w+)$/);
+  if (pl) {
+    const t = await api(`/playlists/${pl[1]}?fields=tracks.total`).catch(() => null);
+    const total = t?.ok ? (await t.json().catch(() => null))?.tracks?.total : 0;
+    if (total > 1) offset = { position: Math.floor(Math.random() * total) };
+  }
+  let r = await api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify({ context_uri: contextUri, offset }) }).catch(() => null);
+  if (offset && r && !r.ok && r.status !== 204) r = await api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify({ context_uri: contextUri }) }).catch(() => null);
   if (!r || (!r.ok && r.status !== 204)) return false;
   playing = true;
   clock = { start: 0, pausedAt: 0, dur: 0 };
