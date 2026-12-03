@@ -63,7 +63,7 @@ export const DEFAULTS = {
     /** Фон, пока команды думают и отвечают вслух (песня не играет). */
     bg: 'spotify' as 'off' | '8bit' | 'spotify',
     /** Ссылка на плейлист Spotify для фона; пусто — ищем по bgQuery. */
-    bgPlaylist: '',
+    bgPlaylist: 'https://open.spotify.com/playlist/1pozpcZmEpWLbZXc9zLdNP',
     bgQuery: 'quiz thinking music instrumental',
     /** Громкость фона относительно громкости песни. */
     bgVolume: 0.35,
