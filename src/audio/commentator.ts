@@ -44,6 +44,18 @@ export function pickLine(key: Situation, mode: 'classic' | 'adult' | 'off', prof
 
 export type Speaking = { onEnd: () => void };
 
+/** Сколько реплик сейчас звучит или ждёт очереди — фоновая музыка ждёт тишины. */
+let busy = 0;
+const busyFns = new Set<(b: boolean) => void>();
+export const voiceBusy = () => busy > 0;
+export function onVoiceBusy(fn: (b: boolean) => void) { busyFns.add(fn); return () => { busyFns.delete(fn); }; }
+/** Реплика запланирована (+1) или закончилась (−1). */
+export function markVoice(d: 1 | -1) {
+  const was = busy > 0;
+  busy = Math.max(0, busy + d);
+  if (was !== busy > 0) for (const f of busyFns) f(busy > 0);
+}
+
 /** Проиграть реплику. Уже звучащая реплика доигрывает — новая ждёт её окончания не дольше 4 с. */
 export function speak(line: CommentLine, onStart: () => void, onEnd: () => void) {
   if (vol.muted || vol.voice <= 0) { onStart(); setTimeout(onEnd, 2600); return; }

@@ -4,7 +4,7 @@ import type { TvGame } from '../../state/tvStore';
 import { setVolumes } from '../../audio/ctx';
 import { startMusic, stopMusic } from '../../audio/music';
 import { sfx } from '../../audio/sfx';
-import { pickLine, speak } from '../../audio/commentator';
+import { markVoice, onVoiceBusy, pickLine, speak, voiceBusy } from '../../audio/commentator';
 import {
   onDeviceLost, onSpotifyStatus, setMediaLabel, spotifyBgPlaylist, spotifyPause, spotifyPlay, spotifyPlayContext, spotifyPosition,
   spotifyResume, spotifySkip, spotifyStop, spotifyVolume,
@@ -37,8 +37,19 @@ export function useTvAudio(g: TvGame, spotify: SpotifyStatus) {
   // песня на паузе, особая карточка без звучащей песни). Перед первым запуском песни фона нет,
   // чтобы его не приняли за загаданную песню.
   const songsOnTable = currentSongs(viewFor(s, 'tv')).length > 0;
-  const thinking = ['play', 'challenge', 'special'].includes(s.phase)
+  const thinkingRaw = ['play', 'challenge', 'special'].includes(s.phase)
     && s.music.status !== 'playing' && !(songsOnTable && !s.music.startedAt);
+  // фон начинается, только когда ведущий договорил реплику после хода, и дальше играет до конца раздумий
+  const [quiet, setQuiet] = useState(!voiceBusy());
+  useEffect(() => onVoiceBusy((b) => setQuiet(!b)), []);
+  const [bgReady, setBgReady] = useState(false);
+  useEffect(() => {
+    if (!thinkingRaw) { setBgReady(false); return; }
+    if (bgReady || !quiet) return;
+    const t = setTimeout(() => setBgReady(true), 600);
+    return () => clearTimeout(t);
+  }, [thinkingRaw, quiet, bgReady]);
+  const thinking = thinkingRaw && bgReady;
   const bgMode = s.config.music.bg ?? 'off';
   const [bgFailed, setBgFailed] = useState('');
   const bgKey = s.config.music.bgPlaylist || s.config.music.bgQuery;
@@ -134,7 +145,12 @@ export function useCommentary(g: TvGame) {
     const line = pickLine(c.key, mode, s.config.commentator.profanity, !!team);
     if (!line) return;
     const text = line.text.replace(/\{команда\}/g, team ? `«${team.name}»` : '');
+    markVoice(1);
+    let done = false;
+    // голос браузера иногда не сообщает о конце реплики — не держим фон дольше 15 с
+    setTimeout(() => { if (!done) { done = true; markVoice(-1); } }, 15000);
     setTimeout(() => speak(line, () => { setBubble({ text, seq: c.seq }); setTalking(true); }, () => {
+      if (!done) { done = true; markVoice(-1); }
       setTalking(false);
       setTimeout(() => setBubble((b) => (b?.seq === c.seq ? null : b)), 2500);
     }), c.key === 'modifier' ? 300 : 900);
