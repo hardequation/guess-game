@@ -107,7 +107,7 @@ export class PeerClientTransport implements ClientTransport {
       if (e?.type === 'peer-unavailable') this.later(2500);
       else if (!this.stopped) this.restart(e?.type);
     });
-    peer.on('disconnected', () => { if (!this.stopped && !peer.destroyed) setTimeout(() => peer.reconnect(), 1500); });
+    peer.on('disconnected', () => { setTimeout(() => { if (!this.stopped && !peer.destroyed && peer.disconnected) try { peer.reconnect(); } catch { /* уже уничтожен */ } }, 1500); });
   }
 
   private restart(reason?: string) {
@@ -146,6 +146,16 @@ export class PeerClientTransport implements ClientTransport {
   }
 
   get open() { return !!this.conn?.open; }
+
+  /** Переподключиться сейчас: канал молчит или телефон проснулся. */
+  kick() {
+    if (this.stopped) return;
+    const p = this.peer;
+    if (!p || p.destroyed) { this.restart('wake'); return; }
+    if (p.disconnected) { try { p.reconnect(); } catch { this.restart('wake'); } return; }
+    if (this.conn?.open) this.onStatus('offline');
+    this.later(0);
+  }
 
   send(msg: Msg) {
     if (this.conn?.open) this.conn.send(msg);

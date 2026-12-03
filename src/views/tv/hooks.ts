@@ -6,7 +6,8 @@ import { startMusic, stopMusic } from '../../audio/music';
 import { sfx } from '../../audio/sfx';
 import { pickLine, speak } from '../../audio/commentator';
 import {
-  onDeviceLost, onSpotifyStatus, setMediaLabel, spotifyPause, spotifyPlay, spotifyResume, spotifySkip, spotifyStop, spotifyVolume,
+  onDeviceLost, onSpotifyStatus, setMediaLabel, spotifyBgPlaylist, spotifyPause, spotifyPlay, spotifyPlayContext, spotifyPosition,
+  spotifyResume, spotifySkip, spotifyStop, spotifyVolume,
   type SpotifyStatus,
 } from '../../audio/spotify';
 import { viewFor } from '../../engine/view';
@@ -29,18 +30,57 @@ export function useTvAudio(g: TvGame, spotify: SpotifyStatus) {
   const a = s.config.audio;
   useEffect(() => {
     setVolumes({ music: a.music, sfx: a.sfx, voice: a.voice, song: a.song, muted: a.muted });
-    spotifyVolume(a.muted ? 0 : a.song);
+    spotifyVolume(a.muted ? 0 : a.song * (bgOn.current ? s.config.music.bgVolume : 1));
   }, [a.music, a.sfx, a.voice, a.song, a.muted]);
 
-  // фоновая 8-битная музыка: меню, лобби, настройки, финал; тишина во время песен и видео
+  // Фон, пока команды думают и отвечают вслух: песня на столе не играет (карточка-событие,
+  // песня на паузе, особая карточка без звучащей песни). Перед первым запуском песни фона нет,
+  // чтобы его не приняли за загаданную песню.
+  const songsOnTable = currentSongs(viewFor(s, 'tv')).length > 0;
+  const thinking = ['play', 'challenge', 'special'].includes(s.phase)
+    && s.music.status !== 'playing' && !(songsOnTable && !s.music.startedAt);
+  const bgMode = s.config.music.bg ?? 'off';
+  const [bgFailed, setBgFailed] = useState('');
+  const bgKey = s.config.music.bgPlaylist || s.config.music.bgQuery;
+  const spotifyBg = thinking && bgMode === 'spotify' && s.config.music.mode === 'in_game' && spotify === 'ready' && !a.muted && bgFailed !== bgKey;
+  const eightBitBg = thinking && (bgMode === '8bit' || (bgMode === 'spotify' && !spotifyBg));
+
+  // 8-битная музыка: меню, лобби, финал и фон ответов без Spotify
   const menuPhase = ['lobby', 'final_bet', 'final_reveal', 'end'].includes(s.phase);
   useEffect(() => {
-    if (menuPhase && !a.muted && a.music > 0) startMusic(); else stopMusic();
-  }, [menuPhase, a.muted, a.music > 0]);
+    if ((menuPhase || eightBitBg) && !a.muted && a.music > 0) startMusic(); else stopMusic();
+  }, [menuPhase, eightBitBg, a.muted, a.music > 0]);
   useEffect(() => () => stopMusic(), []);
 
   // песня: команды из state.music
   const loaded = useRef<string | null>(null);
+  /** Где остановилась песня, когда её место занял фон: чтобы «Пуск» продолжил с того же места. */
+  const saved = useRef<{ trackId: string; pos: number } | null>(null);
+  const bgGen = useRef(0);
+  const bgOn = useRef(false);
+  const musicStatus = useRef(s.music.status);
+  musicStatus.current = s.music.status;
+  useEffect(() => {
+    const gen = ++bgGen.current;
+    if (spotifyBg) {
+      (async () => {
+        const track = loaded.current;
+        if (track) { const pos = await spotifyPosition().catch(() => null); saved.current = { trackId: track, pos: Math.max(0, pos ?? 0) }; }
+        const uri = await spotifyBgPlaylist(s.config.music.bgPlaylist, s.config.music.bgQuery);
+        if (gen !== bgGen.current) return;
+        if (!uri) { setBgFailed(bgKey); return; }
+        loaded.current = null;
+        bgOn.current = true;
+        spotifyVolume(a.song * s.config.music.bgVolume);
+        // плейлист не запустился (закрыт, удалён) — фон 8-битный
+        if (!(await spotifyPlayContext(uri))) { bgOn.current = false; spotifyVolume(a.song); setBgFailed(bgKey); }
+      })();
+    } else if (bgOn.current) {
+      bgOn.current = false;
+      if (musicStatus.current !== 'playing') spotifyPause();
+      spotifyVolume(a.muted ? 0 : a.song);
+    }
+  }, [spotifyBg]);
   const seq = useRef(s.music.seq);
   useEffect(() => {
     onDeviceLost(() => g.dispatch({ type: 'SET_LIVE', by: 'host', patch: { musicMode: 'qr' } }));
@@ -51,13 +91,20 @@ export function useTvAudio(g: TvGame, spotify: SpotifyStatus) {
     const songs = currentSongs(viewFor(s, 'tv'));
     const src = songs[s.music.index ?? 0] ?? songs[0];
     const mode = effectiveMode(g, spotify, src);
-    const cmd = s.music.cmd;
-    if (cmd === 'stop') { loaded.current = null; spotifyStop(); return; }
+    // перемотка, пока вместо песни звучал фон, — вернуть песню, сразу дальше на skipSeconds
+    const skipBack = s.music.cmd === 'skip' && !!src?.trackId && loaded.current !== src.trackId && saved.current?.trackId === src.trackId;
+    if (skipBack) saved.current!.pos += s.config.music.skipSeconds * 1000;
+    const cmd = skipBack || (s.music.cmd === 'skip' && src?.trackId && loaded.current !== src.trackId) ? 'play' : s.music.cmd;
+    if (cmd === 'stop') { loaded.current = null; saved.current = null; if (!bgOn.current) spotifyStop(); return; }
     if (mode !== 'in_game' || !src?.trackId) return;
     setMediaLabel(`Timeless memories — карточка ${s.turn?.deckPos || ''}`.trim());
+    if (cmd === 'play' || cmd === 'restart') { bgGen.current++; bgOn.current = false; spotifyVolume(a.muted ? 0 : a.song); }
     if (cmd === 'play') {
       if (loaded.current === src.trackId) spotifyResume();
-      else { loaded.current = src.trackId; spotifyPlay(src.trackId, s.config.music.startPositionMs); }
+      else {
+        const from = saved.current?.trackId === src.trackId ? saved.current.pos : s.config.music.startPositionMs;
+        loaded.current = src.trackId; saved.current = null; spotifyPlay(src.trackId, from);
+      }
     } else if (cmd === 'restart') { loaded.current = src.trackId; spotifyPlay(src.trackId, 0); }
     else if (cmd === 'pause') spotifyPause();
     else if (cmd === 'skip') spotifySkip(s.config.music.skipSeconds);

@@ -60,6 +60,13 @@ export const DEFAULTS = {
     stopAt: 'turn_end' as const,
     skipSeconds: 15,
     startPositionMs: 0,
+    /** Фон, пока команды думают и отвечают вслух (песня не играет). */
+    bg: 'spotify' as 'off' | '8bit' | 'spotify',
+    /** Ссылка на плейлист Spotify для фона; пусто — ищем по bgQuery. */
+    bgPlaylist: 'https://open.spotify.com/playlist/1pozpcZmEpWLbZXc9zLdNP',
+    bgQuery: 'quiz thinking music instrumental',
+    /** Громкость фона относительно громкости песни. */
+    bgVolume: 0.35,
   },
   commentator: { mode: 'classic' as 'classic' | 'adult' | 'off', profanity: false },
   host: { enabled: true, sceneSeconds: 3 },

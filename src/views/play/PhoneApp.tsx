@@ -26,6 +26,7 @@ export function netReason(status: string, detail: string, room: string) {
 
 export function PhoneApp({ room }: { room: string }) {
   const c = useClient(useMemo(() => new ClientGame(room, 'team'), [room]));
+  (window as any).__tmc = c; // для отладки и автотестов
   const v = c.view;
   if (!v) return <Shell><div className="phone-body"><Logo size={30} /><h2>Подключаемся к комнате {room}…</h2><div className="muted">{Date.now() - c.since > 15000
     ? 'Не получается достучаться до экрана. Проверьте, что экран показывает «Комната открыта», а код совпадает. Если телефон в рабочем Wi-Fi — переключитесь на мобильный интернет.'

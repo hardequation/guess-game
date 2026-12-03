@@ -41,6 +41,10 @@ export function PauseMenu({ g, spotify, onClose }: { g: TvGame; spotify: { s: Sp
           </div>
           <SpotifyBadge status={spotify.s} detail={spotify.d} />
           <div style={{ fontSize: 15, color: '#7D80A8' }}>Новый режим действует со следующей песни; текущую можно перезапустить кнопкой «Сначала».</div>
+          <div style={{ fontWeight: 800, color: '#B8BBE0' }}>ФОН ВО ВРЕМЯ ОТВЕТОВ</div>
+          <div className="seg">
+            {(['spotify', '8bit', 'off'] as const).map((m, i) => <button key={m} type="button" aria-pressed={(c.music.bg ?? 'off') === m} onClick={() => liveSet(g, { musicBg: m })}>{['Spotify', '8-бит', 'Выкл'][i]}</button>)}
+          </div>
           <div className="seg"><button type="button" aria-pressed={c.host.enabled} onClick={() => liveSet(g, { hostEnabled: !c.host.enabled })}>Пиксельный ведущий: {c.host.enabled ? 'вкл' : 'выкл'}</button></div>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>

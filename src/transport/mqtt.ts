@@ -22,7 +22,7 @@ const rid = () => Math.random().toString(36).slice(2, 10);
 const parse = (b: Uint8Array | string): Msg | null => {
   try { const m = JSON.parse(typeof b === 'string' ? b : new TextDecoder().decode(b)); return m && typeof m === 'object' ? m : null; } catch { return null; }
 };
-const OPTS = { keepalive: 20, reconnectPeriod: 3000, connectTimeout: 10000, clean: true, protocolVersion: 4 as const };
+const OPTS = { keepalive: 20, reconnectPeriod: 1000, connectTimeout: 8000, clean: true, protocolVersion: 4 as const };
 
 export class MqttHostTransport implements HostTransport {
   readonly kind = 'peer' as const;
@@ -148,6 +148,15 @@ export class MqttClientTransport implements ClientTransport {
 
   get open() { return !!this.active; }
   send(msg: Msg) { this.raw(msg); }
+
+  /** Переподключиться сейчас: брокер молчит или телефон проснулся. */
+  kick() {
+    for (const c of this.clients) {
+      if (c.connected && c !== this.active) continue;
+      if (c.connected) { c.end(true, {}, () => c.reconnect()); continue; }
+      if (!c.reconnecting) c.reconnect();
+    }
+  }
 
   stop() {
     clearInterval(this.timer);
