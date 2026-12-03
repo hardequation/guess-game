@@ -1,12 +1,10 @@
 // Центр стола: карточка хода, окно вызова, открытие ответа.
-import { useState } from 'react';
 import type { TvGame } from '../../state/tvStore';
 import type { PublicState } from '../../engine/view';
-import { slotBounds } from '../../engine/timeline';
+import { slotBounds, slotLabel } from '../../engine/timeline';
 import { atStake } from '../../engine/scoring';
 import { Countdown } from '../../ui/Countdown';
 import { ThemeIcon } from '../../ui/Icons';
-import { validYear, YearPad } from '../../ui/YearPad';
 import { CardFrame, FlipYear, Mark } from './parts';
 import { SongPlayer, type MusicCmd } from './Player';
 import { TvAnswer } from './TvAnswer';
@@ -86,7 +84,6 @@ export function ChallengePanel({ g, v, spotify, now }: P) {
   const single = v.mode === 'single';
   const stake = atStake(v.config, t.modifier, t.final);
   const ans: any = t.answer;
-  const [y, setY] = useState<number | null>(null);
   return (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, width: '100%' }}>
       <HiddenCardView g={g} v={v} card={t.card} spotify={spotify} compact slim={single} />
@@ -102,7 +99,7 @@ export function ChallengePanel({ g, v, spotify, now }: P) {
           <Countdown deadline={t.challengeDeadline} now={now} size={54} color="#fff" tick />
           <div style={{ flex: 1 }}>
             <div className="head" style={{ fontSize: 38, color: '#FF2E4D' }}>МОЖНО БРОСИТЬ ВЫЗОВ!</div>
-            <div style={{ fontSize: 19, color: '#fff' }}>Не согласны? Жмите красную кнопку и введите свой точный год. Играет вызов команды, нажавшей первой. Ошибся вызывающий — минус «на кону»: <b>{stake}</b>.</div>
+            <div style={{ fontSize: 19, color: '#fff' }}>Не согласны? Жмите красную кнопку, выберите своё место в их ленте и год. Угадали место — карточку забирает тот, чей год ближе (поровну — отвечающие). Не угадали — минус «на кону»: <b>{stake}</b>.</div>
           </div>
         </div>
       )}
@@ -118,13 +115,12 @@ export function ChallengePanel({ g, v, spotify, now }: P) {
           <div className="head" style={{ fontSize: 54, color: '#FF2E4D', textShadow: '0 0 30px rgba(255,46,77,.8)' }}>ВЫЗОВ!</div>
           <div style={{ fontSize: 26 }}>«<b style={{ color: colorOf(v, ch.by) }}>{nameOf(v, ch.by)}</b>» не согласны с «<b style={{ color: colorOf(v, A) }}>{nameOf(v, A)}</b>»</div>
           {ch.late ? <div style={{ fontSize: 22, color: '#FF8A9B' }}>Год не ввели вовремя — вызов не засчитан</div>
-            : ch.confirmed ? <div style={{ fontSize: 22 }}>Год вызова принят: <b className="digit" style={{ color: '#FFD23F' }}>••••</b>. Другие вызовы закрыты · Ведущий: «Открыть ответ»</div>
-              : <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 22 }}>Вводят свой точный год <Countdown deadline={ch.deadline} now={now} size={36} color="#fff" tick /></div>}
+            : ch.confirmed ? <div style={{ fontSize: 22 }}>Место и год вызова приняты: <b className="digit" style={{ color: '#FFD23F' }}>••••</b>. Другие вызовы закрыты · Ведущий: «Открыть ответ»</div>
+              : <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 22 }}>Выбирают место и год <Countdown deadline={ch.deadline} now={now} size={36} color="#fff" tick /></div>}
           {single && !ch.confirmed && !ch.late && (
-            <div style={{ display: 'flex', gap: 18, alignItems: 'flex-end', width: 560 }}>
-              <div style={{ flex: 1 }}><YearPad value={y} onChange={setY} min={v.config.yearRange.min} max={v.config.yearRange.max} compact /></div>
-              <button type="button" className="btn" disabled={!validYear(y, v.config.yearRange.min, v.config.yearRange.max)} onClick={() => g.dispatch({ type: 'CHALLENGE_YEAR', by: 'host', year: y })}>ГОД</button>
-            </div>
+            <TvAnswer key={`ch${t.no}`} timeline={v.teams.find((x) => x.id === A)!.timeline} color={colorOf(v, ch.by)} isSong={false}
+              yearMin={v.config.yearRange.min} yearMax={v.config.yearRange.max} submitLabel="ВЫЗОВ: МЕСТО И ГОД"
+              onSubmit={(a) => g.dispatch({ type: 'CHALLENGE_YEAR', by: 'host', slot: a.slot, year: a.year })} />
           )}
         </div>
       )}
@@ -159,7 +155,7 @@ export function ResultBlock({ v, r, focus }: { v: PublicState; r: TurnResult; fo
       )}
       {r.challenge && (
         <div style={{ background: '#2A0E1E', border: '2px solid #FF2E4D', borderRadius: 16, padding: '12px 20px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 21 }}>
-          <div>Вызов «<b style={{ color: colorOf(v, r.challenge.teamId) }}>{nameOf(v, r.challenge.teamId)}</b>» · год {r.challenge.year} — {r.challenge.delta > 0 ? 'в точку' : r.challenge.delta < 0 ? 'мимо' : 'без очков'}</div>
+          <div>Вызов «<b style={{ color: colorOf(v, r.challenge.teamId) }}>{nameOf(v, r.challenge.teamId)}</b>» · {typeof r.challenge.slot === 'number' ? <>{slotLabel(v.teams.find((x) => x.id === v.turn?.teamId)?.timeline ?? [], r.challenge.slot)} · </> : null}год {r.challenge.year} — {r.challenge.delta > 0 ? 'в точку' : r.challenge.delta < 0 ? 'мимо' : 'без очков'}</div>
           <div className="digit" style={{ fontSize: 18, color: r.challenge.delta < 0 ? '#FF8A9B' : '#FFD23F' }}>{r.challenge.delta > 0 ? '+' : ''}{r.challenge.delta}</div>
         </div>
       )}

@@ -38,55 +38,46 @@ describe('обычный ход без вызова', () => {
 });
 
 describe('вызов — таблица §8 (ИЗМ-02)', () => {
-  const ch = (year: number) => ({ teamId: 'C', year });
-  it('1. слот неверно, год вызыв. неверно: сгорает, 0 / −на кону', () => {
-    const r = scoreNormalTurn({ ...base, answer: wrong, challenge: ch(1980) });
+  // вызов: свой диапазон в ленте отвечающих + год; слот 1 (1987–1995) верный, слот 0 и 2 — нет
+  const ch = (year: number, slot = 1) => ({ teamId: 'C', slot, year });
+  it('диапазон вызова не угадан: минус «на кону», отвечающие считаются как обычно', () => {
+    expect(scoreNormalTurn({ ...base, answer: right(1991), challenge: ch(1980, 0) }).deltas).toEqual({ A: 20, C: -10 });
+    const r = scoreNormalTurn({ ...base, answer: wrong, challenge: ch(1999, 2) });
     expect(r.deltas).toEqual({ A: 0, C: -10 });
     expect(r.cards).toHaveLength(0);
   });
-  it('2. слот неверно, год вызыв. верно: карточка вызвавшим, 0 / +20', () => {
-    const r = scoreNormalTurn({ ...base, answer: wrong, challenge: ch(1991) });
-    expect(r.deltas).toEqual({ A: 0, C: 20 });
+  it('отвечающие ошиблись местом, вызов угадал диапазон: карточка и +10 вызвавшим (+10 за точный год)', () => {
+    const r = scoreNormalTurn({ ...base, answer: wrong, challenge: ch(1993) });
+    expect(r.deltas).toEqual({ A: 0, C: 10 });
     expect(r.cards[0].teamId).toBe('C');
+    expect(scoreNormalTurn({ ...base, answer: wrong, challenge: ch(1991) }).deltas).toEqual({ A: 0, C: 20 });
   });
-  it('3. слот верно, оба года мимо: +10 и +10 ближнему; вызвавшие −на кону', () => {
-    const r = scoreNormalTurn({ ...base, answer: right(1990), challenge: ch(1994) });
-    expect(r.deltas).toEqual({ A: 20, C: -10 });
-    const r2 = scoreNormalTurn({ ...base, answer: right(1988), challenge: ch(1992) });
-    expect(r2.deltas).toEqual({ A: 10, C: 0 });
+  it('диапазон угадали обе: карточка и очки тому, чей год ближе', () => {
+    const r = scoreNormalTurn({ ...base, answer: right(1988), challenge: ch(1992) });
+    expect(r.deltas).toEqual({ A: 0, C: 10 });
+    expect(r.cards[0].teamId).toBe('C');
+    const r2 = scoreNormalTurn({ ...base, answer: right(1990), challenge: ch(1994) });
+    expect(r2.deltas).toEqual({ A: 10, C: -10 });
     expect(r2.cards[0].teamId).toBe('A');
+    expect(scoreNormalTurn({ ...base, answer: right(1988), challenge: ch(1991) }).deltas).toEqual({ A: 0, C: 20 });
   });
-  it('3a. ничья по близости — +10 за год никто не получает', () => {
+  it('одинаково близко — преимущество у того, чей ход', () => {
     const r = scoreNormalTurn({ ...base, answer: right(1990), challenge: ch(1992) });
     expect(r.deltas).toEqual({ A: 10, C: -10 });
-  });
-  it('4. слот верно, год отвеч. мимо, год вызыв. верно: +10 / +10', () => {
-    const r = scoreNormalTurn({ ...base, answer: right(1990), challenge: ch(1991) });
-    expect(r.deltas).toEqual({ A: 10, C: 10 });
     expect(r.cards[0].teamId).toBe('A');
+    expect(scoreNormalTurn({ ...base, answer: right(1991), challenge: ch(1991) }).deltas).toEqual({ A: 20, C: -10 });
   });
-  it('5. слот и год отвеч. верно, вызыв. мимо: обычный расчёт / −на кону', () => {
-    const r = scoreNormalTurn({ ...base, answer: right(1991), challenge: ch(1990) });
-    expect(r.deltas).toEqual({ A: 20, C: -10 });
-  });
-  it('6. все верно: обычный расчёт / 0', () => {
-    const r = scoreNormalTurn({ ...base, answer: right(1991), challenge: ch(1991) });
-    expect(r.deltas).toEqual({ A: 20, C: 0 });
-  });
-  it('бонусы за исполнителя и название остаются у отвечающих при верном слоте', () => {
-    const r = scoreNormalTurn({ ...base, card: song(1991), answer: right(1990), verdicts: { artist: true, title: false }, challenge: ch(1991) });
-    expect(r.deltas).toEqual({ A: 15, C: 10 });
+  it('исполнитель и название остаются у отвечающих, даже если место забрал вызов', () => {
+    const r = scoreNormalTurn({ ...base, card: song(1991), answer: right(1988), verdicts: { artist: true, title: false }, challenge: ch(1991) });
+    expect(r.deltas).toEqual({ A: 5, C: 20 });
   });
   it('вызов с модификатором Риск ×2: на кону 20, очки вызвавших ×2', () => {
     expect(atStake(cfg, 'risk2', false)).toBe(20);
-    const r = scoreNormalTurn({ ...base, modifier: 'risk2', answer: wrong, challenge: ch(1991) });
-    expect(r.deltas).toEqual({ A: -20, C: 40 });
-    const r2 = scoreNormalTurn({ ...base, modifier: 'risk2', answer: right(1991), challenge: ch(1990) });
-    expect(r2.deltas).toEqual({ A: 40, C: -20 });
+    expect(scoreNormalTurn({ ...base, modifier: 'risk2', answer: wrong, challenge: ch(1991) }).deltas).toEqual({ A: -20, C: 40 });
+    expect(scoreNormalTurn({ ...base, modifier: 'risk2', answer: right(1991), challenge: ch(1980, 0) }).deltas).toEqual({ A: 40, C: -20 });
   });
   it('финальный круг ×2 применяется и к штрафам', () => {
-    const r = scoreNormalTurn({ ...base, final: true, answer: right(1991), challenge: ch(1990) });
-    expect(r.deltas).toEqual({ A: 40, C: -20 });
+    expect(scoreNormalTurn({ ...base, final: true, answer: right(1991), challenge: ch(1980, 0) }).deltas).toEqual({ A: 40, C: -20 });
   });
 });
 

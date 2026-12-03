@@ -25,7 +25,8 @@ export type NormalTurnInput = {
   modifier: ModifierKind | null;
   final: boolean;
   answeringId: string;
-  challenge: { teamId: string; year: number } | null;
+  /** Вызов: своё место (диапазон) в ленте отвечающих и год внутри него. */
+  challenge: { teamId: string; slot: number; year: number } | null;
 };
 
 export function scoreNormalTurn(i: NormalTurnInput): TurnResult {
@@ -43,44 +44,37 @@ export function scoreNormalTurn(i: NormalTurnInput): TurnResult {
   const titlePts = isSong && slotOK && i.verdicts.title ? cfg.score.title : 0;
   const penaltyA = slotOK || !e.lose ? 0 : -e.lose * P * F;
 
-  let aBase = 0;           // очки отвечающих до множителей
-  let aYear = yearOK;      // получают ли +10 за год
+  let aYear = yearOK;      // получают ли отвечающие +10 за год
+  let aPlace = slotOK;     // получают ли отвечающие +10 за место
   let cDelta = 0;
   let cardTo: string | null = slotOK ? i.answeringId : null;
   let chWon = false;
-  let chYearOK = false;
-  let closer: 'a' | 'c' | 'tie' | null = null;
+  let closer: 'a' | 'c' | null = null;
 
+  // Вызов (правило от 04.12.2026): вызывающие выбирают любой диапазон в ленте отвечающих и год в нём.
+  // Диапазон не угадан — минус «на кону». Угадан, а отвечающие ошиблись — карточка и очки вызова.
+  // Угадан у обоих — карточка и очки за место и год тому, чей год ближе; при равенстве — отвечающим.
   if (i.challenge) {
-    chYearOK = i.challenge.year === card.year;
-    if (!slotOK && !chYearOK) {
-      cDelta = -stake;
-    } else if (!slotOK && chYearOK) {
-      cardTo = i.challenge.teamId;
-      cDelta = (P + Y) * mult;
-      chWon = true;
-    } else if (slotOK && !yearOK && !chYearOK) {
+    const ch = i.challenge;
+    const chSlotOK = isSlotCorrect(i.timeline, ch.slot, card.year);
+    const chExact = ch.year === card.year;
+    const winC = () => { cardTo = ch.teamId; cDelta = (P + (chExact ? Y : 0)) * mult; chWon = true; };
+    if (!chSlotOK) cDelta = -stake;
+    else if (!slotOK) winC();
+    else {
       const dA = Math.abs((answer.year ?? Infinity) - card.year);
-      const dC = Math.abs(i.challenge.year - card.year);
-      closer = dA < dC ? 'a' : dC < dA ? 'c' : 'tie';
-      aYear = closer === 'a';
-      cDelta = -stake + (closer === 'c' ? Y * mult : 0);
-    } else if (slotOK && !yearOK && chYearOK) {
-      cDelta = Y * mult;
-      chWon = true;
-    } else if (slotOK && yearOK && !chYearOK) {
-      cDelta = -stake;
-    } else {
-      cDelta = 0;
+      const dC = Math.abs(ch.year - card.year);
+      closer = dC < dA ? 'c' : 'a';
+      if (closer === 'c') { winC(); aPlace = false; aYear = false; } else cDelta = -stake;
     }
   }
 
-  if (slotOK) aBase = P + (aYear ? Y : 0) + artistPts + titlePts;
+  const aBase = slotOK ? (aPlace ? P : 0) + (aYear ? Y : 0) + artistPts + titlePts : 0;
   const aDelta = slotOK ? aBase * mult : penaltyA;
 
   const lines: ResultLine[] = [];
-  lines.push({ label: 'Место в ленте', pts: slotOK ? `+${P}` : '0', ok: slotOK, teamId: i.answeringId });
-  const yearLabel = closer === 'a' ? 'Год ближе, чем у вызова' : 'Точный год';
+  lines.push({ label: closer === 'c' ? 'Место в ленте — забрал вызов' : 'Место в ленте', pts: aPlace ? `+${P}` : '0', ok: aPlace, teamId: i.answeringId });
+  const yearLabel = 'Точный год';
   lines.push({ label: `${yearLabel}${answer.year ? ` — ${answer.year}` : ''}`, pts: slotOK && aYear ? `+${Y}` : '0', ok: slotOK && aYear, teamId: i.answeringId });
   if (isSong) {
     lines.push({ label: 'Исполнитель', pts: artistPts ? `+${artistPts}` : '0', ok: !!artistPts, teamId: i.answeringId });
@@ -106,7 +100,7 @@ export function scoreNormalTurn(i: NormalTurnInput): TurnResult {
     deltas, cards, burned, lines, headline,
     verdict: slotOK ? 'correct' : 'wrong',
     comment: null,
-    challenge: i.challenge ? { teamId: i.challenge.teamId, year: i.challenge.year, delta: cDelta, won: chWon || (cDelta > 0) } : undefined,
+    challenge: i.challenge ? { teamId: i.challenge.teamId, slot: i.challenge.slot, year: i.challenge.year, delta: cDelta, won: chWon || (cDelta > 0) } : undefined,
   };
 }
 

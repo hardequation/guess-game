@@ -6,7 +6,7 @@ import { AnswerForm, SlotPick } from '../../ui/AnswerForm';
 import { Countdown } from '../../ui/Countdown';
 import { BoltIcon, NoteIcon, ThemeIcon } from '../../ui/Icons';
 import { validYear, YearPad } from '../../ui/YearPad';
-import { slotBounds } from '../../engine/timeline';
+import { slotBounds, slotYearRange } from '../../engine/timeline';
 import { atStake, MODIFIER_NAMES } from '../../engine/scoring';
 import { SpecialActions } from '../shared/SpecialActions';
 import { Amount } from '../shared/Amount';
@@ -115,7 +115,8 @@ function InGame({ c, v, me }: { c: ClientGame; v: PublicState; me: string }) {
   const act = (a: any) => c.act(a);
   const now = () => c.now();
   const [y, setY] = useState<number | null>(null);
-  useEffect(() => setY(null), [t?.no]);
+  const [chSlot, setChSlot] = useState<number | null>(null);
+  useEffect(() => { setY(null); setChSlot(null); }, [t?.no]);
   let body: any = null;
 
   if (v.phase === 'lobby') {
@@ -144,6 +145,7 @@ function InGame({ c, v, me }: { c: ClientGame; v: PublicState; me: string }) {
     const tl = teamOf(v, t.teamId)!.timeline;
     const [L, R] = slotBounds(tl, ans.slot);
     const where = `${Number.isFinite(L) ? L : 'начало'} — сюда — ${Number.isFinite(R) ? R : 'конец'}`;
+    const [chLo, chHi] = chSlot === null ? [v.config.yearRange.min, v.config.yearRange.max] : slotYearRange(tl, chSlot, v.config.yearRange.min, v.config.yearRange.max);
     if (mine) body = (<><ModPill v={v} /><h2>Ответ принят!</h2><div className="muted">Остальные могут бросить вызов. Смотрите на экран.</div>{!ch && <Countdown deadline={t.challengeDeadline} now={now} size={30} />}</>);
     else if (!ch) {
       body = (<>
@@ -154,19 +156,23 @@ function InGame({ c, v, me }: { c: ClientGame; v: PublicState; me: string }) {
           ВЫЗОВ!
         </button>
         <div style={{ textAlign: 'center' }}><Countdown deadline={t.challengeDeadline} now={now} size={28} /></div>
-        <div className="muted" style={{ textAlign: 'center' }}>Не согласны? Жмите и введите свой точный год. Ошибётесь — минус {atStake(v.config, t.modifier, t.final)}.</div>
+        <div className="muted" style={{ textAlign: 'center' }}>Не согласны? Жмите, выберите своё место в их ленте и год. Не угадаете место — минус {atStake(v.config, t.modifier, t.final)}.</div>
       </>);
     } else if (ch.by === me) {
-      body = ch.confirmed ? <><h2>Ваш год принят</h2><div className="muted">Ждём открытия ответа.</div></>
+      body = ch.confirmed ? <><h2>Ваш вызов принят</h2><div className="muted">Ждём открытия ответа.</div></>
         : ch.late ? <><h2>Не успели</h2><div className="muted">Вызов не засчитан.</div></>
           : (<>
             <div style={{ background: '#FF2E4D', borderRadius: 12, padding: '10px 14px', fontWeight: 800 }}>ВАШ ВЫЗОВ ПРИНЯТ</div>
             <ModPill v={v} />
-            <h2>Ваш точный год</h2>
-            <div className="muted">Любой год, даже внутри места «{nameOf(v, t.teamId)}». Место вы не выбираете.</div>
-            <YearPad value={y} onChange={setY} min={v.config.yearRange.min} max={v.config.yearRange.max} />
-            <button type="button" className="btn" disabled={!validYear(y, v.config.yearRange.min, v.config.yearRange.max)} onClick={() => act({ type: 'CHALLENGE_YEAR', year: y })}>
-              ПОДТВЕРДИТЬ ГОД · <Countdown deadline={ch.deadline} now={now} size={18} color="#fff" />
+            <h2>1. Место в ленте «{nameOf(v, t.teamId)}»</h2>
+            <div className="muted">Любое, в том числе то же, что у них. Угадаете место — карточку заберёт тот, чей год ближе.</div>
+            <SlotPick timeline={tl} value={chSlot} onChange={(i) => { setChSlot(i); setY(null); }} />
+            {chSlot !== null && (<>
+              <h2>2. Точный год</h2>
+              <YearPad value={y} onChange={setY} min={chLo} max={chHi} />
+            </>)}
+            <button type="button" className="btn" disabled={chSlot === null || !validYear(y, chLo, chHi)} onClick={() => act({ type: 'CHALLENGE_YEAR', slot: chSlot, year: y })}>
+              ПОДТВЕРДИТЬ · <Countdown deadline={ch.deadline} now={now} size={18} color="#fff" />
             </button>
           </>);
     } else {
