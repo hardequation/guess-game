@@ -110,7 +110,7 @@ export type TurnResult = {
   comment: Situation | null;
   /** id команды, которую назовёт комментатор */
   commentTeam?: string;
-  challenge?: { teamId: string; year: number | null; delta: number; won: boolean };
+  challenge?: { teamId: string; slot?: number | null; year: number | null; delta: number; won: boolean };
   /** Перемотка: убрать карточки из лент и пометить запись журнала отменённой */
   removeCards?: { teamId: string; cardId: string }[];
   rewindLog?: number;
@@ -119,7 +119,8 @@ export type TurnResult = {
 export type Challenge = {
   by: string;
   pressedAt: number;
-  deadline: number;          // до какого времени вводить год
+  deadline: number;          // до какого времени вводить место и год
+  slot?: number | null;      // выбранный диапазон в ленте отвечающих
   year: number | null;
   confirmed: boolean;
   late?: boolean;            // не успели ввести год — вызов не засчитан

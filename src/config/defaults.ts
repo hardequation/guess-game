@@ -3,7 +3,7 @@ import type { ModifierKind, SpecialKind, Theme } from '../engine/types';
 
 export const DEFAULTS = {
   score: { placement: 10, exactYear: 10, artist: 5, title: 5, floor: 0 },
-  challenge: { maxPerTurn: 1, windowSeconds: 10, yearInputSeconds: 12 },
+  challenge: { maxPerTurn: 1, windowSeconds: 10, yearInputSeconds: 20 },
   answer: { seconds: 0 }, // таймер ответа: 0 — выключен (стартует только после «Запустить»)
   modifier: {
     frequency: 'medium' as 'rare' | 'medium' | 'often',

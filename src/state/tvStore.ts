@@ -26,7 +26,10 @@ function mergeConfig(saved: any): Config {
     }
     return a;
   };
-  return deep(d, saved);
+  const c = deep(d, saved) as Config;
+  // 04.12.2026: вызывающие теперь выбирают ещё и место — старых 12 секунд мало
+  if (c.challenge.yearInputSeconds < DEFAULTS.challenge.yearInputSeconds) c.challenge.yearInputSeconds = DEFAULTS.challenge.yearInputSeconds;
+  return c;
 }
 
 export class TvGame {

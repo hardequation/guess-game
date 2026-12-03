@@ -71,7 +71,13 @@ describe('ход и машина состояний', () => {
     expect((viewFor(s, 'host').turn!.card as any).year).toBeUndefined();
     s = act(s, { type: 'CHALLENGE', by: other });
     expect(() => act(s, { type: 'CHALLENGE', by: s.order.find((x) => x !== A && x !== other)! })).toThrow();
-    s = act(s, { type: 'CHALLENGE_YEAR', by: other, year: card.year === 1950 ? 1951 : 1950 });
+    // вызов без диапазона не принимается; берём неверный диапазон и год в нём
+    expect(() => act(s, { type: 'CHALLENGE_YEAR', by: other, year: card.year })).toThrow();
+    const cs = slot === 0 ? 1 : 0;
+    const [lo] = slotYearRange(tl, cs, s.config.yearRange.min, s.config.yearRange.max);
+    expect(() => act(s, { type: 'CHALLENGE_YEAR', by: other, slot: cs, year: lo - 1 })).toThrow();
+    s = act(s, { type: 'CHALLENGE_YEAR', by: other, slot: cs, year: lo });
+    expect(viewFor(s, A).turn!.challenge!.slot).toBeNull();
     s = act(s, H('REVEAL'));
     expect(s.phase).toBe('reveal');
     const before = s.teams.map((t) => t.score);
@@ -101,7 +107,7 @@ describe('ход и машина состояний', () => {
     setTimeline(s, A, [1987, 1995]);
     s = act(s, { type: 'ANSWER', by: A, answer: { slot: 0, year: 1980 } });
     s = act(s, { type: 'CHALLENGE', by: C });
-    clock += 13_000;
+    clock += 21_000;
     s = act(s, H('TIMEOUT'));
     expect(s.phase).toBe('reveal');
     expect(s.turn!.result!.deltas[C]).toBeUndefined();
@@ -382,7 +388,10 @@ function autoplay(s: GameState): GameState {
       if (!t!.challenge && Math.random() < 0.4) {
         const c = s.order.find((x) => x !== t!.teamId)!;
         s = act(s, { type: 'CHALLENGE', by: c });
-        return act(s, { type: 'CHALLENGE_YEAR', by: c, year: 1950 + Math.floor(Math.random() * 70) });
+        const tl = s.teams.find((x) => x.id === t!.teamId)!.timeline;
+        const cs = Math.floor(Math.random() * (tl.length + 1));
+        const [lo, hi] = slotYearRange(tl, cs, s.config.yearRange.min, s.config.yearRange.max);
+        return act(s, { type: 'CHALLENGE_YEAR', by: c, slot: cs, year: lo + Math.floor(Math.random() * (hi - lo + 1)) });
       }
       return act(s, H('REVEAL'));
     }

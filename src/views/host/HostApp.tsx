@@ -48,7 +48,7 @@ export function HostApp({ room, hostKey }: { room: string; hostKey: string }) {
             {sp && <div style={{ color: '#FFD23F' }}>★ {SPECIALS[sp.kind as keyof typeof SPECIALS]?.name} · {sp.step}</div>}
             {card && <div>Карточка: {card.kind === 'song' ? (card.hidden ? 'песня (название скрыто до открытия)' : `${card.artist} — «${card.title}» (${card.year})`) : `${card.text ?? card.caption}${card.hidden ? '' : ` (${card.year})`}`}</div>}
             {t.challengeDeadline && <div>Окно вызова: <Countdown deadline={t.challengeDeadline} now={now} size={16} /></div>}
-            {t.challenge && <div style={{ color: '#FF8A9B' }}>Вызов: {nameOf(v, t.challenge.by)} {t.challenge.confirmed ? '· год введён' : t.challenge.late ? '· не успели' : '· вводят год'}</div>}
+            {t.challenge && <div style={{ color: '#FF8A9B' }}>Вызов: {nameOf(v, t.challenge.by)} {t.challenge.confirmed ? '· место и год введены' : t.challenge.late ? '· не успели' : '· выбирают место и год'}</div>}
           </div>
         )}
         {card?.kind === 'song' && ['play', 'challenge', 'reveal', 'special'].includes(v.phase) && (<>

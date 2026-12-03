@@ -9,7 +9,7 @@ import { buildDeck, buildSpecialPile, songAllowed } from './deck';
 import { int, next, sample, shuffle, weighted } from './rng';
 import { scoreNormalTurn, scorePlain } from './scoring';
 import { specialModule, SPECIALS } from './specials';
-import { isSlotCorrect } from './timeline';
+import { isSlotCorrect, slotYearRange } from './timeline';
 
 export function initialState(room: string, config: Config = cloneConfig(DEFAULTS)): GameState {
   return {
@@ -164,8 +164,14 @@ export function reduce(state: GameState, a: Action, ctx: Ctx): GameState {
       assert(s.phase === 'challenge' && ch && !ch.confirmed && !ch.late, 'Нет вызова');
       assert(canActAs(a.by, ch.by), 'Это не ваш вызов');
       assert(ctx.now <= ch.deadline + 500, 'Время на ввод года вышло');
+      const tl = team(s, s.turn!.teamId).timeline;
+      const slot = Number(a.slot);
+      assert(Number.isInteger(slot) && slot >= 0 && slot <= tl.length, 'Выберите место в ленте');
       const y = Number(a.year);
-      assert(Number.isInteger(y) && y >= s.config.yearRange.min && y <= s.config.yearRange.max, 'Введите точный год');
+      assert(Number.isInteger(y), 'Введите точный год');
+      const [lo, hi] = slotYearRange(tl, slot, s.config.yearRange.min, s.config.yearRange.max);
+      assert(y >= lo && y <= hi, `Год должен быть в пределах выбранного места: ${lo}–${hi}`);
+      ch.slot = slot;
       ch.year = y;
       ch.confirmed = true;
       return s;
@@ -363,7 +369,7 @@ function toReveal(s: GameState) {
 
 function computeReveal(s: GameState) {
   const t = s.turn!;
-  const ch = t.challenge && t.challenge.confirmed && t.challenge.year !== null ? { teamId: t.challenge.by, year: t.challenge.year } : null;
+  const ch = t.challenge && t.challenge.confirmed && t.challenge.year !== null && typeof t.challenge.slot === 'number' ? { teamId: t.challenge.by, slot: t.challenge.slot, year: t.challenge.year } : null;
   t.result = scoreNormalTurn({
     cfg: s.config, card: t.card!, timeline: team(s, t.teamId).timeline, answer: t.answer!, verdicts: t.verdicts,
     modifier: t.modifier, final: t.final, answeringId: t.teamId, challenge: ch,

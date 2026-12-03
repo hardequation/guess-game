@@ -29,7 +29,7 @@ export function viewFor(s: GameState, viewer: string): PublicState {
       t.answer = { slot: t.answer.slot, year: null, hasYear: t.answer.year !== null, hasArtist: !!t.answer.artist, hasTitle: !!t.answer.title };
     }
     if (t.challenge && !revealed && viewer !== t.challenge.by) {
-      t.challenge = { ...t.challenge, year: null };
+      t.challenge = { ...t.challenge, slot: null, year: null };
     }
     if (t.special) {
       const sp = t.special;
