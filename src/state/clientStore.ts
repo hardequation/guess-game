@@ -21,6 +21,8 @@ export class ClientGame {
   private errTimer: any;
   private helloTimer: any;
   private gotState = false;
+  private seq = -1;
+  private boot = '';
   /** когда начали подключаться — чтобы через 15 с показать подсказку */
   since = 0;
   readonly clientId: string;
@@ -42,6 +44,11 @@ export class ClientGame {
     this.since = Date.now();
     this.t.onMessage = (m) => {
       if (m.t === 'state') {
+        // тот же снимок или более старый пришёл по второму каналу — пропускаем
+        if (typeof m.seq === 'number') {
+          if (m.boot === this.boot && m.seq <= this.seq) return;
+          this.boot = m.boot; this.seq = m.seq;
+        }
         this.gotState = true;
         this.view = m.view;
         this.you = m.you;
@@ -54,12 +61,26 @@ export class ClientGame {
       }
     };
     this.t.start();
+    this.keepAwake();
+    document.addEventListener('visibilitychange', this.keepAwake);
   }
+
+  /** Не даём экрану телефона гаснуть во время игры: погасший экран рвёт связь, и ход соперника приходит с опозданием. */
+  private lock: any = null;
+  private keepAwake = () => {
+    const wl = (navigator as any).wakeLock;
+    if (!wl || document.visibilityState !== 'visible' || (this.lock && !this.lock.released)) return;
+    wl.request('screen').then((l: any) => { this.lock = l; }).catch(() => {});
+  };
 
   private hello() {
     const saved = load<{ teamId: string | null }>(KEYS.client(this.room), { teamId: null });
-    this.t.send({ t: 'hello', role: this.role, key: this.key, clientId: this.clientId, teamId: saved.teamId });
+    this.t.send({ t: 'hello', role: this.role, key: this.key, clientId: this.clientId, cid: this.clientId, teamId: saved.teamId });
   }
+
+  /** Сообщение уходит по всем каналам; mid — чтобы ТВ выполнил его один раз. */
+  private out(msg: any) { this.t.send({ ...msg, cid: this.clientId, mid: `${this.clientId}.${++this.n}.${Date.now().toString(36)}` }); }
+  private n = 0;
 
   flash(msg: string) {
     this.error = msg;
@@ -68,9 +89,14 @@ export class ClientGame {
     this.notify();
   }
 
-  stop() { clearInterval(this.helloTimer); this.t.stop(); }
-  send(msg: any) { this.t.send(msg); }
-  act(action: any) { this.t.send({ t: 'action', action }); }
+  stop() {
+    clearInterval(this.helloTimer);
+    document.removeEventListener('visibilitychange', this.keepAwake);
+    this.lock?.release?.().catch?.(() => {});
+    this.t.stop();
+  }
+  send(msg: any) { this.out(msg); }
+  act(action: any) { this.out({ t: 'action', action }); }
   now() { return Date.now() + this.offset; }
 
   subscribe = (fn: () => void) => { this.listeners.add(fn); return () => this.listeners.delete(fn); };

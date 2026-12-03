@@ -457,6 +457,7 @@ function setLive(s: GameState, patch: any, ctx: Ctx) {
   }
   if (typeof patch.profanity === 'boolean') c.commentator.profanity = patch.profanity;
   if (patch.musicMode === 'in_game' || patch.musicMode === 'qr') c.music.mode = patch.musicMode;
+  if (patch.musicBg === 'off' || patch.musicBg === '8bit' || patch.musicBg === 'spotify') c.music.bg = patch.musicBg;
   if (patch.audio) Object.assign(c.audio, patch.audio);
   if (typeof patch.hostEnabled === 'boolean') c.host.enabled = patch.hostEnabled;
   if (typeof patch.answerSeconds === 'number') c.answer.seconds = Math.max(0, patch.answerSeconds | 0);

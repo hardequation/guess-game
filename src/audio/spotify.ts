@@ -252,6 +252,34 @@ export async function spotifyPlay(trackId: string, positionMs = 0): Promise<bool
   return true;
 }
 
+/** Фоновая музыка: включить плейлист (вперемешку) на текущем устройстве. */
+export async function spotifyPlayContext(contextUri: string): Promise<boolean> {
+  const id = mode === 'connect' ? await remoteId() : deviceId;
+  if (!id) return false;
+  const q = `device_id=${encodeURIComponent(id)}`;
+  await api(`/me/player/shuffle?state=true&${q}`, { method: 'PUT' }).catch(() => null);
+  const r = await api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify({ context_uri: contextUri }) }).catch(() => null);
+  if (!r || (!r.ok && r.status !== 204)) return false;
+  playing = true;
+  clock = { start: 0, pausedAt: 0, dur: 0 };
+  neutralMedia();
+  return true;
+}
+
+let foundPlaylist: string | null = null;
+/** Плейлист для фона: ссылка из настроек или первый найденный по запросу. */
+export async function spotifyBgPlaylist(link: string, query: string): Promise<string | null> {
+  const m = link.match(/playlist[/:]([A-Za-z0-9]{22})/);
+  if (m) return `spotify:playlist:${m[1]}`;
+  if (foundPlaylist) return foundPlaylist;
+  const r = await api(`/search?type=playlist&limit=5&q=${encodeURIComponent(query)}`).catch(() => null);
+  if (!r?.ok) return null;
+  const j = await r.json();
+  const pl = (j.playlists?.items ?? []).find((x: any) => x?.uri);
+  foundPlaylist = pl?.uri ?? null;
+  return foundPlaylist;
+}
+
 export async function spotifyPause() {
   playing = false;
   if (mode === 'connect') { if (!clock.pausedAt) clock.pausedAt = Date.now(); await api('/me/player/pause', { method: 'PUT' }).catch(() => null); return; }
@@ -301,6 +329,12 @@ export async function spotifyProgress(): Promise<{ pos: number; dur: number } | 
     const st = await player?.getCurrentState();
     return st ? { pos: st.position, dur: st.duration } : null;
   } catch { return null; }
+}
+
+/** Где сейчас песня (мс) — чтобы вернуться к этому месту после фоновой музыки. */
+export async function spotifyPosition(): Promise<number | null> {
+  if (mode === 'connect') return clock.start ? (clock.pausedAt || Date.now()) - clock.start : null;
+  return (await spotifyProgress())?.pos ?? null;
 }
 
 export const STATUS_TEXT: Record<SpotifyStatus, string> = {

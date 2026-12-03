@@ -190,6 +190,15 @@ export function Settings({ g, onClose }: { g: TvGame; onClose: () => void }) {
               <button type="button" aria-pressed={c.music.mode === 'qr'} onClick={() => upd((x) => { x.music.mode = 'qr'; })}>По QR</button>
             </div>
             {c.music.mode === 'in_game' && <Toggle on={c.music.inGameTrackOnly} onChange={(v) => upd((x) => { x.music.inGameTrackOnly = v; })} label="Брать только песни с прямой ссылкой на трек" />}
+            <div style={{ fontWeight: 700, marginTop: 6 }}>Фон, пока команды думают и отвечают вслух</div>
+            <div className="seg">
+              {(['spotify', '8bit', 'off'] as const).map((m, i) => <button key={m} type="button" aria-pressed={(c.music.bg ?? 'off') === m} onClick={() => upd((x) => { x.music.bg = m; })}>{['Плейлист Spotify', '8-бит', 'Выкл'][i]}</button>)}
+            </div>
+            {c.music.bg === 'spotify' && (<>
+              <input className="input" placeholder="Ссылка на плейлист Spotify (пусто — подберём сами)" value={c.music.bgPlaylist} onChange={(e) => { const v = e.target.value; upd((x) => { x.music.bgPlaylist = v.trim(); }); }} />
+              <Slider label="Громкость фона, % от песни" value={Math.round(c.music.bgVolume * 100)} min={10} max={100} step={5} onChange={(v) => upd((x) => { x.music.bgVolume = v / 100; })} />
+              <div style={{ fontSize: 14, color: '#7D80A8' }}>Играет в Spotify, когда песня на столе не звучит: карточка-событие, пауза, особая карточка. Без Spotify — 8-бит.</div>
+            </>)}
           </Sec>
           <Sec title="Звук">
             <Slider label="Музыка" value={Math.round(c.audio.music * 100)} min={0} max={100} onChange={(v) => upd((x) => { x.audio.music = v / 100; })} />

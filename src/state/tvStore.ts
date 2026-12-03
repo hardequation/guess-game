@@ -35,7 +35,13 @@ export class TvGame {
   hostKey: string;
   transport: HostTransport | null = null;
   clients = new Map<string, Client>();
-  connectedCount() { return this.clients.size; }
+  /** Номер рассылки состояния: телефон отбрасывает устаревшие снимки, пришедшие по второму каналу позже. */
+  private stateSeq = 0;
+  private readonly boot = Math.random().toString(36).slice(2, 8);
+  /** Недавние id сообщений: телефон шлёт каждое действие по обоим каналам, выполняем один раз. */
+  private seenMids = new Set<string>();
+  /** Устройства, а не соединения: телефон держит связь по двум каналам. */
+  connectedCount() { return new Set([...this.clients].map(([k, c]) => c.clientId || k)).size; }
   extras: TvExtras = { spotify: 'off', netStatus: 'offline', hostOnline: false };
   lastError = '';
   private listeners = new Set<() => void>();
@@ -101,8 +107,10 @@ export class TvGame {
   private syncOnline() {
     const online: Record<string, number> = {};
     let host = false;
-    for (const c of this.clients.values()) {
-      if (c.role === 'team' && c.teamId) online[c.teamId] = (online[c.teamId] ?? 0) + 1;
+    const counted = new Set<string>();
+    for (const [k, c] of this.clients) {
+      const dev = c.clientId || k;
+      if (c.role === 'team' && c.teamId && !counted.has(dev)) { counted.add(dev); online[c.teamId] = (online[c.teamId] ?? 0) + 1; }
       if (c.role === 'host') host = true;
     }
     this.extras.hostOnline = host;
@@ -115,16 +123,26 @@ export class TvGame {
     let c = this.clients.get(id);
     if (!c) { c = { role: 'guest', teamId: null, clientId: '' }; this.clients.set(id, c); }
     const reply = (msg: Msg) => this.transport?.send(id, msg);
+    // то же устройство по второму каналу: берём уже известную роль и команду
+    if (!c.clientId && m.cid) { c.clientId = String(m.cid); this.adopt(id); }
+    if (m.mid) {
+      const mid = String(m.mid);
+      if (this.seenMids.has(mid)) return;
+      this.seenMids.add(mid);
+      if (this.seenMids.size > 300) this.seenMids.delete(this.seenMids.values().next().value!);
+    }
     try {
       switch (m.t) {
         case 'hello': {
-          c.clientId = String(m.clientId ?? '');
+          c.clientId = String(m.clientId ?? m.cid ?? '');
           if (m.role === 'host') {
             if (m.key !== this.hostKey) { reply({ t: 'error', msg: 'Неверный ключ пульта ведущего' }); return; }
             c.role = 'host';
           } else {
             c.role = 'team';
-            c.teamId = m.teamId && this.state.teams.some((t) => t.id === m.teamId) ? m.teamId : null;
+            const valid = (x: any) => !!x && this.state.teams.some((t) => t.id === x);
+            c.teamId = valid(m.teamId) ? m.teamId : null;
+            if (!c.teamId) this.adopt(id);
           }
           this.syncOnline();
           this.sendState(id);
@@ -135,6 +153,7 @@ export class TvGame {
           const err = this.dispatch({ type: 'ADD_TEAM', by: 'host', id: teamId, name: m.name, player: m.player });
           if (err) { reply({ t: 'error', msg: err }); return; }
           c.role = 'team'; c.teamId = teamId; c.player = m.player;
+          this.share(id);
           this.syncOnline();
           this.sendState(id);
           return;
@@ -143,12 +162,14 @@ export class TvGame {
           const err = this.dispatch({ type: 'JOIN_TEAM', by: 'host', teamId: m.teamId, player: m.player });
           if (err) { reply({ t: 'error', msg: err }); return; }
           c.role = 'team'; c.teamId = m.teamId; c.player = m.player;
+          this.share(id);
           this.syncOnline();
           this.sendState(id);
           return;
         }
         case 'leave_team':
           c.teamId = null;
+          this.share(id);
           this.syncOnline();
           this.sendState(id);
           return;
@@ -171,19 +192,40 @@ export class TvGame {
     }
   }
 
-  private sendState(id: string) {
+  /** Другие соединения того же телефона (PeerJS и MQTT). */
+  private siblings(id: string) {
+    const c = this.clients.get(id);
+    return c?.clientId ? [...this.clients].filter(([k, x]) => k !== id && x.clientId === c.clientId) : [];
+  }
+
+  /** Новое соединение телефона берёт роль и команду у его другого соединения. */
+  private adopt(id: string) {
+    const c = this.clients.get(id)!;
+    const sib = this.siblings(id).find(([, x]) => x.role !== 'guest');
+    if (sib && c.role !== 'host') { c.role = sib[1].role; c.teamId = sib[1].teamId; c.player = sib[1].player; }
+  }
+
+  /** Команда телефона сменилась — то же на всех его соединениях. */
+  private share(id: string) {
+    const c = this.clients.get(id)!;
+    for (const [k, x] of this.siblings(id)) { x.role = c.role; x.teamId = c.teamId; x.player = c.player; this.sendState(k); }
+  }
+
+  private sendState(id: string, fresh = true) {
+    if (fresh) this.stateSeq++;
     let c = this.clients.get(id);
     if (!c) { c = { role: 'guest', teamId: null, clientId: '' }; this.clients.set(id, c); }
     const viewer = c.role === 'host' ? 'host' : c.teamId ?? 'guest';
     this.transport?.send(id, {
-      t: 'state', view: viewFor(this.state, viewer), now: Date.now(),
+      t: 'state', view: viewFor(this.state, viewer), now: Date.now(), seq: this.stateSeq, boot: this.boot,
       you: { role: c.role, teamId: c.teamId }, tv: this.extras,
     });
   }
 
   broadcast() {
     if (!this.transport || this.transport.kind === 'local') return;
-    for (const id of this.transport.connections()) this.sendState(id);
+    this.stateSeq++;
+    for (const id of this.transport.connections()) this.sendState(id, false);
   }
 
   // ---------- действия ----------
