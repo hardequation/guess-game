@@ -1,3 +1,4 @@
+import { findMissing, foundCsv, loadFound, missing } from '../../audio/trackFinder';
 import { useEffect, useState } from 'react';
 import type { TvGame } from '../../state/tvStore';
 import { Beams, DanceFloor, DiscoBall, Logo } from '../../ui/Decor';
@@ -37,6 +38,37 @@ export function SpotifyBadge({ status, detail, compact = false }: { status: Spot
       )}
       {!compact && status === 'ready' && <button type="button" className="btn xs ghost" onClick={() => spotifyLogout()}>Выйти</button>}
       {setup && <SpotifySetup onClose={() => setSetup(false)} />}
+    </div>
+  );
+}
+
+/** Найти прямые ссылки Spotify для песен, у которых в таблице только поиск. */
+function TrackFinder({ g }: { g: TvGame }) {
+  const songs = g.content.songs;
+  const [, force] = useState(0);
+  const [run, setRun] = useState<{ done: number; total: number; found: number } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const left = missing(songs);
+  const f = loadFound();
+  const untried = left.filter((s) => !(s.id in f)).length;
+  const foundTotal = songs.filter((s) => f[s.id]).length;
+  const go = async (retry: boolean) => {
+    setBusy(true);
+    await findMissing(songs, (done, total, found) => setRun({ done, total, found }), retry);
+    setBusy(false); force((x) => x + 1);
+  };
+  const download = () => {
+    const blob = new Blob(['\ufeff' + foundCsv(songs)], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'spotify-links.csv'; a.click();
+  };
+  if (!left.length && !foundTotal) return null;
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 16, color: '#B8BBE0' }}>
+      {busy && run ? <span>Ищу треки: {run.done} из {run.total} · найдено {run.found}</span>
+        : untried > 0 ? <button type="button" className="btn xs teal" onClick={() => go(false)}>Найти треки для {untried} песен без ссылки</button>
+          : <span>Без ссылки: {left.length}{foundTotal ? ` · найдено ${foundTotal}` : ''}</span>}
+      {!busy && untried === 0 && left.length > 0 && <button type="button" className="btn xs ghost" onClick={() => go(true)}>Искать ещё раз</button>}
+      {!busy && foundTotal > 0 && <button type="button" className="btn xs ghost" onClick={download}>Скачать ссылки (CSV)</button>}
     </div>
   );
 }
@@ -184,6 +216,7 @@ export function Lobby({ g, spotify, onSettings }: { g: TvGame; spotify: { s: Spo
           </div>
           <div style={{ display: 'flex', gap: 14, alignItems: 'center', flexWrap: 'wrap' }}>
             <SpotifyBadge status={spotify.s} detail={spotify.d} />
+            {spotify.s === 'ready' && <TrackFinder g={g} />}
             <button type="button" className="btn xs ghost" onClick={() => setShowHost(!showHost)}>Пульт ведущего</button>
             <div style={{ fontSize: 18, color: '#B8BBE0' }}>Колода: {preset} · {p.total} карточек · {time}</div>
           </div>

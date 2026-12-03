@@ -395,6 +395,41 @@ export async function spotifyPosition(): Promise<number | null> {
   return (await spotifyProgress())?.pos ?? null;
 }
 
+const norm = (x: string) => x.toLowerCase().replace(/ё/g, 'е').replace(/\(.*?\)|\[.*?\]/g, '').replace(/[^a-zа-я0-9]+/g, ' ').trim();
+const TR: Record<string, string> = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'sch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya' };
+const lat = (x: string) => norm(x).split('').map((c) => TR[c] ?? c).join('').replace(/[^a-z0-9]/g, '');
+/** Похоже ли имя из Spotify на имя из таблицы (с учётом латиницы: «Кино» = «Kino»). */
+function same(a: string, b: string) {
+  const A = norm(a), B = norm(b);
+  if (!A || !B) return false;
+  if (A.includes(B) || B.includes(A)) return true;
+  const la = lat(a), lb = lat(b);
+  return la.length > 2 && lb.length > 2 && (la.includes(lb) || lb.includes(la) || la.replace(/kh/g, 'h') === lb.replace(/kh/g, 'h'));
+}
+
+/**
+ * Найти трек Spotify по названию и исполнителю. Берём только результат, где совпал исполнитель
+ * (и название), иначе null — лучше без песни, чем не та песня. Возвращает id трека.
+ */
+export async function spotifyFindTrack(title: string, artist: string): Promise<string | null | 'limit'> {
+  const firstArtist = artist.split(/,|&| feat\.? | ft\.? | и /i)[0].trim();
+  for (const q of [`track:${title} artist:${firstArtist}`, `${title} ${firstArtist}`]) {
+    let r = await api(`/search?type=track&limit=10&q=${encodeURIComponent(q)}`).catch(() => null);
+    if (r?.status === 429) {
+      const wait = Math.min(30, Number(r.headers.get('Retry-After')) || 5);
+      await new Promise((ok) => setTimeout(ok, wait * 1000));
+      r = await api(`/search?type=track&limit=10&q=${encodeURIComponent(q)}`).catch(() => null);
+      if (r?.status === 429) return 'limit';
+    }
+    if (!r?.ok) continue;
+    const j = await r.json().catch(() => null);
+    const items: any[] = (j?.tracks?.items ?? []).filter(Boolean);
+    const hit = items.find((t) => same(t.name, title) && (t.artists ?? []).some((a: any) => same(a.name, firstArtist)));
+    if (hit?.id) return hit.id;
+  }
+  return null;
+}
+
 export const STATUS_TEXT: Record<SpotifyStatus, string> = {
   off: 'Spotify не подключён',
   disconnected: 'Spotify не подключён',

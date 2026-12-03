@@ -1,4 +1,5 @@
 // Основной экран — хост партии: держит истинное состояние, применяет действия, рассылает снимки.
+import { applyFound } from '../audio/trackFinder';
 import { useSyncExternalStore } from 'react';
 import { cloneConfig, DEFAULTS, type Config } from '../config/defaults';
 import { RuleError } from '../engine/core';
@@ -53,6 +54,7 @@ export class TvGame {
 
   constructor(content: Content) {
     this.content = content;
+    applyFound(content.songs); // ссылки на треки, найденные через Spotify (ИЗМ-19)
     this.hostKey = load(KEYS.hostKey, '') || randomCode(8);
     save(KEYS.hostKey, this.hostKey);
     const saved = load<GameState | null>(KEYS.game, null);
