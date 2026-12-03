@@ -227,6 +227,7 @@ function neutralMedia() {
 }
 
 export async function spotifyPlay(trackId: string, positionMs = 0): Promise<boolean> {
+  bgLeave();
   if (mode === 'connect') {
     const id = await remoteId();
     if (!id) return false;
@@ -253,26 +254,72 @@ export async function spotifyPlay(trackId: string, positionMs = 0): Promise<bool
 }
 
 /** Фоновая музыка: включить плейлист (вперемешку) на текущем устройстве. */
+/** Где остановился фон: в следующий раз продолжаем ту же песню с того же места. */
+let bgSpot: { context: string; uri: string; pos: number; dur: number; at: number } | null = null;
+let bgContext: string | null = null;
+let bgTimer: any = null;
+const plTotal = new Map<string, number>();
+
+async function bgSnapshot() {
+  if (!bgContext) return;
+  const r = await api('/me/player').catch(() => null);
+  if (!r?.ok || r.status === 204) return;
+  const j = await r.json().catch(() => null);
+  if (!j?.item?.uri || j.context?.uri !== bgContext) return;
+  bgSpot = { context: bgContext, uri: j.item.uri, pos: j.progress_ms ?? 0, dur: j.item.duration_ms ?? 0, at: Date.now() };
+}
+
+/** Фон уступил место песне или паузе: запоминаем, где он был. */
+function bgLeave() {
+  if (!bgContext) return;
+  clearInterval(bgTimer);
+  if (bgSpot && bgSpot.context === bgContext) {
+    const pos = bgSpot.pos + (Date.now() - bgSpot.at);
+    bgSpot = { ...bgSpot, pos: bgSpot.dur ? Math.min(pos, bgSpot.dur - 1500) : pos, at: Date.now() };
+  }
+  bgContext = null;
+}
+
+async function playlistTotal(id: string): Promise<number> {
+  if (plTotal.has(id)) return plTotal.get(id)!;
+  const r = await api(`/playlists/${id}`).catch(() => null);
+  const j = r?.ok ? await r.json().catch(() => null) : null;
+  // в старом Web API — tracks.total, в новом — items.total
+  const n = Number(j?.tracks?.total ?? j?.items?.total ?? 0) || 0;
+  plTotal.set(id, n);
+  return n;
+}
+
 export async function spotifyPlayContext(contextUri: string): Promise<boolean> {
   const id = mode === 'connect' ? await remoteId() : deviceId;
   if (!id) return false;
   const q = `device_id=${encodeURIComponent(id)}`;
+  const play = (body: any) => api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify(body) }).catch(() => null);
+  const ok = (r: Response | null) => !!r && (r.ok || r.status === 204);
   await api(`/me/player/shuffle?state=true&${q}`, { method: 'PUT' }).catch(() => null);
-  // случайный порядок: перемешивание включено, а первую песню берём случайную,
-  // иначе Spotify часто начинает с первой песни плейлиста
-  let offset: { position: number } | undefined;
-  const pl = contextUri.match(/^spotify:playlist:(\w+)$/);
-  if (pl) {
-    const t = await api(`/playlists/${pl[1]}?fields=tracks.total`).catch(() => null);
-    const total = t?.ok ? (await t.json().catch(() => null))?.tracks?.total : 0;
-    if (total > 1) offset = { position: Math.floor(Math.random() * total) };
+  let r: Response | null = null;
+  // продолжить прошлую фоновую песню с того же места
+  if (bgSpot && bgSpot.context === contextUri) {
+    r = await play({ context_uri: contextUri, offset: { uri: bgSpot.uri }, position_ms: Math.max(0, Math.round(bgSpot.pos)) });
   }
-  let r = await api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify({ context_uri: contextUri, offset }) }).catch(() => null);
-  if (offset && r && !r.ok && r.status !== 204) r = await api(`/me/player/play?${q}`, { method: 'PUT', body: JSON.stringify({ context_uri: contextUri }) }).catch(() => null);
-  if (!r || (!r.ok && r.status !== 204)) return false;
+  if (!ok(r)) {
+    // первый раз — случайная песня плейлиста, иначе Spotify начинает с первой
+    const pl = contextUri.match(/^spotify:playlist:(\w+)$/);
+    const total = pl ? await playlistTotal(pl[1]) : 0;
+    const n = total > 1 ? total : 20;
+    r = await play({ context_uri: contextUri, offset: { position: Math.floor(Math.random() * n) } });
+    if (!ok(r)) r = await play({ context_uri: contextUri });
+  }
+  if (!ok(r)) return false;
+  // перемешивание ещё раз: часть устройств сбрасывает его при смене плейлиста
+  api(`/me/player/shuffle?state=true&${q}`, { method: 'PUT' }).catch(() => null);
   playing = true;
   clock = { start: 0, pausedAt: 0, dur: 0 };
   neutralMedia();
+  bgContext = contextUri;
+  clearInterval(bgTimer);
+  setTimeout(bgSnapshot, 1500);
+  bgTimer = setInterval(bgSnapshot, 4000);
   return true;
 }
 
@@ -291,6 +338,7 @@ export async function spotifyBgPlaylist(link: string, query: string): Promise<st
 }
 
 export async function spotifyPause() {
+  bgLeave();
   playing = false;
   if (mode === 'connect') { if (!clock.pausedAt) clock.pausedAt = Date.now(); await api('/me/player/pause', { method: 'PUT' }).catch(() => null); return; }
   try { await player?.pause(); } catch { /* */ }
